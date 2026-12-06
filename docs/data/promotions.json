@@ -1,6 +1,7 @@
 {
   "29226849": [],
   "46287258": [],
+  "46288050": [],
   "46304288": [],
   "46433681": [],
   "46563867": [
@@ -29,26 +30,20 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=45679501e546c6d5ac8ba03adba0d333"
     }
   ],
+  "47339258": [],
   "47495746": [],
   "48264881": [],
   "48306624": [],
   "48633037": [],
   "48741446": [],
-  "48861375": [
-    {
-      "bannerUid": "222809",
-      "title": "우각 작가전",
-      "link": "https://page.kakao.com/landing/series/poster/page/landing/19753/"
-    }
-  ],
   "48990437": [],
   "49361421": [],
   "49793269": [],
   "50108724": [],
+  "50353143": [],
   "50827118": [],
   "50837413": [],
   "50866481": [],
-  "51105759": [],
   "51382015": [
     {
       "bannerUid": "222809",
@@ -79,8 +74,15 @@
   "52583109": [],
   "52610652": [],
   "52822434": [],
-  "52854258": [],
   "52882308": [],
+  "53021399": [],
+  "53142176": [
+    {
+      "bannerUid": "218072",
+      "title": "끝이 아닌 시작",
+      "link": "https://page.kakao.com/landing/series/list/page/landing/19913/"
+    }
+  ],
   "53190884": [],
   "53216022": [],
   "53483967": [],
@@ -143,24 +145,13 @@
   "54701995": [],
   "54727849": [
     {
-      "bannerUid": "225234",
-      "title": "주말엔 카카페에서!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=2f96536b655cd8b7c7c10458e08b6e2b"
-    },
-    {
       "bannerUid": "223548",
       "title": "게임 론칭 기념 이벤트",
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=45679501e546c6d5ac8ba03adba0d333"
     }
   ],
   "54845189": [],
-  "54872059": [
-    {
-      "bannerUid": "224713",
-      "title": "3다무+무료증량+캐시!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=39f791763932812e47e3d5735a2ba50d"
-    }
-  ],
+  "54872059": [],
   "54897451": [
     {
       "bannerUid": "146354",
@@ -235,6 +226,7 @@
     }
   ],
   "56325530": [],
+  "56372295": [],
   "56413106": [],
   "56505778": [
     {
@@ -251,6 +243,7 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=ec78b2ca0569708c217aae769ee7f3fe"
     }
   ],
+  "56657309": [],
   "56760327": [
     {
       "bannerUid": "222192",
@@ -278,7 +271,6 @@
   ],
   "57218156": [],
   "57552517": [],
-  "57616627": [],
   "57668776": [
     {
       "bannerUid": "224403",
@@ -294,6 +286,13 @@
       "bannerUid": "224403",
       "title": "12월의 스탬프 투어!",
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=ec78b2ca0569708c217aae769ee7f3fe"
+    }
+  ],
+  "57928448": [
+    {
+      "bannerUid": "223600",
+      "title": "MILLION PAGE",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=035f0c29db44e1cc9e2afc41618cc23d"
     }
   ],
   "57948732": [
@@ -318,13 +317,7 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=035f0c29db44e1cc9e2afc41618cc23d"
     }
   ],
-  "58396566": [
-    {
-      "bannerUid": "151815",
-      "title": "이번 생은 제대로 키워",
-      "link": "https://page.kakao.com/landing/series/list/page/landing/19752/"
-    }
-  ],
+  "58396566": [],
   "58429394": [
     {
       "bannerUid": "223600",
@@ -340,7 +333,6 @@
     }
   ],
   "58489471": [],
-  "58502023": [],
   "58704828": [
     {
       "bannerUid": "224547",
@@ -350,6 +342,16 @@
   ],
   "58725187": [],
   "58819634": [
+    {
+      "bannerUid": "225289",
+      "title": "주말엔 카카페에서!",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=2f96536b655cd8b7c7c10458e08b6e2b"
+    },
+    {
+      "bannerUid": "225090",
+      "title": "전설급 영웅은 아카데…",
+      "link": "https://page.kakao.com/landing/series/list/page/landing/19917/"
+    },
     {
       "bannerUid": "224701",
       "title": "여의주 하드모드 이벤트",
@@ -361,7 +363,13 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=ec78b2ca0569708c217aae769ee7f3fe"
     }
   ],
-  "58857108": [],
+  "58834728": [
+    {
+      "bannerUid": "225241",
+      "title": "영웅, 회귀하다",
+      "link": "https://page.kakao.com/landing/series/list/page/landing/19920/"
+    }
+  ],
   "59033754": [
     {
       "bannerUid": "223783",
@@ -371,6 +379,7 @@
   ],
   "59041686": [],
   "59071959": [],
+  "59091554": [],
   "59153035": [],
   "59250857": [
     {
@@ -387,7 +396,8 @@
     }
   ],
   "59365151": [],
-  "59492385": [],
+  "59392361": [],
+  "59444821": [],
   "59496683": [
     {
       "bannerUid": "224403",
@@ -395,7 +405,9 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=ec78b2ca0569708c217aae769ee7f3fe"
     }
   ],
+  "59528467": [],
   "59617058": [],
+  "59641167": [],
   "59647809": [
     {
       "bannerUid": "224403",
@@ -413,7 +425,6 @@
     }
   ],
   "59854139": [],
-  "59854763": [],
   "59882406": [],
   "59883324": [],
   "59976402": [
@@ -429,14 +440,10 @@
       "bannerUid": "223600",
       "title": "MILLION PAGE",
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=035f0c29db44e1cc9e2afc41618cc23d"
-    },
-    {
-      "bannerUid": "222467",
-      "title": "11월 백화무",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=3ff004fc92db90355ad35b3710064a3f"
     }
   ],
   "60009099": [],
+  "60022483": [],
   "60056677": [
     {
       "bannerUid": "223662",
@@ -444,15 +451,7 @@
       "link": "https://page.kakao.com/landing/series/list/page/landing/19817/"
     }
   ],
-  "60083487": [
-    {
-      "bannerUid": "223965",
-      "title": "3다무+무료증량+캐시!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=843fb1ec8c0d7b6242519afe471259d5"
-    }
-  ],
   "60105861": [],
-  "60180921": [],
   "60228966": [
     {
       "bannerUid": "224701",
@@ -471,7 +470,6 @@
     }
   ],
   "60241259": [],
-  "60328750": [],
   "60343223": [],
   "60346254": [
     {
@@ -490,6 +488,7 @@
   ],
   "60536198": [],
   "60558545": [],
+  "60560157": [],
   "60564644": [],
   "60609589": [],
   "60701523": [],
@@ -512,7 +511,6 @@
       "link": "https://page.kakao.com/landing/series/list/page/landing/19873/"
     }
   ],
-  "60754076": [],
   "60772282": [],
   "60800000": [],
   "60903181": [
@@ -525,6 +523,8 @@
   "60910969": [],
   "60914825": [],
   "60933368": [],
+  "60957530": [],
+  "61001975": [],
   "61043122": [
     {
       "bannerUid": "146354",
@@ -565,15 +565,9 @@
     }
   ],
   "61614855": [],
-  "61641059": [],
-  "61641093": [
-    {
-      "bannerUid": "224446",
-      "title": "유부녀 킬러",
-      "link": "https://page.kakao.com/landing/series/list/page/landing/19864/"
-    }
-  ],
+  "61641093": [],
   "61641111": [],
+  "61641118": [],
   "61677168": [],
   "61688538": [],
   "61822085": [
@@ -597,6 +591,13 @@
     }
   ],
   "61856924": [],
+  "61921639": [
+    {
+      "bannerUid": "225237",
+      "title": "악당의 며느리는..",
+      "link": "https://page.kakao.com/landing/series/list/page/landing/19918/"
+    }
+  ],
   "61922760": [
     {
       "bannerUid": "224403",
@@ -613,7 +614,6 @@
   "61992443": [],
   "62060570": [],
   "62112560": [],
-  "62118739": [],
   "62263340": [],
   "62302584": [
     {
@@ -653,13 +653,8 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=ec78b2ca0569708c217aae769ee7f3fe"
     }
   ],
-  "62655415": [
-    {
-      "bannerUid": "223600",
-      "title": "MILLION PAGE",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=035f0c29db44e1cc9e2afc41618cc23d"
-    }
-  ],
+  "62649267": [],
+  "62655415": [],
   "62674092": [],
   "62698929": [],
   "62708160": [],
@@ -689,18 +684,11 @@
       "link": "https://page.kakao.com/landing/series/poster/page/landing/19753/"
     }
   ],
-  "63184618": [],
   "63190086": [],
   "63243059": [],
   "63302278": [],
-  "63330355": [
-    {
-      "bannerUid": "223655",
-      "title": "용사 파티 때려치웁니다",
-      "link": "https://page.kakao.com/landing/series/list/page/landing/19814/"
-    }
-  ],
   "63554028": [],
+  "63574113": [],
   "63645429": [
     {
       "bannerUid": "168250",
@@ -708,6 +696,7 @@
       "link": "https://page.kakao.com/landing/series/list/page/landing/16064/"
     }
   ],
+  "63646168": [],
   "63655107": [
     {
       "bannerUid": "224452",
@@ -727,7 +716,6 @@
       "link": "https://page.kakao.com/landing/series/card/page/landing/16061/"
     }
   ],
-  "63751929": [],
   "63818432": [
     {
       "bannerUid": "223600",
@@ -745,7 +733,7 @@
   ],
   "63849899": [
     {
-      "bannerUid": "225234",
+      "bannerUid": "225289",
       "title": "주말엔 카카페에서!",
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=2f96536b655cd8b7c7c10458e08b6e2b"
     },
@@ -764,7 +752,6 @@
   ],
   "63919952": [],
   "64007563": [],
-  "64082514": [],
   "64138609": [],
   "64157798": [],
   "64190457": [
@@ -774,7 +761,18 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=ec78b2ca0569708c217aae769ee7f3fe"
     }
   ],
-  "64227839": [],
+  "64227839": [
+    {
+      "bannerUid": "225289",
+      "title": "주말엔 카카페에서!",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=2f96536b655cd8b7c7c10458e08b6e2b"
+    },
+    {
+      "bannerUid": "225245",
+      "title": "마법학교 앞점멸..",
+      "link": "https://page.kakao.com/landing/series/list/page/landing/19922/"
+    }
+  ],
   "64257452": [],
   "64259458": [
     {
@@ -783,13 +781,7 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=ffd87830672fe241d75ad9e4e6aa2e88"
     }
   ],
-  "64286634": [
-    {
-      "bannerUid": "224032",
-      "title": "[12월 이달의 신작]",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=c0d631bfa0294a0103fb6880788f9acc"
-    }
-  ],
+  "64286634": [],
   "64368707": [
     {
       "bannerUid": "224403",
@@ -834,7 +826,6 @@
       "link": "https://page.kakao.com/landing/series/list/page/landing/19904/"
     }
   ],
-  "64664499": [],
   "64680206": [],
   "64688681": [],
   "64688740": [],
@@ -853,6 +844,14 @@
   "65024919": [],
   "65048686": [],
   "65088717": [],
+  "65104589": [
+    {
+      "bannerUid": "168250",
+      "title": "카카오페이지 초신작",
+      "link": "https://page.kakao.com/landing/series/list/page/landing/16064/"
+    }
+  ],
+  "65106889": [],
   "65124269": [
     {
       "bannerUid": "223806",
@@ -869,14 +868,9 @@
     }
   ],
   "65234026": [],
+  "65258039": [],
   "65258110": [],
-  "65259534": [],
   "65275943": [
-    {
-      "bannerUid": "225234",
-      "title": "주말엔 카카페에서!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=2f96536b655cd8b7c7c10458e08b6e2b"
-    },
     {
       "bannerUid": "224565",
       "title": "<검신급> 시즌3 복귀",
@@ -898,7 +892,6 @@
     }
   ],
   "65409257": [],
-  "65416501": [],
   "65461865": [
     {
       "bannerUid": "224403",
@@ -927,16 +920,11 @@
       "link": "https://page.kakao.com/landing/series/list/page/landing/16064/"
     }
   ],
+  "65653266": [],
   "65666421": [],
   "65666806": [],
   "65703020": [],
-  "65719709": [
-    {
-      "bannerUid": "183003",
-      "title": "회귀한 천재 플레이..",
-      "link": "https://page.kakao.com/landing/series/list/page/landing/19749/"
-    }
-  ],
+  "65719709": [],
   "65721646": [],
   "65752694": [
     {
@@ -945,6 +933,7 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=e1e18fb34989f796cdd35d370e9aca8a"
     }
   ],
+  "65754723": [],
   "65824936": [],
   "65858726": [],
   "65866900": [],
@@ -952,7 +941,6 @@
   "65913268": [],
   "65947762": [],
   "65986358": [],
-  "66001394": [],
   "66044093": [],
   "66044826": [],
   "66070452": [
@@ -1019,14 +1007,7 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=d81732f89d5088b823d725a1ad382856"
     }
   ],
-  "66536598": [],
-  "66539896": [],
   "66540166": [
-    {
-      "bannerUid": "225234",
-      "title": "주말엔 카카페에서!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=2f96536b655cd8b7c7c10458e08b6e2b"
-    },
     {
       "bannerUid": "224852",
       "title": "컴백기념 전원선물!",
@@ -1047,7 +1028,6 @@
     }
   ],
   "66654824": [],
-  "66710542": [],
   "66711389": [
     {
       "bannerUid": "223777",
@@ -1058,6 +1038,7 @@
   "66715629": [],
   "66760758": [],
   "66783957": [],
+  "66789737": [],
   "66803941": [],
   "66809352": [],
   "66860937": [
@@ -1074,15 +1055,6 @@
       "link": "https://page.kakao.com/landing/series/list/page/landing/19827/"
     }
   ],
-  "66885725": [
-    {
-      "bannerUid": "224547",
-      "title": "총 1.9억 뷰!",
-      "link": "https://page.kakao.com/landing/series/poster/page/landing/19866/"
-    }
-  ],
-  "66906923": [],
-  "66921235": [],
   "66970311": [
     {
       "bannerUid": "224701",
@@ -1108,9 +1080,7 @@
     }
   ],
   "67277923": [],
-  "67280468": [],
   "67288184": [],
-  "67331670": [],
   "67331697": [],
   "67342358": [],
   "67344263": [],
@@ -1135,11 +1105,11 @@
     }
   ],
   "67402595": [],
+  "67429124": [],
   "67430104": [],
-  "67437111": [],
   "67459432": [],
-  "67474473": [],
   "67483902": [],
+  "67486912": [],
   "67487385": [
     {
       "bannerUid": "223777",
@@ -1149,6 +1119,13 @@
   ],
   "67494982": [],
   "67498693": [],
+  "67509332": [
+    {
+      "bannerUid": "222974",
+      "title": "도망친 백작 부인이..",
+      "link": "https://page.kakao.com/landing/series/list/page/landing/19758/"
+    }
+  ],
   "67510779": [],
   "67524047": [],
   "67537823": [
@@ -1168,7 +1145,6 @@
   ],
   "67584220": [],
   "67590332": [],
-  "67621672": [],
   "67654503": [
     {
       "bannerUid": "168250",
@@ -1184,9 +1160,15 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=39f791763932812e47e3d5735a2ba50d"
     }
   ],
+  "67704232": [],
   "67711392": [],
   "67725813": [],
   "67755197": [
+    {
+      "bannerUid": "225289",
+      "title": "주말엔 카카페에서!",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=2f96536b655cd8b7c7c10458e08b6e2b"
+    },
     {
       "bannerUid": "224689",
       "title": "망나니 아기님이 깽판…",
@@ -1197,11 +1179,6 @@
   "67811762": [],
   "67837478": [],
   "67860502": [
-    {
-      "bannerUid": "225234",
-      "title": "주말엔 카카페에서!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=2f96536b655cd8b7c7c10458e08b6e2b"
-    },
     {
       "bannerUid": "224403",
       "title": "12월의 스탬프 투어!",
@@ -1217,6 +1194,7 @@
   "67899689": [],
   "67906799": [],
   "67924815": [],
+  "67924901": [],
   "67960008": [],
   "67968433": [],
   "67971553": [],
@@ -1246,7 +1224,6 @@
   "68053528": [],
   "68054927": [],
   "68059840": [],
-  "68067965": [],
   "68089263": [],
   "68089443": [
     {
@@ -1263,6 +1240,7 @@
     }
   ],
   "68093646": [],
+  "68097331": [],
   "68099906": [],
   "68101367": [],
   "68107269": [
@@ -1276,15 +1254,7 @@
   "68130539": [],
   "68131425": [],
   "68169201": [],
-  "68187457": [
-    {
-      "bannerUid": "223647",
-      "title": "드래곤을 유괴하다",
-      "link": "https://page.kakao.com/landing/series/list/page/landing/19811/"
-    }
-  ],
   "68191829": [],
-  "68230570": [],
   "68234732": [],
   "68243738": [],
   "68244226": [
@@ -1298,7 +1268,13 @@
   "68258823": [],
   "68276174": [],
   "68280713": [],
-  "68283715": [],
+  "68283715": [
+    {
+      "bannerUid": "225051",
+      "title": "탑 아이돌 삼촌이 넷이",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=db3ab0a775a88579468775c3e0119310"
+    }
+  ],
   "68284730": [],
   "68288343": [],
   "68301756": [
@@ -1354,10 +1330,11 @@
   ],
   "68690124": [],
   "68705441": [],
+  "68705953": [],
   "68707619": [],
   "68723295": [
     {
-      "bannerUid": "225234",
+      "bannerUid": "225289",
       "title": "주말엔 카카페에서!",
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=2f96536b655cd8b7c7c10458e08b6e2b"
     },
@@ -1375,8 +1352,8 @@
     }
   ],
   "68772236": [],
+  "68785710": [],
   "68858742": [],
-  "68867493": [],
   "68867526": [
     {
       "bannerUid": "168248",
@@ -1389,6 +1366,7 @@
   "68929127": [],
   "68930215": [],
   "68997118": [],
+  "69002644": [],
   "69039773": [],
   "69040121": [],
   "69049596": [],
@@ -1409,7 +1387,13 @@
   "69106066": [],
   "69106589": [],
   "69114629": [],
-  "69117053": [],
+  "69117053": [
+    {
+      "bannerUid": "225082",
+      "title": "시즌1 완결 기념",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=59d93130593384dcbfe09ecf21b9b38c"
+    }
+  ],
   "69120696": [],
   "69120919": [],
   "69133705": [],
@@ -1434,13 +1418,7 @@
     }
   ],
   "69283472": [],
-  "69298942": [
-    {
-      "bannerUid": "225234",
-      "title": "주말엔 카카페에서!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=2f96536b655cd8b7c7c10458e08b6e2b"
-    }
-  ],
+  "69298942": [],
   "69299983": [
     {
       "bannerUid": "224867",
@@ -1458,6 +1436,13 @@
     }
   ],
   "69331670": [],
+  "69350557": [
+    {
+      "bannerUid": "181240",
+      "title": "카카페 정주행 ZONE",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=f6208ff2db5c5b264169cb44727fbc5a"
+    }
+  ],
   "69354800": [],
   "69427264": [
     {
@@ -1466,14 +1451,9 @@
       "link": "https://page.kakao.com/landing/series/poster/page/landing/19886/"
     }
   ],
-  "69458278": [
-    {
-      "bannerUid": "221299",
-      "title": "정주행 추천 이벤트!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=cfb8ccff3e56488f9b8f9889f8b628b0"
-    }
-  ],
+  "69458278": [],
   "69465323": [],
+  "69473994": [],
   "69475645": [],
   "69484349": [
     {
@@ -1491,7 +1471,7 @@
   "69489139": [],
   "69490752": [
     {
-      "bannerUid": "225234",
+      "bannerUid": "225289",
       "title": "주말엔 카카페에서!",
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=2f96536b655cd8b7c7c10458e08b6e2b"
     },
@@ -1506,7 +1486,6 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=035f0c29db44e1cc9e2afc41618cc23d"
     }
   ],
-  "69494486": [],
   "69498894": [],
   "69499035": [],
   "69500409": [],
@@ -1515,20 +1494,11 @@
   "69520830": [],
   "69521597": [],
   "69522596": [],
-  "69528873": [],
   "69587110": [],
   "69613701": [],
   "69637657": [],
   "69661339": [],
   "69696544": [],
-  "69701275": [
-    {
-      "bannerUid": "223806",
-      "title": "3다무+무료증량+캐시!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=4b70e7a542353d18038e6e50c8c967b9"
-    }
-  ],
-  "69751608": [],
   "69758721": [],
   "69760545": [],
   "69760747": [
@@ -1584,6 +1554,7 @@
   "69913171": [],
   "69946624": [],
   "69951888": [],
+  "69969068": [],
   "69995623": [
     {
       "bannerUid": "224725",
@@ -1593,8 +1564,15 @@
   ],
   "70014480": [],
   "70044226": [],
-  "70074127": [],
+  "70077662": [
+    {
+      "bannerUid": "224709",
+      "title": "로맨스 외전 DAYS",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=5c36b46c0253ad7d470ffd75cb1e2fce"
+    }
+  ],
   "70077717": [],
+  "70079976": [],
   "70160326": [],
   "70168740": [
     {
@@ -1604,7 +1582,6 @@
     }
   ],
   "70178943": [],
-  "70183779": [],
   "70229719": [],
   "70240603": [
     {
@@ -1634,37 +1611,24 @@
     }
   ],
   "70265198": [],
-  "70265813": [
-    {
-      "bannerUid": "223217",
-      "title": "초신작 아카이빙",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=80bf2803afbcea65795312b18782e2a7"
-    },
-    {
-      "bannerUid": "168250",
-      "title": "카카오페이지 초신작",
-      "link": "https://page.kakao.com/landing/series/list/page/landing/16064/"
-    }
-  ],
   "70271246": [],
   "70285092": [],
   "70286298": [],
   "70288249": [],
   "70299680": [],
-  "70312720": [],
   "70318214": [],
   "70332628": [],
-  "70348054": [
-    {
-      "bannerUid": "224028",
-      "title": "먼치킨 스킬 도둑이..",
-      "link": "https://page.kakao.com/landing/series/list/page/landing/19840/"
-    }
-  ],
   "70354512": [],
   "70354513": [],
   "70357033": [],
   "70365985": [],
+  "70383590": [
+    {
+      "bannerUid": "224023",
+      "title": "꿀 빨고 싶은 천재..",
+      "link": "https://page.kakao.com/landing/series/list/page/landing/19839/"
+    }
+  ],
   "70435619": [],
   "70436988": [
     {
@@ -1693,7 +1657,6 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=10c5f14ba5f8c250bef28c7730b3dd65"
     }
   ],
-  "70580135": [],
   "70580150": [
     {
       "bannerUid": "223421",
@@ -1729,6 +1692,7 @@
     }
   ],
   "70692694": [],
+  "70710852": [],
   "70711321": [
     {
       "bannerUid": "223824",
@@ -1774,8 +1738,21 @@
   ],
   "70836879": [],
   "70839332": [],
+  "70842032": [],
   "70850523": [],
   "70864930": [],
+  "70874414": [
+    {
+      "bannerUid": "225289",
+      "title": "주말엔 카카페에서!",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=2f96536b655cd8b7c7c10458e08b6e2b"
+    },
+    {
+      "bannerUid": "225243",
+      "title": "중세 판타지의 마법사가",
+      "link": "https://page.kakao.com/landing/series/list/page/landing/19921/"
+    }
+  ],
   "70877428": [
     {
       "bannerUid": "223217",
@@ -1793,7 +1770,6 @@
       "link": "https://page.kakao.com/landing/series/list/page/landing/16064/"
     }
   ],
-  "70987189": [],
   "71022922": [],
   "71027292": [
     {
@@ -1808,7 +1784,6 @@
     }
   ],
   "71032383": [],
-  "71041075": [],
   "71053926": [
     {
       "bannerUid": "224543",
@@ -1816,9 +1791,11 @@
       "link": "https://page.kakao.com/landing/series/list/page/landing/19865/"
     }
   ],
+  "71056968": [],
+  "71058952": [],
   "71070298": [
     {
-      "bannerUid": "225234",
+      "bannerUid": "225289",
       "title": "주말엔 카카페에서!",
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=2f96536b655cd8b7c7c10458e08b6e2b"
     },
@@ -1829,7 +1806,6 @@
     }
   ],
   "71072373": [],
-  "71076370": [],
   "71079762": [
     {
       "bannerUid": "224725",
@@ -1837,13 +1813,7 @@
       "link": "https://page.kakao.com/landing/series/poster/page/landing/19886/"
     }
   ],
-  "71091169": [
-    {
-      "bannerUid": "223983",
-      "title": "오빠 대란",
-      "link": "https://page.kakao.com/landing/series/list/page/landing/19837/"
-    }
-  ],
+  "71091169": [],
   "71096813": [],
   "71132597": [
     {
@@ -1890,13 +1860,7 @@
   ],
   "71247024": [],
   "71288571": [],
-  "71303946": [
-    {
-      "bannerUid": "223450",
-      "title": "왕은 길위에서 태어난다",
-      "link": "https://page.kakao.com/landing/series/list/page/landing/19798/"
-    }
-  ],
+  "71303946": [],
   "71312857": [],
   "71326912": [],
   "71339579": [
@@ -1906,16 +1870,20 @@
       "link": "https://page.kakao.com/landing/series/list/page/landing/19780/"
     }
   ],
-  "71357137": [
+  "71357137": [],
+  "71392073": [],
+  "71394872": [
     {
-      "bannerUid": "222706",
-      "title": "빌어먹을 환생2",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=a0b0ccc474ed991d56a7e96d94e96e6b"
+      "bannerUid": "225289",
+      "title": "주말엔 카카페에서!",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=2f96536b655cd8b7c7c10458e08b6e2b"
+    },
+    {
+      "bannerUid": "224388",
+      "title": "[12월 이달의 신작]",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=8181e53db1426a4c56ec0afde39e442c"
     }
   ],
-  "71360173": [],
-  "71392073": [],
-  "71392074": [],
   "71398983": [],
   "71405951": [
     {
@@ -1928,7 +1896,7 @@
   "71413484": [],
   "71416994": [
     {
-      "bannerUid": "225234",
+      "bannerUid": "225289",
       "title": "주말엔 카카페에서!",
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=2f96536b655cd8b7c7c10458e08b6e2b"
     },
@@ -1955,6 +1923,7 @@
       "link": "https://page.kakao.com/landing/series/list/page/landing/19803/"
     }
   ],
+  "71430117": [],
   "71433932": [],
   "71445390": [
     {
@@ -1964,6 +1933,11 @@
     }
   ],
   "71447771": [
+    {
+      "bannerUid": "225289",
+      "title": "주말엔 카카페에서!",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=2f96536b655cd8b7c7c10458e08b6e2b"
+    },
     {
       "bannerUid": "223217",
       "title": "초신작 아카이빙",
@@ -1990,7 +1964,7 @@
   ],
   "71466395": [
     {
-      "bannerUid": "225234",
+      "bannerUid": "225289",
       "title": "주말엔 카카페에서!",
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=2f96536b655cd8b7c7c10458e08b6e2b"
     },
@@ -2001,11 +1975,6 @@
     }
   ],
   "71481606": [
-    {
-      "bannerUid": "225234",
-      "title": "주말엔 카카페에서!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=2f96536b655cd8b7c7c10458e08b6e2b"
-    },
     {
       "bannerUid": "224448",
       "title": "천마탑 입덕 열차🚂",
@@ -2022,11 +1991,6 @@
   "71483628": [],
   "71483697": [
     {
-      "bannerUid": "225234",
-      "title": "주말엔 카카페에서!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=2f96536b655cd8b7c7c10458e08b6e2b"
-    },
-    {
       "bannerUid": "223975",
       "title": "내 발바닥 좀 그만…",
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=f23950c02680fc37e4773050a9aa5bc6"
@@ -2037,18 +2001,25 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=e18b83be389749c49f7bbdf1c6497cab"
     }
   ],
-  "71493250": [],
   "71506646": [
-    {
-      "bannerUid": "225234",
-      "title": "주말엔 카카페에서!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=2f96536b655cd8b7c7c10458e08b6e2b"
-    },
     {
       "bannerUid": "224879",
       "title": "불순한 치료",
       "link": "https://page.kakao.com/landing/series/list/page/landing/19907/"
     }
   ],
+  "71522768": [
+    {
+      "bannerUid": "225289",
+      "title": "주말엔 카카페에서!",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=2f96536b655cd8b7c7c10458e08b6e2b"
+    },
+    {
+      "bannerUid": "225088",
+      "title": "배신당한 성녀는 복수…",
+      "link": "https://page.kakao.com/landing/series/list/page/landing/19916/"
+    }
+  ],
+  "71632054": [],
   "71638313": []
 }

@@ -10,7 +10,7 @@
     "waitFreeType": "3다무",
     "ageRating": null,
     "isNewRelease": false,
-    "hasNewEpisode": true,
+    "hasNewEpisode": false,
     "change": {
       "type": "same",
       "amount": null
@@ -61,7 +61,7 @@
     "waitFreeType": "3다무",
     "ageRating": null,
     "isNewRelease": false,
-    "hasNewEpisode": false,
+    "hasNewEpisode": true,
     "change": {
       "type": "same",
       "amount": null
@@ -129,7 +129,7 @@
     "waitFreeType": "기다무",
     "ageRating": null,
     "isNewRelease": false,
-    "hasNewEpisode": true,
+    "hasNewEpisode": false,
     "change": {
       "type": "same",
       "amount": null
@@ -137,6 +137,23 @@
   },
   {
     "rank": 9,
+    "workId": "67671194",
+    "title": "창귀무쌍",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cOXF9m/dJMcag1oJ9j/e3uPKmwudUJYGiTHQlKhS0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "3다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 4
+    }
+  },
+  {
+    "rank": 10,
     "workId": "59153035",
     "title": "천광명월",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=zVYT6/hAC1R3uUbd/uHkjXrshasME0xWoGP4tpk&filename=th3",
@@ -148,12 +165,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "down",
+      "amount": 1
     }
   },
   {
-    "rank": 10,
+    "rank": 11,
     "workId": "55989064",
     "title": "의원, 다시 살다",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bO3it6/dJMcaas0ZyH/0d1WUOZIkYMwvAcBNK2Xz0&filename=th3",
@@ -163,14 +180,14 @@
     "waitFreeType": "기다무",
     "ageRating": null,
     "isNewRelease": false,
-    "hasNewEpisode": true,
+    "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "down",
+      "amount": 1
     }
   },
   {
-    "rank": 11,
+    "rank": 12,
     "workId": "58725187",
     "title": "화타가 된 외과의사",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bQBQ9H/dJMcah4cnvM/WKsmxQzxFMoMARl3aMV2RK&filename=th3",
@@ -182,12 +199,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "down",
+      "amount": 1
     }
   },
   {
-    "rank": 12,
+    "rank": 13,
     "workId": "60564644",
     "title": "대사형 선유",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=6MVzh/hAd438RSOY/LMuaQf2ul7Dsqp4Uq3Wnx1&filename=th3",
@@ -198,23 +215,6 @@
     "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 13,
-    "workId": "67671194",
-    "title": "창귀무쌍",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cOXF9m/dJMcag1oJ9j/e3uPKmwudUJYGiTHQlKhS0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "3다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": true,
     "change": {
       "type": "down",
       "amount": 1
@@ -231,23 +231,6 @@
     "waitFreeType": null,
     "ageRating": "15세",
     "isNewRelease": false,
-    "hasNewEpisode": true,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 15,
-    "workId": "60701523",
-    "title": "무림에 떨어진 현대인",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bUKPWO/dJMcacdz9NE/2qWDfikPuOlymaOvkGcKVk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
       "type": "same",
@@ -255,7 +238,7 @@
     }
   },
   {
-    "rank": 16,
+    "rank": 15,
     "workId": "52226628",
     "title": "아비무쌍",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cKmyEY/hAd4MF3pm6/yp70cnvlauqwkNiQwTSgak&filename=th3",
@@ -272,7 +255,7 @@
     }
   },
   {
-    "rank": 17,
+    "rank": 16,
     "workId": "67498693",
     "title": "기연독식",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ijz6l/dJMcafm10bH/ZJ8uiUCwDG7D3kKbSoHYPk&filename=th3",
@@ -282,10 +265,27 @@
     "waitFreeType": "기다무",
     "ageRating": null,
     "isNewRelease": false,
+    "hasNewEpisode": true,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 17,
+    "workId": "60701523",
+    "title": "무림에 떨어진 현대인",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bUKPWO/dJMcacdz9NE/2qWDfikPuOlymaOvkGcKVk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 1
+      "amount": 2
     }
   },
   {
@@ -307,23 +307,6 @@
   },
   {
     "rank": 19,
-    "workId": "56952321",
-    "title": "낭선기환담",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ikn6m/dJMb9XYww2n/NxHDCU5pU8kVD30ktjU2kk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 20,
     "workId": "63302278",
     "title": "흑백무제",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bxhs3J/dJMcahri234/k2SEA3PZpmG3Kth4NUBojk&filename=th3",
@@ -335,8 +318,25 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 20,
+    "workId": "56952321",
+    "title": "낭선기환담",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ikn6m/dJMb9XYww2n/NxHDCU5pU8kVD30ktjU2kk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
     }
   },
   {
@@ -384,7 +384,7 @@
     "waitFreeType": "기다무",
     "ageRating": null,
     "isNewRelease": false,
-    "hasNewEpisode": false,
+    "hasNewEpisode": true,
     "change": {
       "type": "same",
       "amount": null
@@ -401,7 +401,7 @@
     "waitFreeType": "3다무",
     "ageRating": null,
     "isNewRelease": false,
-    "hasNewEpisode": true,
+    "hasNewEpisode": false,
     "change": {
       "type": "same",
       "amount": null
@@ -420,8 +420,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -437,29 +437,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 27,
-    "workId": "69494486",
-    "title": "제암진천경",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bXl4Zi/dJMcahZfIiO/F9fV9cv223LPC7ZtGruX6k&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 28,
     "workId": "59492385",
     "title": "무신귀환록",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=z5Ev2/dJMb85I7J88/kbvxxqT4KQWwoYKR1xeaq1&filename=th3",
@@ -471,12 +454,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
+      "type": "up",
       "amount": 1
     }
   },
   {
-    "rank": 29,
+    "rank": 28,
     "workId": "64167676",
     "title": "남궁세가 천재 외손자",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=WDHjV/hAd4NZAtGH/m0k4treBWpBKDz23IGkkYk&filename=th3",
@@ -488,8 +471,25 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 29,
+    "workId": "65653266",
+    "title": "천하제일 무공교관",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bFLv2Z/dJMb990eOpF/rl0eg6OPAKaGdpJmyNdBKk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 2
     }
   },
   {
@@ -505,29 +505,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 31,
-    "workId": "65653266",
-    "title": "천하제일 무공교관",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bFLv2Z/dJMb990eOpF/rl0eg6OPAKaGdpJmyNdBKk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 32,
     "workId": "70277593",
     "title": "적룡무제",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=lWPPS/dJMcajp9Hji/TrejkSvm1Y53R5QZkWzKt1&filename=th3",
@@ -539,12 +522,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 1
     }
   },
   {
-    "rank": 33,
+    "rank": 32,
     "workId": "69115333",
     "title": "대사형 이회",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=nI3s3/dJMcaayul4w/RkYOuul4S7pgTK4WUfd9N1&filename=th3",
@@ -556,8 +539,25 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 33,
+    "workId": "69494486",
+    "title": "제암진천경",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bXl4Zi/dJMcahZfIiO/F9fV9cv223LPC7ZtGruX6k&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 6
     }
   },
   {
@@ -613,23 +613,6 @@
   },
   {
     "rank": 37,
-    "workId": "55123570",
-    "title": "마황의 귀환",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=mRYOn/hAd4mU3kCj/Q0t0vGI3BgiVFhygyOVB50&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 38,
     "workId": "51526841",
     "title": "신마경천기",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=AIBWG/hAd4l9FAqN/iLpIOCEtqDWo3YkRtKHBI0&filename=th3",
@@ -641,8 +624,25 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 38,
+    "workId": "55123570",
+    "title": "마황의 귀환",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=mRYOn/hAd4mU3kCj/Q0t0vGI3BgiVFhygyOVB50&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": true,
+    "change": {
+      "type": "down",
+      "amount": 1
     }
   },
   {
@@ -743,8 +743,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -760,8 +760,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -809,7 +809,7 @@
     "waitFreeType": "기다무",
     "ageRating": "15세",
     "isNewRelease": false,
-    "hasNewEpisode": true,
+    "hasNewEpisode": false,
     "change": {
       "type": "same",
       "amount": null
@@ -843,10 +843,10 @@
     "waitFreeType": "기다무",
     "ageRating": null,
     "isNewRelease": false,
-    "hasNewEpisode": true,
+    "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -860,10 +860,10 @@
     "waitFreeType": "기다무",
     "ageRating": null,
     "isNewRelease": false,
-    "hasNewEpisode": false,
+    "hasNewEpisode": true,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -885,23 +885,6 @@
   },
   {
     "rank": 53,
-    "workId": "48206197",
-    "title": "마검왕",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=doqbOu/hAdNXHRpn7/ljbYEbuECeWHD87l7lI3h1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 54,
     "workId": "71099588",
     "title": "무사정천",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bB4oDx/dJMcabsAY2L/IohWJkKbdi3agqpBdaummK&filename=th3",
@@ -918,10 +901,10 @@
     }
   },
   {
-    "rank": 55,
-    "workId": "62263317",
-    "title": "회귀했더니 무공 천재",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cEYrzc/hAFszzRfMH/ThHKo4rb5XaW6Y0fbY9KH0&filename=th3",
+    "rank": 54,
+    "workId": "48206197",
+    "title": "마검왕",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=doqbOu/hAdNXHRpn7/ljbYEbuECeWHD87l7lI3h1&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -935,10 +918,10 @@
     }
   },
   {
-    "rank": 56,
-    "workId": "65133537",
-    "title": "천마 객잔",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=g71Q9/dJMcab4wIRz/DRKKkZHOwD7yAvo8POjaP1&filename=th3",
+    "rank": 55,
+    "workId": "62263317",
+    "title": "회귀했더니 무공 천재",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cEYrzc/hAFszzRfMH/ThHKo4rb5XaW6Y0fbY9KH0&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -952,7 +935,7 @@
     }
   },
   {
-    "rank": 57,
+    "rank": 56,
     "workId": "59807997",
     "title": "학사신공",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cFmmWz/dJMcagd4217/mKMZHnU4cydFBMurMwBlAk&filename=th3",
@@ -964,8 +947,25 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 57,
+    "workId": "65133537",
+    "title": "천마 객잔",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=g71Q9/dJMcab4wIRz/DRKKkZHOwD7yAvo8POjaP1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
     }
   },
   {
@@ -1015,8 +1015,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 2
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -1032,8 +1032,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -1049,8 +1049,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -1089,23 +1089,6 @@
   },
   {
     "rank": 65,
-    "workId": "49039315",
-    "title": "학사재생",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cQ5Ebv/hAd4QaBWQ7/KlY7ULgAdvzmRJxMQrdXn1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 66,
     "workId": "70425983",
     "title": "황성 죽음을 삼킨 복수 컬렉션",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=brGhDl/dJMcac5we05/VeBBaHubjYMcJvem6vyauk&filename=th3",
@@ -1117,8 +1100,25 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 66,
+    "workId": "49039315",
+    "title": "학사재생",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cQ5Ebv/hAd4QaBWQ7/KlY7ULgAdvzmRJxMQrdXn1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
     }
   },
   {
@@ -1174,23 +1174,6 @@
   },
   {
     "rank": 70,
-    "workId": "61557271",
-    "title": "휘영검전",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Z61yp/hAKLIENrwF/PydkRHODZGjmApxkynfcDK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 71,
     "workId": "56458652",
     "title": "묵향 디 오리진",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bSNGzI/hAd4pRLwEk/QDoUsLdjtp3zks93e83aIK&filename=th3",
@@ -1202,29 +1185,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 1
     }
   },
   {
-    "rank": 72,
-    "workId": "70436764",
-    "title": "마교육제",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=YcCYN/dJMcadclgxD/L6vaKApvwLt3OMpo5Drikk&filename=th3",
+    "rank": 71,
+    "workId": "61557271",
+    "title": "휘영검전",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Z61yp/hAKLIENrwF/PydkRHODZGjmApxkynfcDK&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
     "waitFreeType": "기다무",
-    "ageRating": "15세",
+    "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 2
+      "type": "down",
+      "amount": 1
     }
   },
   {
-    "rank": 73,
+    "rank": 72,
     "workId": "66190904",
     "title": "악인들의 대사형",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Igiem/hAKLANOJQy/SicqJ85k81WK7UjQpzQaOK&filename=th3",
@@ -1237,14 +1220,31 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 2
+      "amount": 1
+    }
+  },
+  {
+    "rank": 73,
+    "workId": "66659332",
+    "title": "환생무신",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=MjRSK/hAL18aYlxV/Z2t5kQxEQo4cAP0CO9xmN0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 3
     }
   },
   {
     "rank": 74,
-    "workId": "69544139",
-    "title": "황성 천하의 변수 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=m0qjR/dJMcaf1r6fL/dIY2RsL5IMWksB22ejKpl1&filename=th3",
+    "workId": "70436764",
+    "title": "마교육제",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=YcCYN/dJMcadclgxD/L6vaKApvwLt3OMpo5Drikk&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -1259,6 +1259,40 @@
   },
   {
     "rank": 75,
+    "workId": "69544139",
+    "title": "황성 천하의 변수 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=m0qjR/dJMcaf1r6fL/dIY2RsL5IMWksB22ejKpl1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 76,
+    "workId": "65262572",
+    "title": "무림맹주 막내제자",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=pC2hw/hAJmKX1SFc/YbFq9vWVtSpE3f4PxPBsqK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 77,
     "workId": "58306830",
     "title": "풍운객잔",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cs0Sr/hAd4wJ7ICf/jAbxd6gbbqx6PeuDKxHko1&filename=th3",
@@ -1275,24 +1309,7 @@
     }
   },
   {
-    "rank": 76,
-    "workId": "66659332",
-    "title": "환생무신",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=MjRSK/hAL18aYlxV/Z2t5kQxEQo4cAP0CO9xmN0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 77,
+    "rank": 78,
     "workId": "56029598",
     "title": "선무제존",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ckPRar/hAd4KuHCTu/x2yzfoKeCO4tTdmJZwuvc1&filename=th3",
@@ -1304,25 +1321,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 78,
-    "workId": "65262572",
-    "title": "무림맹주 막내제자",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=pC2hw/hAJmKX1SFc/YbFq9vWVtSpE3f4PxPBsqK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
       "type": "down",
-      "amount": 2
+      "amount": 1
     }
   },
   {
@@ -1395,6 +1395,23 @@
   },
   {
     "rank": 83,
+    "workId": "50207148",
+    "title": "성무신결",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=eXwF9/hAd4lBRioH/42fl5r60JgyRbPtKe7617k&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 84,
     "workId": "60716852",
     "title": "허약선생",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cnA2aC/hzXav8YcoG/GlP243jXSWZmhqTmGLrkPK&filename=th3",
@@ -1406,25 +1423,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 84,
-    "workId": "50207148",
-    "title": "성무신결",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=eXwF9/hAd4lBRioH/42fl5r60JgyRbPtKe7617k&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": true,
-    "change": {
-      "type": "same",
-      "amount": null
+      "type": "down",
+      "amount": 1
     }
   },
   {
@@ -1440,8 +1440,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 2
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -1474,8 +1474,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -1491,8 +1491,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -1514,40 +1514,6 @@
   },
   {
     "rank": 90,
-    "workId": "60257175",
-    "title": "망향무사",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=hOCxW/hAC1LbR9UH/eF0CCCoG0PGcvXdDpAn481&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 5
-    }
-  },
-  {
-    "rank": 91,
-    "workId": "61132206",
-    "title": "천하제일 의뢰문",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=hPGdQ/hAC1UsoGZ6/VMSKQnMHoL5FCQGlJKr0m0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 92,
     "workId": "63807255",
     "title": "홍도",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bHnDwk/dJMb9LRrHku/YwdKKSuczoQsOsxSyKkF61&filename=th3",
@@ -1559,12 +1525,63 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 91,
+    "workId": "60257175",
+    "title": "망향무사",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=hOCxW/hAC1LbR9UH/eF0CCCoG0PGcvXdDpAn481&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 92,
+    "workId": "61495437",
+    "title": "열 명의 신제들이 모두 내 제자",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bTMp6V/hAdNQWhJql/XtOmi5d3XyaxkVLrbZBhx1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": true,
+    "change": {
+      "type": "up",
+      "amount": 2
     }
   },
   {
     "rank": 93,
+    "workId": "61132206",
+    "title": "천하제일 의뢰문",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=hPGdQ/hAC1UsoGZ6/VMSKQnMHoL5FCQGlJKr0m0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 94,
     "workId": "69329416",
     "title": "황성 결이 다른 무공 컬렉션",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=d0CtVn/dJMcaci0SmJ/vG6ZtVGeNvqZSiEAumPUBK&filename=th3",
@@ -1577,28 +1594,28 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 3
-    }
-  },
-  {
-    "rank": 94,
-    "workId": "61495437",
-    "title": "열 명의 신제들이 모두 내 제자",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bTMp6V/hAdNQWhJql/XtOmi5d3XyaxkVLrbZBhx1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
       "amount": 1
     }
   },
   {
     "rank": 95,
+    "workId": "66853733",
+    "title": "무림 속 공무원으로 살아가는 법",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=IfXK7/hAL2lg8vGN/xbsQ2zoOZoARZwbjZjuB5k&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 96,
     "workId": "69124632",
     "title": "황성 지옥 수련(완) 컬렉션",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=tk3HX/dJMcagSVR6R/r4UrxLCfqxFTqQURIcdoB0&filename=th3",
@@ -1615,58 +1632,7 @@
     }
   },
   {
-    "rank": 96,
-    "workId": "66853733",
-    "title": "무림 속 공무원으로 살아가는 법",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=IfXK7/hAL2lg8vGN/xbsQ2zoOZoARZwbjZjuB5k&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
     "rank": 97,
-    "workId": "60601122",
-    "title": "궁귀검신 2부 : 궁귀의 후예",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=uZDWC/hAC1UlCiNW/K3LRq1HCV3FCYx0WQtj5S1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 98,
-    "workId": "69949735",
-    "title": "괴력난신 무림 외전 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=0peFj/dJMcahFrEdz/2HSy6upKFUr2caNngEQalk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 99,
     "workId": "71134871",
     "title": "항룡유회 (연재)",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=c41dbb/dJMcah7ERBW/VNpjuCcDkFK20WGeRQkXX0&filename=th3",
@@ -1679,28 +1645,45 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 6
+      "amount": 2
+    }
+  },
+  {
+    "rank": 98,
+    "workId": "60601122",
+    "title": "궁귀검신 2부 : 궁귀의 후예",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=uZDWC/hAC1UlCiNW/K3LRq1HCV3FCYx0WQtj5S1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 99,
+    "workId": "69949735",
+    "title": "괴력난신 무림 외전 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=0peFj/dJMcahFrEdz/2HSy6upKFUr2caNngEQalk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
     }
   },
   {
     "rank": 100,
-    "workId": "55989189",
-    "title": "도사강호",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b7pe6Z/hAd4HxXwDX/fKK3TaHc5pWcKf3OJINqS0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "3다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 101,
     "workId": "60297218",
     "title": "악역무쌍",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b9NXl9/hzXarrXcmD/j0ApwbzkS5sFisHv8bOrc0&filename=th3",
@@ -1712,8 +1695,25 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 101,
+    "workId": "55989189",
+    "title": "도사강호",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b7pe6Z/hAd4HxXwDX/fKK3TaHc5pWcKf3OJINqS0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "3다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
     }
   },
   {
@@ -1729,8 +1729,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 3
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -1746,8 +1746,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -1763,8 +1763,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -1780,8 +1780,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -1803,9 +1803,9 @@
   },
   {
     "rank": 107,
-    "workId": "66471819",
-    "title": "반로환동인 줄 알았다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bdxsZx/hAJmEqlBli/qD7cwYOfK9bkUCbojJPGx1&filename=th3",
+    "workId": "70824786",
+    "title": "천하제일로 무림 외전 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=gVxEZ/dJMcajxl9Bv/cGa9fGXkWAGo8c0LJEpnU1&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -1814,15 +1814,15 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 3
     }
   },
   {
     "rank": 108,
-    "workId": "60077993",
-    "title": "곤륜마협",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=duccu/hAd4mtY9R8/avEgrkIR9OaZKxH6wyIEe0&filename=th3",
+    "workId": "51516006",
+    "title": "불사무적",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=J8yDP/hAd4aNP0gJ/56CcLhwIphNyavxIkRnoBk&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -1832,14 +1832,14 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 2
+      "amount": 4
     }
   },
   {
     "rank": 109,
-    "workId": "55531681",
-    "title": "학사귀환",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cnd0Zz/hAd4TZsIxT/b2ILkHK83LUHevcNIUutl0&filename=th3",
+    "workId": "60077993",
+    "title": "곤륜마협",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=duccu/hAd4mtY9R8/avEgrkIR9OaZKxH6wyIEe0&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -1854,9 +1854,9 @@
   },
   {
     "rank": 110,
-    "workId": "70824786",
-    "title": "천하제일로 무림 외전 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=gVxEZ/dJMcajxl9Bv/cGa9fGXkWAGo8c0LJEpnU1&filename=th3",
+    "workId": "66471819",
+    "title": "반로환동인 줄 알았다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bdxsZx/hAJmEqlBli/qD7cwYOfK9bkUCbojJPGx1&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -1866,11 +1866,28 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 1
+      "amount": 3
     }
   },
   {
     "rank": 111,
+    "workId": "55531681",
+    "title": "학사귀환",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cnd0Zz/hAd4TZsIxT/b2ILkHK83LUHevcNIUutl0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 112,
     "workId": "54878314",
     "title": "강호표사",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dZ2zf1/hAdNYte2CP/2NVZbZK7o9UHQQqjjT3nlK&filename=th3",
@@ -1882,25 +1899,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 112,
-    "workId": "51516006",
-    "title": "불사무적",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=J8yDP/hAd4aNP0gJ/56CcLhwIphNyavxIkRnoBk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 3
+      "type": "down",
+      "amount": 1
     }
   },
   {
@@ -1916,8 +1916,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -1950,8 +1950,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 2
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -1973,23 +1973,6 @@
   },
   {
     "rank": 117,
-    "workId": "55478434",
-    "title": "절대무신",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dGaB1c/hAd4zNr3Ae/kZOaO1KK7G93vYwpj8cKD0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 118,
     "workId": "53318356",
     "title": "백련성신",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dlXzr8/hAdNTeps6b/Pk7mKmdxKErcb7tWPBPBq1&filename=th3",
@@ -2001,29 +1984,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 1
     }
   },
   {
-    "rank": 119,
-    "workId": "64037895",
-    "title": "초보무사 일대기",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=qd5SE/hAFszT0zoQ/3y5Z7z5IsYFkNf6GWJV0Wk&filename=th3",
+    "rank": 118,
+    "workId": "55478434",
+    "title": "절대무신",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dGaB1c/hAd4zNr3Ae/kZOaO1KK7G93vYwpj8cKD0&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
     "waitFreeType": "기다무",
-    "ageRating": "15세",
+    "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "down",
+      "amount": 1
     }
   },
   {
-    "rank": 120,
+    "rank": 119,
     "workId": "59742611",
     "title": "빙의검신",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=nEKA5/hAC1LPJ3Tf/JOULp8MUMeVHCaWXiaGIY0&filename=th3",
@@ -2036,7 +2019,24 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 2
+      "amount": 1
+    }
+  },
+  {
+    "rank": 120,
+    "workId": "64037895",
+    "title": "초보무사 일대기",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=qd5SE/hAFszT0zoQ/3y5Z7z5IsYFkNf6GWJV0Wk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
     }
   },
   {
@@ -2052,15 +2052,15 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 122,
-    "workId": "68744265",
-    "title": "황성 천하 해결사 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dKrSD4/dJMcaaduxDO/4y1jXM7ZUlFEm6oV0LBk91&filename=th3",
+    "workId": "68917457",
+    "title": "황성 무의 본질 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=tAymo/dJMcaiv3GPC/VUW4nlTlYoM1IIc45pDdT0&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -2075,9 +2075,9 @@
   },
   {
     "rank": 123,
-    "workId": "68917457",
-    "title": "황성 무의 본질 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=tAymo/dJMcaiv3GPC/VUW4nlTlYoM1IIc45pDdT0&filename=th3",
+    "workId": "68744265",
+    "title": "황성 천하 해결사 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dKrSD4/dJMcaaduxDO/4y1jXM7ZUlFEm6oV0LBk91&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -2087,7 +2087,7 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 2
+      "amount": 1
     }
   },
   {
@@ -2109,74 +2109,6 @@
   },
   {
     "rank": 125,
-    "workId": "63897116",
-    "title": "황성 은둔고수 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=eE1WCp/hAd4mVjKoF/RikzKyStotTbAOI3kfCLJk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 126,
-    "workId": "63092645",
-    "title": "파공검제",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=crkink/dJMb9Lqf1JC/OUksbfunDHVKYo4uuTRo11&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 6
-    }
-  },
-  {
-    "rank": 127,
-    "workId": "69340569",
-    "title": "사대비정 무림 외전 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=mSG9p/dJMcabLqX1J/pPwKTPyqT4gPLqye8VHMjK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 128,
-    "workId": "50676059",
-    "title": "666부대(신연예인지옥)",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=6U577/dJMb8VsTawT/k9w3lWpxzQcmJ5h7mmKa8K&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 129,
     "workId": "62473734",
     "title": "촌검무인",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=C8kuz/hAd4UjMzLz/O4gm8tSgUomC5MCiwZZIi1&filename=th3",
@@ -2189,11 +2121,11 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 2
+      "amount": 4
     }
   },
   {
-    "rank": 130,
+    "rank": 126,
     "workId": "57834975",
     "title": "천년방사",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=iwPYZ/hAd4dDNAUE/GFjxRlqCyS04BOfHM5GsH0&filename=th3",
@@ -2205,8 +2137,76 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
+      "type": "up",
+      "amount": 4
+    }
+  },
+  {
+    "rank": 127,
+    "workId": "50676059",
+    "title": "666부대(신연예인지옥)",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=6U577/dJMb8VsTawT/k9w3lWpxzQcmJ5h7mmKa8K&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
       "amount": 1
+    }
+  },
+  {
+    "rank": 128,
+    "workId": "63897116",
+    "title": "황성 은둔고수 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=eE1WCp/hAd4mVjKoF/RikzKyStotTbAOI3kfCLJk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 3
+    }
+  },
+  {
+    "rank": 129,
+    "workId": "63092645",
+    "title": "파공검제",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=crkink/dJMb9Lqf1JC/OUksbfunDHVKYo4uuTRo11&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 3
+    }
+  },
+  {
+    "rank": 130,
+    "workId": "69340569",
+    "title": "사대비정 무림 외전 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=mSG9p/dJMcabLqX1J/pPwKTPyqT4gPLqye8VHMjK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 3
     }
   },
   {
@@ -2222,8 +2222,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 5
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -2239,12 +2239,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 3
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 133,
+    "workId": "54582757",
+    "title": "생사결: 여래의 복수",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=9lvq2/hzXamxoSX6/lfhcFNnl27vnQYWVmYOAd1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 5
+    }
+  },
+  {
+    "rank": 134,
     "workId": "68347412",
     "title": "황성 검의 음률 컬렉션",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bAKVPp/dJMb99ZlOoF/BG9crpQJa2Ar7qv5WOMGvk&filename=th3",
@@ -2256,25 +2273,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 134,
-    "workId": "56921582",
-    "title": "이희재 삼국지",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=GD72b/hAd4i6clXF/KesC2yO0aaFxGqpYVovexk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 3
+      "type": "down",
+      "amount": 1
     }
   },
   {
@@ -2290,12 +2290,63 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 136,
+    "workId": "56662907",
+    "title": "무인이곽",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cWZVPU/hAd4GTm932/CJtpkxfCpiFU8E9TIYXsqk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "3다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 5
+    }
+  },
+  {
+    "rank": 137,
+    "workId": "56921582",
+    "title": "이희재 삼국지",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=GD72b/hAd4i6clXF/KesC2yO0aaFxGqpYVovexk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 3
+    }
+  },
+  {
+    "rank": 138,
+    "workId": "48475105",
+    "title": "권왕무적",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=EZgED/hAdNTeptpD/BXirboaGLkyMTEcLWYVJbK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 139,
     "workId": "60090816",
     "title": "태극무존",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cWX2m/hAd4RtPU6C/nlfucfZ0RCsRD0DT8erT31&filename=th3",
@@ -2308,58 +2359,7 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 8
-    }
-  },
-  {
-    "rank": 137,
-    "workId": "48475105",
-    "title": "권왕무적",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=EZgED/hAdNTeptpD/BXirboaGLkyMTEcLWYVJbK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 138,
-    "workId": "54582757",
-    "title": "생사결: 여래의 복수",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=9lvq2/hzXamxoSX6/lfhcFNnl27vnQYWVmYOAd1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 4
-    }
-  },
-  {
-    "rank": 139,
-    "workId": "69555509",
-    "title": "삼류반란 무림 외전 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=nHkOa/dJMcaglVqfU/Oc2W260kUzKLcW11CqLpT1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 1
+      "amount": 3
     }
   },
   {
@@ -2375,29 +2375,63 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 2
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 141,
-    "workId": "56662907",
-    "title": "무인이곽",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cWZVPU/hAd4GTm932/CJtpkxfCpiFU8E9TIYXsqk&filename=th3",
+    "workId": "61732159",
+    "title": "무공서고의 주인",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bdj9E6/hAd42B86U2/kSu8NWCO5WlpkTzsRwmFJK&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
-    "waitFreeType": "3다무",
+    "waitFreeType": "기다무",
     "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 2
+      "amount": 3
     }
   },
   {
     "rank": 142,
+    "workId": "69555509",
+    "title": "삼류반란 무림 외전 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=nHkOa/dJMcaglVqfU/Oc2W260kUzKLcW11CqLpT1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 3
+    }
+  },
+  {
+    "rank": 143,
+    "workId": "67655008",
+    "title": "황성 피의 왕좌 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bccjGc/dJMb9WL9GMk/kYR1OR46m4TWQgma0Iy2yk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "same",
+      "amount": null
+    }
+  },
+  {
+    "rank": 144,
     "workId": "68519259",
     "title": "황성 천하주인전 컬렉션",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cBjeJ/dJMcab38uVp/mZyj3aSyRGel0NxqM7gMsk&filename=th3",
@@ -2414,92 +2448,7 @@
     }
   },
   {
-    "rank": 143,
-    "workId": "67655008",
-    "title": "황성 피의 왕좌 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bccjGc/dJMb9WL9GMk/kYR1OR46m4TWQgma0Iy2yk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 144,
-    "workId": "61732159",
-    "title": "무공서고의 주인",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bdj9E6/hAd42B86U2/kSu8NWCO5WlpkTzsRwmFJK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 3
-    }
-  },
-  {
     "rank": 145,
-    "workId": "68152924",
-    "title": "황성 강호패도 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cip38/dJMcacaxikO/D7l9KTycYwNokgQwY5QWCK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 146,
-    "workId": "69950070",
-    "title": "야설록 심판자의 귀환 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bqM7jN/dJMcafARu9z/ZNkC5hEpz1WkijkO9o15KK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 147,
-    "workId": "58228007",
-    "title": "만계 출석 시스템",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=EqTVm/hAC1UTr2SG/CcZnAYkcKr0vrc4kzMW2Y0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 148,
     "workId": "55723566",
     "title": "군림단주",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=eKwRD/hAd4l2V5RL/A1HsfKKgZxG7XMKsqSetgK&filename=th3",
@@ -2512,14 +2461,31 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
+      "amount": 3
+    }
+  },
+  {
+    "rank": 146,
+    "workId": "58228007",
+    "title": "만계 출석 시스템",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=EqTVm/hAC1UTr2SG/CcZnAYkcKr0vrc4kzMW2Y0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": true,
+    "change": {
+      "type": "up",
       "amount": 1
     }
   },
   {
-    "rank": 149,
-    "workId": "69329899",
-    "title": "야설록 천상 귀환록 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bUNLD1/dJMb99UbGGI/mITlEGMuAyROUynHiXIkRK&filename=th3",
+    "rank": 147,
+    "workId": "69950070",
+    "title": "야설록 심판자의 귀환 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bqM7jN/dJMcafARu9z/ZNkC5hEpz1WkijkO9o15KK&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -2529,28 +2495,11 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 150,
-    "workId": "55720111",
-    "title": "천하제일살수",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cqltGm/hAd43OztW4/dqGD1AfOKnbqJU0IF5Zwk1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
       "amount": 1
     }
   },
   {
-    "rank": 151,
+    "rank": 148,
     "workId": "57564428",
     "title": "전신귀환",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bUh58y/hAC1Vx3pq9/9yPVZN8rXxEdZkjvjecUeK&filename=th3",
@@ -2563,11 +2512,79 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 2
+      "amount": 3
+    }
+  },
+  {
+    "rank": 149,
+    "workId": "71401073",
+    "title": "2026 묵검향 무협 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=beeycV/dJMcabzNlFH/UTai6l8R0kM7F0K7wkFFJ0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": true,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 42
+    }
+  },
+  {
+    "rank": 150,
+    "workId": "69329899",
+    "title": "야설록 천상 귀환록 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bUNLD1/dJMb99UbGGI/mITlEGMuAyROUynHiXIkRK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 151,
+    "workId": "55720111",
+    "title": "천하제일살수",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cqltGm/hAd43OztW4/dqGD1AfOKnbqJU0IF5Zwk1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
     }
   },
   {
     "rank": 152,
+    "workId": "68152924",
+    "title": "황성 강호패도 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cip38/dJMcacaxikO/D7l9KTycYwNokgQwY5QWCK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 7
+    }
+  },
+  {
+    "rank": 153,
     "workId": "57407953",
     "title": "역천지존",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=yvJS2/hzXav2bzek/0YrZL8B0YKP1aULWaDkZY0&filename=th3",
@@ -2580,11 +2597,11 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 2
+      "amount": 1
     }
   },
   {
-    "rank": 153,
+    "rank": 154,
     "workId": "59701325",
     "title": "천검기협",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dVI4A5/hAd4o6qxGi/F8aZ6Pqo0FIqfoXrL29HL1&filename=th3",
@@ -2601,7 +2618,7 @@
     }
   },
   {
-    "rank": 154,
+    "rank": 155,
     "workId": "67548129",
     "title": "창천무신2",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Y3ZuT/dJMb9Ljw2nh/e78ahncJgIylkLvBigXTk1&filename=th3",
@@ -2613,12 +2630,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "down",
+      "amount": 1
     }
   },
   {
-    "rank": 155,
+    "rank": 156,
     "workId": "56941637",
     "title": "삼국지 여포전",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dy27de/hAd4VJKtJs/y4PsZPNAx6UrWPhFezgV5k&filename=th3",
@@ -2630,24 +2647,7 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 156,
-    "workId": "67485711",
-    "title": "황성 검은 하늘 아래 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=wiFmc/dJMcabrmaXg/huvgzNrEeEOqUtkW1bzoW1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
+      "type": "down",
       "amount": 1
     }
   },
@@ -2664,15 +2664,15 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 158,
-    "workId": "69544349",
-    "title": "야설록 칼끝에 남은 연심 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=baswrj/dJMcagM0CCF/KN5XdbeiJohQ0vENkNWrT1&filename=th3",
+    "workId": "67485711",
+    "title": "황성 검은 하늘 아래 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=wiFmc/dJMcabrmaXg/huvgzNrEeEOqUtkW1bzoW1&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -2698,8 +2698,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -2715,12 +2715,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 161,
+    "workId": "69544349",
+    "title": "야설록 칼끝에 남은 연심 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=baswrj/dJMcagM0CCF/KN5XdbeiJohQ0vENkNWrT1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 3
+    }
+  },
+  {
+    "rank": 162,
     "workId": "69638770",
     "title": "묵검향 주먹의 신 컬렉션",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=QMmT5/dJMcaasMbEn/nGKWbGkblSncVtkkDTFSv1&filename=th3",
@@ -2732,12 +2749,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "down",
+      "amount": 1
     }
   },
   {
-    "rank": 162,
+    "rank": 163,
     "workId": "54515580",
     "title": "무도독존",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=uDJFO/hAdNSs2DZH/YIv085iKkiwkpohx3Rhz21&filename=th3",
@@ -2749,15 +2766,15 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 16
+      "type": "down",
+      "amount": 1
     }
   },
   {
-    "rank": 163,
-    "workId": "63018521",
-    "title": "동방불패",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=balBGb/hAd4TkThgJ/F5FKxK53idTSHGDWupvCo1&filename=th3",
+    "rank": 164,
+    "workId": "62617381",
+    "title": "질풍패도",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=iKOBB/hAd4rhJNW9/2k5XtZG9fmTKVGTECZquy1&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -2766,12 +2783,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 6
     }
   },
   {
-    "rank": 164,
+    "rank": 165,
     "workId": "55722226",
     "title": "풍혼",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=CoWJv/hzXauoEruj/GtQUqPOi2ql7VKkYBes4gk&filename=th3",
@@ -2784,14 +2801,31 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 2
+      "amount": 1
     }
   },
   {
-    "rank": 165,
-    "workId": "60204422",
-    "title": "난가기연",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ezh9Kw/hAd4DWEhhI/H0pXhPaxyWxtjsGh9K8CGk&filename=th3",
+    "rank": 166,
+    "workId": "63018521",
+    "title": "동방불패",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=balBGb/hAd4TkThgJ/F5FKxK53idTSHGDWupvCo1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 3
+    }
+  },
+  {
+    "rank": 167,
+    "workId": "56792335",
+    "title": "신무천존",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=E1D5C/hzXatwwxmo/XQX3l57EHXwMRYHKxkkfi0&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -2801,28 +2835,11 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 2
+      "amount": 6
     }
   },
   {
-    "rank": 166,
-    "workId": "66441721",
-    "title": "절륜환관",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bT0X4X/hAJrapbKVD/n47abQRONBoMaGpcdjlnHK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 3
-    }
-  },
-  {
-    "rank": 167,
+    "rank": 168,
     "workId": "66263893",
     "title": "천마신교 낙양본부",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=EA6lM/hAMhhZIx2R/jpMN6h7y07sbqR6Ee3DxvK&filename=th3",
@@ -2834,12 +2851,63 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 3
+      "type": "down",
+      "amount": 1
     }
   },
   {
-    "rank": 168,
+    "rank": 169,
+    "workId": "54072730",
+    "title": "왕이 돌아왔도다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bCrVgz/hAd4KBtdqj/qOLTjIVJGvEEgQAbfb9spK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "3다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "same",
+      "amount": null
+    }
+  },
+  {
+    "rank": 170,
+    "workId": "60204422",
+    "title": "난가기연",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ezh9Kw/hAd4DWEhhI/H0pXhPaxyWxtjsGh9K8CGk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 5
+    }
+  },
+  {
+    "rank": 171,
+    "workId": "60513863",
+    "title": "아! 형산파",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Ju2Ss/hAdNUYE7Gv/JbLT4qIiKWtnDqPQv6wxn0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "same",
+      "amount": null
+    }
+  },
+  {
+    "rank": 172,
     "workId": "55114980",
     "title": "괴",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bfkHxM/hAd4uleuRY/jTjuFqyGl8WVDKYHaWOoU1&filename=th3",
@@ -2856,88 +2924,20 @@
     }
   },
   {
-    "rank": 169,
-    "workId": "54072730",
-    "title": "왕이 돌아왔도다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bCrVgz/hAd4KBtdqj/qOLTjIVJGvEEgQAbfb9spK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "3다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 4
-    }
-  },
-  {
-    "rank": 170,
-    "workId": "62617381",
-    "title": "질풍패도",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=iKOBB/hAd4rhJNW9/2k5XtZG9fmTKVGTECZquy1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 4
-    }
-  },
-  {
-    "rank": 171,
-    "workId": "60513863",
-    "title": "아! 형산파",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Ju2Ss/hAdNUYE7Gv/JbLT4qIiKWtnDqPQv6wxn0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 172,
-    "workId": "67301030",
-    "title": "황성 월령(月影) 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=izbqb/dJMb9N9rBmU/Li78qUuAx0NXco8vKLbnE1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 1
-    }
-  },
-  {
     "rank": 173,
-    "workId": "56792335",
-    "title": "신무천존",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=E1D5C/hzXatwwxmo/XQX3l57EHXwMRYHKxkkfi0&filename=th3",
+    "workId": "66441721",
+    "title": "절륜환관",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bT0X4X/hAJrapbKVD/n47abQRONBoMaGpcdjlnHK&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
     "waitFreeType": "기다무",
-    "ageRating": "15세",
+    "ageRating": null,
     "isNewRelease": false,
-    "hasNewEpisode": true,
+    "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "down",
+      "amount": 7
     }
   },
   {
@@ -2953,46 +2953,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 3
-    }
-  },
-  {
-    "rank": 175,
-    "workId": "47178813",
-    "title": "붉은 매",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cN2Cuv/dJMb9VzDBAT/DPmPLArnv1orqwrWezEOv1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
       "type": "same",
       "amount": null
     }
   },
   {
-    "rank": 176,
-    "workId": "63874446",
-    "title": "천재 장로 제자수련기",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dxFcyt/dJMb9XqGB5p/SpNbDRK8hIPPLgB0oS9CE0&filename=th3",
+    "rank": 175,
+    "workId": "67301030",
+    "title": "황성 월령(月影) 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=izbqb/dJMb9N9rBmU/Li78qUuAx0NXco8vKLbnE1&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
     "waitFreeType": "기다무",
-    "ageRating": null,
+    "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 8
+      "amount": 3
     }
   },
   {
-    "rank": 177,
+    "rank": 176,
     "workId": "54254274",
     "title": "풍운전신",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=vyJoY/hAd43HNRq2/sKBHlzMHyxXAkzz9efL7W1&filename=th3",
@@ -3005,11 +2988,45 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 6
+      "amount": 1
+    }
+  },
+  {
+    "rank": 177,
+    "workId": "47178813",
+    "title": "붉은 매",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cN2Cuv/dJMb9VzDBAT/DPmPLArnv1orqwrWezEOv1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 2
     }
   },
   {
     "rank": 178,
+    "workId": "55984086",
+    "title": "대사형",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=i01NI/hAd4U49b4n/OU7ktFgiCgHQU0ZCLIBPV1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 179,
     "workId": "53970251",
     "title": "사류무사",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bYcQfY/hAd4nsTuPb/XuqWubr4fXBCSXWimGPe9k&filename=th3",
@@ -3026,10 +3043,10 @@
     }
   },
   {
-    "rank": 179,
-    "workId": "55984086",
-    "title": "대사형",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=i01NI/hAd4U49b4n/OU7ktFgiCgHQU0ZCLIBPV1&filename=th3",
+    "rank": 180,
+    "workId": "55493349",
+    "title": "쿵푸컴퍼니",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bUzEnd/hAd4F70W17/OGOCILXE6WTi2YkDs55jEK&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -3038,12 +3055,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 8
     }
   },
   {
-    "rank": 180,
+    "rank": 181,
     "workId": "57474947",
     "title": "신마",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=CC8kK/hAd4r9T0OP/kWARJc9HD3yyEIxxykk3s0&filename=th3",
@@ -3056,11 +3073,11 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 4
+      "amount": 1
     }
   },
   {
-    "rank": 181,
+    "rank": 182,
     "workId": "60155184",
     "title": "격투 챔피언, 무림에 가다",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=fCmyO/hAd4eW06PK/reUkmcKAF1u8iKoRQ0pAP0&filename=th3",
@@ -3072,66 +3089,15 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 182,
-    "workId": "61761390",
-    "title": "화산질풍검",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b9qB9N/hAd4qb30f1/aU7OQGkAETGJ5MAAMShBqk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 7
+      "type": "down",
+      "amount": 1
     }
   },
   {
     "rank": 183,
-    "workId": "48080094",
-    "title": "무제 [개정판, 고화질]",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ept6VE/dJMb89Sc2oK/lhH0dJcq8GJBAHxSQkPPU1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 3
-    }
-  },
-  {
-    "rank": 184,
     "workId": "56136931",
     "title": "신수제일검",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=8xGxq/hAC1OeC6ck/aJm1bRBQoTh2lipFWTcbc0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 15
-    }
-  },
-  {
-    "rank": 185,
-    "workId": "57909581",
-    "title": "종횡구주",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=v5t89/hAd4UD5ytw/LC7lp3ftyLYieJqf8DtaR1&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -3145,7 +3111,109 @@
     }
   },
   {
+    "rank": 184,
+    "workId": "63874446",
+    "title": "천재 장로 제자수련기",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dxFcyt/dJMb9XqGB5p/SpNbDRK8hIPPLgB0oS9CE0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 8
+    }
+  },
+  {
+    "rank": 185,
+    "workId": "61761390",
+    "title": "화산질풍검",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b9qB9N/hAd4qb30f1/aU7OQGkAETGJ5MAAMShBqk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 3
+    }
+  },
+  {
     "rank": 186,
+    "workId": "63921074",
+    "title": "천사혈성",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=UoRnt/hAd4hfoAuV/rwBk9Mnzmq5PK5pZYxoSg1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 187,
+    "workId": "67297357",
+    "title": "개방귀환",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=x6Tli/dJMb9jtKGl4/DmwS1wLNdiyPOfoo4chNE1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 188,
+    "workId": "48080094",
+    "title": "무제 [개정판, 고화질]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ept6VE/dJMb89Sc2oK/lhH0dJcq8GJBAHxSQkPPU1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 5
+    }
+  },
+  {
+    "rank": 189,
+    "workId": "57909581",
+    "title": "종횡구주",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=v5t89/hAd4UD5ytw/LC7lp3ftyLYieJqf8DtaR1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 4
+    }
+  },
+  {
+    "rank": 190,
     "workId": "69124699",
     "title": "야설록 마교 처리반 컬렉션",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b5yaqf/dJMcaiDd5CO/ckIEdZBaw3ZSGPFzerndn0&filename=th3",
@@ -3162,92 +3230,7 @@
     }
   },
   {
-    "rank": 187,
-    "workId": "63921074",
-    "title": "천사혈성",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=UoRnt/hAd4hfoAuV/rwBk9Mnzmq5PK5pZYxoSg1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 3
-    }
-  },
-  {
-    "rank": 188,
-    "workId": "55493349",
-    "title": "쿵푸컴퍼니",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bUzEnd/hAd4F70W17/OGOCILXE6WTi2YkDs55jEK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 189,
-    "workId": "67297357",
-    "title": "개방귀환",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=x6Tli/dJMb9jtKGl4/DmwS1wLNdiyPOfoo4chNE1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 190,
-    "workId": "66143747",
-    "title": "황성 군계일학 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=RC8J7/hAJjMWbZ6t/QNrRxirlQiqBkTcodb12VK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 5
-    }
-  },
-  {
     "rank": 191,
-    "workId": "71401073",
-    "title": "2026 묵검향 무협 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=beeycV/dJMcabzNlFH/UTai6l8R0kM7F0K7wkFFJ0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": true,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
-    "rank": 192,
     "workId": "57561170",
     "title": "호위무사",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=1kwyX/hAC1SOSlsw/43kBoMva7D46w8rhkKUGwK&filename=th3",
@@ -3256,6 +3239,23 @@
     "waitFree": true,
     "waitFreeType": "기다무",
     "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 192,
+    "workId": "66143747",
+    "title": "황성 군계일학 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=RC8J7/hAJjMWbZ6t/QNrRxirlQiqBkTcodb12VK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
@@ -3276,15 +3276,15 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 194,
-    "workId": "68912329",
-    "title": "야설록 다시 깨어난 검 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cnKMbo/dJMcacQdwjO/RPBu9ik1bxMY1VpjgHjkak&filename=th3",
+    "workId": "65964608",
+    "title": "황성 절대강자 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=fSiZu/hAJrOmJ9tV/wpbs2bTMDqpGgGIDzBUe8K&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -3293,15 +3293,15 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 3
+      "type": "up",
+      "amount": 1
     }
   },
   {
     "rank": 195,
-    "workId": "65964608",
-    "title": "황성 절대강자 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=fSiZu/hAJrOmJ9tV/wpbs2bTMDqpGgGIDzBUe8K&filename=th3",
+    "workId": "68912329",
+    "title": "야설록 다시 깨어난 검 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cnKMbo/dJMcacQdwjO/RPBu9ik1bxMY1VpjgHjkak&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -3327,63 +3327,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 197,
-    "workId": "62800304",
-    "title": "사신",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bgD7Vc/hAd4sudsDI/63ZCgzkZ8fI4hbKBkjqnK0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 198,
-    "workId": "66100783",
-    "title": "검은 여우 독심호리:곤륜검선 백병지주",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=itXAl/hAJraP8tGM/19eo56TyLvMQfdUFTDYib0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 199,
-    "workId": "64903372",
-    "title": "황성 전지전능 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=vvPRk/hAFPP3hPjc/srJWuOb2tPvH4SB7304xwK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 6
-    }
-  },
-  {
-    "rank": 200,
     "workId": "63924220",
     "title": "삼국지 여포의 인생 시뮬레이터",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=j5ioO/hAJrMP3ngU/cSHupJi2V5bKZPHekguhZ1&filename=th3",
@@ -3396,11 +3345,79 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
+      "amount": 3
+    }
+  },
+  {
+    "rank": 198,
+    "workId": "57837211",
+    "title": "창천무신",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=pLDch/dJMb9XYxZCk/KsZMmKF9iwR3MskSKGm0t1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 8
+    }
+  },
+  {
+    "rank": 199,
+    "workId": "54836562",
+    "title": "남궁세가 소공자",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ddBnKJ/hAd4HksoZM/IezpyoJ8XChvJMhQaUYRHk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "3다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 9
+    }
+  },
+  {
+    "rank": 200,
+    "workId": "66100783",
+    "title": "검은 여우 독심호리:곤륜검선 백병지주",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=itXAl/hAJraP8tGM/19eo56TyLvMQfdUFTDYib0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
       "amount": 2
     }
   },
   {
     "rank": 201,
+    "workId": "53504913",
+    "title": "장봉행",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bs3Vu2/hAd4F1gawa/a9cyUntpVuSjHBQokHz14K&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 4
+    }
+  },
+  {
+    "rank": 202,
     "workId": "70363076",
     "title": "십만마도",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b4SEw0/dJMcaiq5aTI/kDs9FuxomImxMgzvE4wLl1&filename=th3",
@@ -3413,41 +3430,24 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 6
-    }
-  },
-  {
-    "rank": 202,
-    "workId": "70823387",
-    "title": "야설록 고통을 삼킨 초인 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=deFu7/dJMcahMTIsB/7FGwhDpgsMHpBixghEocnK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 4
+      "amount": 1
     }
   },
   {
     "rank": 203,
-    "workId": "63494612",
-    "title": "남궁세가 건달공자",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ds6M0F/hAd4Y7yxb7/wktZyHb6ZaCTYL1bLuv7i1&filename=th3",
+    "workId": "62800304",
+    "title": "사신",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bgD7Vc/hAd4sudsDI/63ZCgzkZ8fI4hbKBkjqnK0&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 2
+      "type": "down",
+      "amount": 6
     }
   },
   {
@@ -3463,15 +3463,15 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 205,
-    "workId": "53504913",
-    "title": "장봉행",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bs3Vu2/hAd4F1gawa/a9cyUntpVuSjHBQokHz14K&filename=th3",
+    "workId": "70823387",
+    "title": "야설록 고통을 삼킨 초인 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=deFu7/dJMcahMTIsB/7FGwhDpgsMHpBixghEocnK&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -3480,29 +3480,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
+      "type": "down",
       "amount": 3
     }
   },
   {
     "rank": 206,
-    "workId": "57837211",
-    "title": "창천무신",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=pLDch/dJMb9XYxZCk/KsZMmKF9iwR3MskSKGm0t1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 5
-    }
-  },
-  {
-    "rank": 207,
     "workId": "65408847",
     "title": "치혼",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cJTLaC/hAKLEJmKok/0m1bReMQa4lYIkdKANhSr1&filename=th3",
@@ -3514,32 +3497,15 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 3
+      "type": "up",
+      "amount": 1
     }
   },
   {
-    "rank": 208,
-    "workId": "54836562",
-    "title": "남궁세가 소공자",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ddBnKJ/hAd4HksoZM/IezpyoJ8XChvJMhQaUYRHk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "3다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 209,
-    "workId": "66404489",
-    "title": "황성 신화의 시작 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=jLEGC/hAMhruymSr/92vQ1MBMIewBQnhaio3rKk&filename=th3",
+    "rank": 207,
+    "workId": "64903372",
+    "title": "황성 전지전능 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=vvPRk/hAFPP3hPjc/srJWuOb2tPvH4SB7304xwK&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -3548,12 +3514,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "down",
+      "amount": 8
     }
   },
   {
-    "rank": 210,
+    "rank": 208,
+    "workId": "49019418",
+    "title": "마법사 무림에 가다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=byELSj/hAd4HSgrVF/91luGcp1Im4RnyqTlLii11&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 4
+    }
+  },
+  {
+    "rank": 209,
     "workId": "66834607",
     "title": "황성 명예회복 컬렉션",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=doX475/hAL2dXGvG8/vwiOaaSG5AdyCEGoP1vcsK&filename=th3",
@@ -3565,12 +3548,63 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 210,
+    "workId": "66404489",
+    "title": "황성 신화의 시작 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=jLEGC/hAMhruymSr/92vQ1MBMIewBQnhaio3rKk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
     }
   },
   {
     "rank": 211,
+    "workId": "63494612",
+    "title": "남궁세가 건달공자",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ds6M0F/hAd4Y7yxb7/wktZyHb6ZaCTYL1bLuv7i1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 8
+    }
+  },
+  {
+    "rank": 212,
+    "workId": "57372163",
+    "title": "황성 지존귀환 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dHk9Zv/hAC1UFVhQh/JBDrQon3KQEtWPoRCqiKGk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 213,
     "workId": "59789966",
     "title": "뢰신전기",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bsK8ka/hAd423ckLQ/ZuglICXrWGYc45I8WtkXP1&filename=th3",
@@ -3583,41 +3617,7 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 4
-    }
-  },
-  {
-    "rank": 212,
-    "workId": "49019418",
-    "title": "마법사 무림에 가다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=byELSj/hAd4HSgrVF/91luGcp1Im4RnyqTlLii11&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 11
-    }
-  },
-  {
-    "rank": 213,
-    "workId": "57372163",
-    "title": "황성 지존귀환 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dHk9Zv/hAC1UFVhQh/JBDrQon3KQEtWPoRCqiKGk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 1
+      "amount": 2
     }
   },
   {
@@ -3633,12 +3633,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 215,
+    "workId": "61572364",
+    "title": "검신",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dPR6T/hAd4ViHFcX/3a9PvflHcMG3xzkOKLhjqK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 3
+    }
+  },
+  {
+    "rank": 216,
     "workId": "58059601",
     "title": "10만 년째 오늘을 살던 놈",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bICcNn/hAd40RQbv5/2DsxW1EYNKsQ6xe3WQ4Qck&filename=th3",
@@ -3651,24 +3668,7 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 216,
-    "workId": "57757903",
-    "title": "황성 패왕무적 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=XaPL9/dJMb9fdOUmc/Ymm8RbKJCQS9uNiKQ1cqY1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 2
+      "amount": 1
     }
   },
   {
@@ -3684,114 +3684,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 5
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 218,
-    "workId": "61572364",
-    "title": "검신",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dPR6T/hAd4ViHFcX/3a9PvflHcMG3xzkOKLhjqK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 219,
-    "workId": "57520768",
-    "title": "퀘스트: 지상 최고의 산적",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=mtFMH/hAd40xw9DR/6NWUETnAHyG5P0cukNtLQ1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 220,
-    "workId": "61043193",
-    "title": "묵검향 무협입문 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=GfheN/hAd4B5BJLX/1c6JrvIKiF5PnyZz4s2tpk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 221,
-    "workId": "64163427",
-    "title": "무림살롱",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dO8XqP/hAFsGeqbu7/J9bqDcJMfrFUsIYpt0fey0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 222,
-    "workId": "58424714",
-    "title": "태상교주 숙수되다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dbKhJ9/hAd4YT1sTv/ZghndvN61WKf5XTdnmgBak&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 223,
-    "workId": "58493971",
-    "title": "천하제일 표사",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=lOkwf/hAd4BR3akM/Q0VFzeUbVdgXOApp57Oq7k&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 224,
     "workId": "56235400",
     "title": "화룡왕",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bgPVgM/hAd4aG7o7a/rYQjmuxIVZjYXDVRB8dVYk&filename=th3",
@@ -3804,14 +3702,14 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 4
+      "amount": 6
     }
   },
   {
-    "rank": 225,
-    "workId": "65634426",
-    "title": "빙공의 대가",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cnVj9/hAJmBGUmn9/JjAjXXTMrQwHX2xZBUG2w1&filename=th3",
+    "rank": 219,
+    "workId": "61043193",
+    "title": "묵검향 무협입문 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=GfheN/hAd4B5BJLX/1c6JrvIKiF5PnyZz4s2tpk&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -3825,7 +3723,126 @@
     }
   },
   {
+    "rank": 220,
+    "workId": "57520768",
+    "title": "퀘스트: 지상 최고의 산적",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=mtFMH/hAd40xw9DR/6NWUETnAHyG5P0cukNtLQ1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 221,
+    "workId": "57757903",
+    "title": "황성 패왕무적 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=XaPL9/dJMb9fdOUmc/Ymm8RbKJCQS9uNiKQ1cqY1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 5
+    }
+  },
+  {
+    "rank": 222,
+    "workId": "58493971",
+    "title": "천하제일 표사",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=lOkwf/hAd4BR3akM/Q0VFzeUbVdgXOApp57Oq7k&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 223,
+    "workId": "65634426",
+    "title": "빙공의 대가",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cnVj9/hAJmBGUmn9/JjAjXXTMrQwHX2xZBUG2w1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 224,
+    "workId": "64163427",
+    "title": "무림살롱",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dO8XqP/hAFsGeqbu7/J9bqDcJMfrFUsIYpt0fey0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 3
+    }
+  },
+  {
+    "rank": 225,
+    "workId": "58424714",
+    "title": "태상교주 숙수되다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dbKhJ9/hAd4YT1sTv/ZghndvN61WKf5XTdnmgBak&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 3
+    }
+  },
+  {
     "rank": 226,
+    "workId": "65775303",
+    "title": "황성 무적괴물 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=GyL2N/hAJjG2C8pi/jdz6uPPjR58DX3ikhkzOf1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 227,
     "workId": "62955047",
     "title": "패왕투",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dyEkEk/hzXapAS98K/X2L5CJxzKoibe4St4u8QeK&filename=th3",
@@ -3838,24 +3855,7 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 227,
-    "workId": "65775303",
-    "title": "황성 무적괴물 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=GyL2N/hAJjG2C8pi/jdz6uPPjR58DX3ikhkzOf1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 2
+      "amount": 1
     }
   },
   {
@@ -3871,25 +3871,25 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 229,
-    "workId": "57933592",
-    "title": "의원귀환",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b54Zme/hzXapt8ezM/tftPjg1Hz6WilmI7GSqjTk&filename=th3",
+    "workId": "59152017",
+    "title": "천사지인",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=0O3xA/hAFrPQJPQs/LQnkNxmVOWFF6AmiVBtLuk&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
     "waitFreeType": "기다무",
-    "ageRating": null,
+    "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 11
+      "type": "up",
+      "amount": 2
     }
   },
   {
@@ -3905,15 +3905,15 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 231,
-    "workId": "59152017",
-    "title": "천사지인",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=0O3xA/hAFrPQJPQs/LQnkNxmVOWFF6AmiVBtLuk&filename=th3",
+    "workId": "63446539",
+    "title": "신궁전설",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=kfvSN/hAd4b0keJE/tPSOEPoFakdqhM2plAj1qK&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -3923,7 +3923,7 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 1
+      "amount": 2
     }
   },
   {
@@ -3939,46 +3939,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 2
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 233,
-    "workId": "63446539",
-    "title": "신궁전설",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=kfvSN/hAd4b0keJE/tPSOEPoFakdqhM2plAj1qK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 234,
-    "workId": "61860485",
-    "title": "학사신공 선계편",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=29sQr/hAd47wHxj1/PWPKkGrD345fJPrra23SIK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 3
-    }
-  },
-  {
-    "rank": 235,
     "workId": "56993394",
     "title": "황성 일취월장 컬렉션",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bGJvP1/dJMb8YwnGJR/2ca8k6vFCNH1XQe12KLVb1&filename=th3",
@@ -3990,12 +3956,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
+      "type": "up",
       "amount": 2
     }
   },
   {
-    "rank": 236,
+    "rank": 234,
+    "workId": "69208829",
+    "title": "묵검향 불멸자 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=uuy4H/dJMcadB8Lhl/nj7UkERTUpNWyQCqftCx6k&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 5
+    }
+  },
+  {
+    "rank": 235,
     "workId": "55783243",
     "title": "마황귀환록",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=7oChc/hAd4VpsNwG/nWzpqBqKvNQoMkSZgcJhOK&filename=th3",
@@ -4007,8 +3990,25 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
+      "type": "up",
       "amount": 1
+    }
+  },
+  {
+    "rank": 236,
+    "workId": "65555486",
+    "title": "황성 폭풍일격 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=DdDzr/hAFPJ3spKd/KAnAkXHhbvWCoeclJlMQyK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 6
     }
   },
   {
@@ -4024,12 +4024,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 238,
+    "workId": "57933592",
+    "title": "의원귀환",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b54Zme/hzXapt8ezM/tftPjg1Hz6WilmI7GSqjTk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 9
+    }
+  },
+  {
+    "rank": 239,
     "workId": "63500261",
     "title": "사마쌍협",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=2r3Z8/hAd423b7ND/sjdcyKmHlKRyf93YGfxCpk&filename=th3",
@@ -4042,45 +4059,11 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 239,
-    "workId": "69208829",
-    "title": "묵검향 불멸자 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=uuy4H/dJMcadB8Lhl/nj7UkERTUpNWyQCqftCx6k&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 2
+      "amount": 1
     }
   },
   {
     "rank": 240,
-    "workId": "62455315",
-    "title": "백타무적",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=xmogk/hAd4YzIHhb/9dkFI3uW0G76kskVh3UyFk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 3
-    }
-  },
-  {
-    "rank": 241,
     "workId": "69109802",
     "title": "파천행로",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=GXVKe/dJMb99TLqnj/vvLaFG88L6yAANfAvvUBE0&filename=th3",
@@ -4092,15 +4075,32 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 241,
+    "workId": "61860485",
+    "title": "학사신공 선계편",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=29sQr/hAd47wHxj1/PWPKkGrD345fJPrra23SIK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
       "type": "down",
-      "amount": 2
+      "amount": 7
     }
   },
   {
     "rank": 242,
-    "workId": "65555486",
-    "title": "황성 폭풍일격 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=DdDzr/hAFPJ3spKd/KAnAkXHhbvWCoeclJlMQyK&filename=th3",
+    "workId": "62455315",
+    "title": "백타무적",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=xmogk/hAd4YzIHhb/9dkFI3uW0G76kskVh3UyFk&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -4110,7 +4110,7 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 1
+      "amount": 2
     }
   },
   {
@@ -4126,46 +4126,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 244,
-    "workId": "61880705",
-    "title": "검마",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cib9m6/hAdNWhUnGG/UzHneUFSIsGQ9kivKiY3nk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 245,
-    "workId": "64024878",
-    "title": "황성 패왕지기 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=njI5C/hAFsBxmj0O/ioAdAnOjYxsZijkT34Edik&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 246,
     "workId": "57164369",
     "title": "천마, 리치왕의 무림을 부수다",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=EU5WJ/hAd4Bq0VdF/7IMlBQg0ND9PdPiyBNXkkK&filename=th3",
@@ -4178,11 +4144,11 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 1
+      "amount": 2
     }
   },
   {
-    "rank": 247,
+    "rank": 245,
     "workId": "61980928",
     "title": "위사무적",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=zPL5l/hAd4WIF9z9/NmuYP5kuS8Y1b4wde0k6Ck&filename=th3",
@@ -4199,10 +4165,27 @@
     }
   },
   {
-    "rank": 248,
-    "workId": "62753511",
-    "title": "강호, 미치다!",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dQPtg/hAd4dX70Yu/YQzS0a9Io8yCYHpLJVz2Tk&filename=th3",
+    "rank": 246,
+    "workId": "61880705",
+    "title": "검마",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cib9m6/hAdNWhUnGG/UzHneUFSIsGQ9kivKiY3nk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 247,
+    "workId": "64024878",
+    "title": "황성 패왕지기 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=njI5C/hAFsBxmj0O/ioAdAnOjYxsZijkT34Edik&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -4216,61 +4199,27 @@
     }
   },
   {
-    "rank": 249,
-    "workId": "58056195",
-    "title": "황성 무량무도 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=KFBWB/dJMb9Pe7JQ2/CEaxg9CXwCnYPPfu0qas5K&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 250,
-    "workId": "52821302",
-    "title": "염라",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Dcvbe/dJMb9P7kRxo/eJUvMxjuJNPvcA1rdNyhj0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 10
-    }
-  },
-  {
-    "rank": 251,
-    "workId": "61980912",
-    "title": "황성 천마군림 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=mc6Ij/hAd4kXdOf3/Fbl1H4IP0yzf1WLry3KWM0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 252,
+    "rank": 248,
     "workId": "68740858",
     "title": "야설록 무림 난이도: 하 컬렉션",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cIDOEF/dJMcadumUHW/wq7jPE9G4kGcZ6OOkzA2LK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 4
+    }
+  },
+  {
+    "rank": 249,
+    "workId": "52821302",
+    "title": "염라",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Dcvbe/dJMb9P7kRxo/eJUvMxjuJNPvcA1rdNyhj0&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -4284,7 +4233,92 @@
     }
   },
   {
+    "rank": 250,
+    "workId": "61980912",
+    "title": "황성 천마군림 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=mc6Ij/hAd4kXdOf3/Fbl1H4IP0yzf1WLry3KWM0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 251,
+    "workId": "58056195",
+    "title": "황성 무량무도 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=KFBWB/dJMb9Pe7JQ2/CEaxg9CXwCnYPPfu0qas5K&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 252,
+    "workId": "64428737",
+    "title": "황성 천하호걸 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=jMom2/dJMb83EspKh/f4kJb1imotoEkNHINz0Ex0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 2
+    }
+  },
+  {
     "rank": 253,
+    "workId": "57161190",
+    "title": "중천수월령",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=eXda3/hAd4MswtGD/nzrFiRVrgN827eEgtinMm0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 3
+    }
+  },
+  {
+    "rank": 254,
+    "workId": "62753511",
+    "title": "강호, 미치다!",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dQPtg/hAd4dX70Yu/YQzS0a9Io8yCYHpLJVz2Tk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 6
+    }
+  },
+  {
+    "rank": 255,
     "workId": "69520855",
     "title": "권왕독존",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dDndzr/dJMcaccHMrH/Y16Dmv4je9kOXYg8gO9sq1&filename=th3",
@@ -4301,24 +4335,7 @@
     }
   },
   {
-    "rank": 254,
-    "workId": "64428737",
-    "title": "황성 천하호걸 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=jMom2/dJMb83EspKh/f4kJb1imotoEkNHINz0Ex0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 4
-    }
-  },
-  {
-    "rank": 255,
+    "rank": 256,
     "workId": "61755307",
     "title": "황성 절정고수 컬렉션",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bWU53z/hzXatQO11r/5nKLEmA8aC5Ka3kZnyjTSk&filename=th3",
@@ -4331,23 +4348,6 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 3
-    }
-  },
-  {
-    "rank": 256,
-    "workId": "57161190",
-    "title": "중천수월령",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=eXda3/hAd4MswtGD/nzrFiRVrgN827eEgtinMm0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
       "amount": 1
     }
   },
@@ -4364,46 +4364,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 2
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 258,
-    "workId": "55516425",
-    "title": "황성 난세천하 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=uzzNO/dJMb9LDNkOq/2Oq7HpyfEnCqkYf0UAw9LK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 4
-    }
-  },
-  {
-    "rank": 259,
-    "workId": "61755300",
-    "title": "천추강호",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=yE0mj/hzXapHFM3m/FuAKdFWaZkGq1GZRpjLId0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 8
-    }
-  },
-  {
-    "rank": 260,
     "workId": "62221960",
     "title": "대자객교",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ydXod/hAd4AMo6zN/Mva9aGEaIKpHES1tpZ4uBK&filename=th3",
@@ -4416,7 +4382,41 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 5
+      "amount": 2
+    }
+  },
+  {
+    "rank": 259,
+    "workId": "56238835",
+    "title": "황성 마왕강림 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=9rCex/dJMb9Wk0Jv9/uPsaqdYt90YPFsw3zTS3Rk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 3
+    }
+  },
+  {
+    "rank": 260,
+    "workId": "61755300",
+    "title": "천추강호",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=yE0mj/hzXapHFM3m/FuAKdFWaZkGq1GZRpjLId0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
     }
   },
   {
@@ -4432,29 +4432,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 2
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 262,
-    "workId": "56238835",
-    "title": "황성 마왕강림 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=9rCex/dJMb9Wk0Jv9/uPsaqdYt90YPFsw3zTS3Rk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 263,
     "workId": "54200036",
     "title": "전무: 최강 무도 계승패",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bsv0Nj/hAdNViYRD9/4Ck9XBZHfpQTKQcC6Co271&filename=th3",
@@ -4466,46 +4449,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 264,
-    "workId": "60509758",
-    "title": "황성 유일무이 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=LUmCb/hAd4VpsQMa/kxtjmkKD0QdDueKgCr4U4k&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 8
-    }
-  },
-  {
-    "rank": 265,
-    "workId": "62930448",
-    "title": "황성 영웅등극 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Uqmr0/hAd4mOhL4Z/1sYh8HKcKO9DY3I5kKClKk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
+      "type": "up",
       "amount": 1
     }
   },
   {
-    "rank": 266,
+    "rank": 263,
     "workId": "63312057",
     "title": "황성 중원신화 컬렉션",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dYns9h/hAd4VCZRXp/GjUXSOUkggzT8H6npHTKI0&filename=th3",
@@ -4517,12 +4466,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 4
+      "type": "up",
+      "amount": 3
     }
   },
   {
-    "rank": 267,
+    "rank": 264,
     "workId": "55891854",
     "title": "황성 천하제일 컬렉션",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ba1JvT/dJMb9WSQHxL/vuaiwu8o9kYTATzwExAUkk&filename=th3",
@@ -4535,11 +4484,28 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 5
+      "amount": 3
     }
   },
   {
-    "rank": 268,
+    "rank": 265,
+    "workId": "55516425",
+    "title": "황성 난세천하 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=uzzNO/dJMb9LDNkOq/2Oq7HpyfEnCqkYf0UAw9LK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 7
+    }
+  },
+  {
+    "rank": 266,
     "workId": "59022078",
     "title": "황성 일검일사 컬렉션",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=t1FI8/hAd4orLSwc/hLCxQvsejCPC1PDEvDCSD0&filename=th3",
@@ -4552,11 +4518,11 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 1
+      "amount": 2
     }
   },
   {
-    "rank": 269,
+    "rank": 267,
     "workId": "56796091",
     "title": "황성 패왕지로 컬렉션",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=doDpvq/hAd4FNGzPC/TinQK4CcdfC0MSIQdcVV10&filename=th3",
@@ -4568,12 +4534,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "up",
+      "amount": 2
     }
   },
   {
-    "rank": 270,
+    "rank": 268,
+    "workId": "62930448",
+    "title": "황성 영웅등극 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Uqmr0/hAd4mOhL4Z/1sYh8HKcKO9DY3I5kKClKk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 3
+    }
+  },
+  {
+    "rank": 269,
     "workId": "61359260",
     "title": "빙상매화",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=IYOi5/hAdNSs2B57/KlkX6ocM87ikGE1TkJVDD1&filename=th3",
@@ -4590,10 +4573,10 @@
     }
   },
   {
-    "rank": 271,
-    "workId": "56463758",
-    "title": "황성 강호무정 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dpZAa/dJMb9N2GgPd/FKIG029Fc62cyRWqamJmWK&filename=th3",
+    "rank": 270,
+    "workId": "60509758",
+    "title": "황성 유일무이 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=LUmCb/hAd4VpsQMa/kxtjmkKD0QdDueKgCr4U4k&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -4603,7 +4586,24 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 1
+      "amount": 6
+    }
+  },
+  {
+    "rank": 271,
+    "workId": "68519647",
+    "title": "야설록 지옥귀환록 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cof9y/dJMcagLc5FI/okKNkqbW7UwogxC81l3uKK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 4
     }
   },
   {
@@ -4619,12 +4619,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 6
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 273,
+    "workId": "56463758",
+    "title": "황성 강호무정 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dpZAa/dJMb9N2GgPd/FKIG029Fc62cyRWqamJmWK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 274,
     "workId": "60090852",
     "title": "황성 금강불괴 컬렉션",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cB7WOy/dJMb9XEdNue/unGYPAyFofbaaGETren5pk&filename=th3",
@@ -4637,11 +4654,11 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 12
+      "amount": 1
     }
   },
   {
-    "rank": 274,
+    "rank": 275,
     "workId": "59260094",
     "title": "황성 무림최고봉 컬렉션",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cD0XKV/dJMb9LX547b/dzhOh9snme9BsNgWXmsMek&filename=th3",
@@ -4658,24 +4675,24 @@
     }
   },
   {
-    "rank": 275,
-    "workId": "68519647",
-    "title": "야설록 지옥귀환록 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cof9y/dJMcagLc5FI/okKNkqbW7UwogxC81l3uKK&filename=th3",
+    "rank": 276,
+    "workId": "51952649",
+    "title": "만계선종",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=d2nBvZ/hAd4b0keUL/elYzxKGDAvP8R613RI5Rck&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
     "waitFreeType": "기다무",
-    "ageRating": "15세",
+    "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "up",
+      "amount": 6
     }
   },
   {
-    "rank": 276,
+    "rank": 277,
     "workId": "55963958",
     "title": "뇌신전생",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=btRxWL/hAd49gWfMo/uXjk92XLrigropjUqUgbKK&filename=th3",
@@ -4692,58 +4709,7 @@
     }
   },
   {
-    "rank": 277,
-    "workId": "67918629",
-    "title": "청성무사",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b8SZxm/dJMcagcI6DS/SxE2K9iJsWojuFUeeAh1g1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 11
-    }
-  },
-  {
     "rank": 278,
-    "workId": "58304256",
-    "title": "황성 무림제일 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=d1NbVw/hAC1VkQNZ8/3VHPAkrkup41mMN2LmHgD1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 8
-    }
-  },
-  {
-    "rank": 279,
-    "workId": "59425928",
-    "title": "황성 천하독종 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=g28Hn/dJMb9PlTkLh/f1FWrPC5DmLcK2HzOKmgM0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 280,
     "workId": "59646661",
     "title": "황성 전설신기 컬렉션",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=DXFNa/dJMb9jtKVd2/nDI1amNdJMggfm4xGbXnfk&filename=th3",
@@ -4760,10 +4726,44 @@
     }
   },
   {
-    "rank": 281,
+    "rank": 279,
+    "workId": "59425928",
+    "title": "황성 천하독종 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=g28Hn/dJMb9PlTkLh/f1FWrPC5DmLcK2HzOKmgM0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "same",
+      "amount": null
+    }
+  },
+  {
+    "rank": 280,
     "workId": "68151194",
     "title": "야설록 패왕의 혈풍 컬렉션",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cCg28v/dJMcad1yC6h/ayUPL7yBe0KajYVWAvj4dk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 281,
+    "workId": "58304256",
+    "title": "황성 무림제일 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=d1NbVw/hAC1VkQNZ8/3VHPAkrkup41mMN2LmHgD1&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -4778,23 +4778,40 @@
   },
   {
     "rank": 282,
-    "workId": "51952649",
-    "title": "만계선종",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=d2nBvZ/hAd4b0keUL/elYzxKGDAvP8R613RI5Rck&filename=th3",
+    "workId": "67918629",
+    "title": "청성무사",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b8SZxm/dJMcagcI6DS/SxE2K9iJsWojuFUeeAh1g1&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
     "waitFreeType": "기다무",
-    "ageRating": null,
+    "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 3
+      "amount": 5
     }
   },
   {
     "rank": 283,
+    "workId": "60696118",
+    "title": "황성 영웅호걸 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bInbDi/dJMb8ZB3Apu/nZ3HocurEiebVqRB8rIQf0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 284,
     "workId": "61352288",
     "title": "황성 청풍전설 컬렉션",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bYfpzB/hAC1KXACoh/8EHrwCSsXHSjMuXlctCKok&filename=th3",
@@ -4807,24 +4824,7 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 7
-    }
-  },
-  {
-    "rank": 284,
-    "workId": "60696118",
-    "title": "황성 영웅호걸 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bInbDi/dJMb8ZB3Apu/nZ3HocurEiebVqRB8rIQf0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 7
+      "amount": 1
     }
   },
   {
@@ -4857,8 +4857,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 3
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -4874,8 +4874,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 3
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -4891,15 +4891,15 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 3
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 289,
-    "workId": "54875202",
-    "title": "황성 무림지존 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b2n40l/dJMb9MioTEq/3xmTS9FkcWwRDZnj3AIQMK&filename=th3",
+    "workId": "57884759",
+    "title": "황성 전무후무 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dHrGlg/dJMb9YC77l5/MYhN2Eh79PiRXi8ooqvWo0&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -4909,14 +4909,14 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 1
+      "amount": 5
     }
   },
   {
     "rank": 290,
-    "workId": "56028312",
-    "title": "황성 검마검신 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cMazf/dJMb9OtKCPb/xiB14UTd1HjjJk0DeKofK0&filename=th3",
+    "workId": "64352812",
+    "title": "절대타경",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=gLJb7/hAFsw4ciHt/ppn6jOBOAGUGwvfKDzqAMk&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -4925,8 +4925,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "up",
+      "amount": 6
     }
   },
   {
@@ -4942,15 +4942,15 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 292,
-    "workId": "53809344",
-    "title": "황성 참도혈검 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bj0HBn/dJMb9MJtc6b/bnWZEKkuIfUuMvuO9eUdz0&filename=th3",
+    "workId": "54875202",
+    "title": "황성 무림지존 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b2n40l/dJMb9MioTEq/3xmTS9FkcWwRDZnj3AIQMK&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -4959,46 +4959,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 8
+      "type": "down",
+      "amount": 3
     }
   },
   {
     "rank": 293,
-    "workId": "68347484",
-    "title": "야설록 화도살경 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=biYaIb/dJMcabXc1N2/wME3nHShk2R9thSuc7QBX0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 294,
-    "workId": "57884759",
-    "title": "황성 전무후무 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dHrGlg/dJMb9YC77l5/MYhN2Eh79PiRXi8ooqvWo0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 295,
     "workId": "60806433",
     "title": "암천제",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=rgRIF/hAd4bzfXOF/jNxef9rXMccblgKFxJjvX0&filename=th3",
@@ -5015,27 +4981,10 @@
     }
   },
   {
-    "rank": 296,
-    "workId": "64352812",
-    "title": "절대타경",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=gLJb7/hAFsw4ciHt/ppn6jOBOAGUGwvfKDzqAMk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
-    "rank": 297,
-    "workId": "55686347",
-    "title": "황성 구중천 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=hONWD/hAd44s9QsX/KkR76cIpRkfEGbThWaO06k&filename=th3",
+    "rank": 294,
+    "workId": "68347484",
+    "title": "야설록 화도살경 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=biYaIb/dJMcabXc1N2/wME3nHShk2R9thSuc7QBX0&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -5045,31 +4994,14 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 2
+      "amount": 1
     }
   },
   {
-    "rank": 298,
-    "workId": "55022694",
-    "title": "황성 전화위복 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bbN6yO/dJMb9d783hY/kfxAl4DxxQsLUzIVSEx9zk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "무협",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 299,
-    "workId": "58017065",
-    "title": "신조협려",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=tG2mI/hAd4afZYAV/lSG5pA5StYH2f8RlzjE650&filename=th3",
+    "rank": 295,
+    "workId": "57855014",
+    "title": "제천만계에서 돌아오다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dQIQ48/hAd4UqyIpe/xDu4d1LrIfkDb3S1nnVHk1&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -5083,10 +5015,10 @@
     }
   },
   {
-    "rank": 300,
-    "workId": "62346037",
-    "title": "황성 천하통일 컬렉션",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cn1gq/hzXalFibiA/SET1mZW1tDrPEO8OP0aKg1&filename=th3",
+    "rank": 296,
+    "workId": "56028312",
+    "title": "황성 검마검신 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cMazf/dJMb9OtKCPb/xiB14UTd1HjjJk0DeKofK0&filename=th3",
     "category": "웹툰",
     "subCategory": "무협",
     "waitFree": true,
@@ -5096,7 +5028,75 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 1
+      "amount": 6
+    }
+  },
+  {
+    "rank": 297,
+    "workId": "67298037",
+    "title": "야설록 혈의 누(淚) 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=fBVul/dJMb9cuC4N3/XGDiBxJkkPeHk2Or5kq3Ek&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 298,
+    "workId": "53809344",
+    "title": "황성 참도혈검 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bj0HBn/dJMb9MJtc6b/bnWZEKkuIfUuMvuO9eUdz0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 6
+    }
+  },
+  {
+    "rank": 299,
+    "workId": "57560139",
+    "title": "황성 천일인 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=XXOqB/dJMb9NuQnjo/EvbDKjPVinpUK3gwpPWY30&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 300,
+    "workId": "55686347",
+    "title": "황성 구중천 컬렉션",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=hONWD/hAd44s9QsX/KkR76cIpRkfEGbThWaO06k&filename=th3",
+    "category": "웹툰",
+    "subCategory": "무협",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 3
     }
   }
 ]
