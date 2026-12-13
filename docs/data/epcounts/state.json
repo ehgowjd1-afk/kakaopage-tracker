@@ -1,12 +1,12 @@
 {
- "lastRun": "2026-12-12",
- "minutes": 290,
- "done": 190,
+ "lastRun": "2026-12-13",
+ "minutes": 283,
+ "done": 224,
  "failed": 0,
- "skipped": 0,
- "requests": 8700,
+ "skipped": 17,
+ "requests": 8481,
  "stopped": "time",
- "refresh": 180,
- "backfillLeft": 8551,
- "files": 1463
+ "refresh": 222,
+ "backfillLeft": 8557,
+ "files": 1465
 }
