@@ -129,7 +129,7 @@
     "waitFreeType": "3다무",
     "ageRating": "15세",
     "isNewRelease": false,
-    "hasNewEpisode": true,
+    "hasNewEpisode": false,
     "change": {
       "type": "up",
       "amount": 1
@@ -894,7 +894,7 @@
     "waitFreeType": "기다무",
     "ageRating": "15세",
     "isNewRelease": false,
-    "hasNewEpisode": true,
+    "hasNewEpisode": false,
     "change": {
       "type": "up",
       "amount": 105
@@ -911,7 +911,7 @@
     "waitFreeType": "기다무",
     "ageRating": "15세",
     "isNewRelease": false,
-    "hasNewEpisode": false,
+    "hasNewEpisode": true,
     "change": {
       "type": "down",
       "amount": 12
@@ -1013,7 +1013,7 @@
     "waitFreeType": "기다무",
     "ageRating": "15세",
     "isNewRelease": false,
-    "hasNewEpisode": false,
+    "hasNewEpisode": true,
     "change": {
       "type": "down",
       "amount": 5
@@ -4049,14 +4049,14 @@
     "rank": 239,
     "workId": "68242496",
     "title": "이자율 50%",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cyMq9/dJMcacocOvN/VFEpWdqeL5KWF3AfpRCjMk&filename=th3",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Cdei5/dJMcafP7SWL/ZxUdyAFYCS8kl35pJYWyLk&filename=th3",
     "category": "웹툰",
     "subCategory": "BL",
     "waitFree": true,
-    "waitFreeType": "기다무",
+    "waitFreeType": "3다무",
     "ageRating": "15세",
     "isNewRelease": false,
-    "hasNewEpisode": false,
+    "hasNewEpisode": true,
     "change": {
       "type": "down",
       "amount": 20
