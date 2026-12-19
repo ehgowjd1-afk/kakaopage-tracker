@@ -35,23 +35,6 @@
   },
   {
     "rank": 3,
-    "workId": "71547137",
-    "title": "생계형 넷카마의 슬기로운 쌀먹 생활",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cezhBn/dJMcacyFiCH/yFvKf12wLa01mk6xROJDGK&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 4,
     "workId": "71547152",
     "title": "생계형 넷카마의 슬기로운 쌀먹 생활 [19세 완전판]",
     "thumbnail": null,
@@ -63,12 +46,46 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 4,
+    "workId": "71547137",
+    "title": "생계형 넷카마의 슬기로운 쌀먹 생활",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cezhBn/dJMcacyFiCH/yFvKf12wLa01mk6xROJDGK&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
     }
   },
   {
     "rank": 5,
+    "workId": "71577709",
+    "title": "음침한 찐따의 구원자로 빙의함",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dZf37/dJMcadc934t/8YJnVFvp45qU8n4i9uGgO1&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 6,
     "workId": "71483628",
     "title": "내 발바닥 좀 그만 만져라! [19세 완전판]",
     "thumbnail": null,
@@ -80,12 +97,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
+      "type": "down",
       "amount": 1
     }
   },
   {
-    "rank": 6,
+    "rank": 7,
     "workId": "71483697",
     "title": "내 발바닥 좀 그만 만져라!",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=i83ks/dJMb999C9iY/HcDkotGkGbg5LKx672TaRK&filename=th3",
@@ -97,31 +114,14 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 6
-    }
-  },
-  {
-    "rank": 7,
-    "workId": "71414959",
-    "title": "시한부라 혼인은 거절합니다 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
       "type": "down",
-      "amount": 2
+      "amount": 1
     }
   },
   {
     "rank": 8,
-    "workId": "71552076",
-    "title": "베이비 스캔들 [19세 완전판]",
+    "workId": "71578116",
+    "title": "음침한 찐따의 구원자로 빙의함 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -131,8 +131,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "new",
+      "amount": null
     }
   },
   {
@@ -154,42 +154,8 @@
   },
   {
     "rank": 10,
-    "workId": "71414951",
-    "title": "시한부라 혼인은 거절합니다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cP1XLt/dJMcagOB0QH/GuR9jbbRupdHkLluYXMFKK&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 11,
-    "workId": "69406017",
-    "title": "운명 징크스",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=xDhIr/dJMcaaFxOsH/2bJ1ilzZsIW8Dprp2V8zZ0&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 74
-    }
-  },
-  {
-    "rank": 12,
-    "workId": "71781411",
-    "title": "왕따 에스퍼가 되어버린 빙의자는 물 수 있습니다 [19세 완전판]",
+    "workId": "71414959",
+    "title": "시한부라 혼인은 거절합니다 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -199,12 +165,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 9
+      "type": "down",
+      "amount": 3
     }
   },
   {
-    "rank": 13,
+    "rank": 11,
     "workId": "67399231",
     "title": "남주와 침대에서 뒹굴었다 [19세 완전판]",
     "thumbnail": null,
@@ -216,8 +182,42 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 12,
+    "workId": "71552076",
+    "title": "베이비 스캔들 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 4
+    }
+  },
+  {
+    "rank": 13,
+    "workId": "71708903",
+    "title": "비밀을 가진 S급 가이드로 빙의되었다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 17
     }
   },
   {
@@ -233,32 +233,15 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 4
-    }
-  },
-  {
-    "rank": 15,
-    "workId": "67491190",
-    "title": "시한폭탄을 가이딩할 생각은 없었다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=8ccls/dJMcajxcnVa/VyRkLPEIJSfkRzfNo1Hl40&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
       "type": "same",
       "amount": null
     }
   },
   {
-    "rank": 16,
-    "workId": "71552107",
-    "title": "베이비 스캔들",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=hnNlL/dJMcair38kJ/ItTpvRTR2xsStcnDkhlugk&filename=th3",
+    "rank": 15,
+    "workId": "69406017",
+    "title": "운명 징크스",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=xDhIr/dJMcaaFxOsH/2bJ1ilzZsIW8Dprp2V8zZ0&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": true,
@@ -268,62 +251,96 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 5
-    }
-  },
-  {
-    "rank": 17,
-    "workId": "61778104",
-    "title": "와일드 카드(Wild Card) [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 18,
-    "workId": "70743281",
-    "title": "이 빙의, 어딘가 잘못된 것 같다 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
       "amount": 4
     }
   },
   {
-    "rank": 19,
-    "workId": "71258063",
-    "title": "이런 환생은 원치 않아",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cGyoa/dJMcab7iWE7/aOi6wBFmukgRxPqgzr7c5k&filename=th3",
+    "rank": 16,
+    "workId": "71414951",
+    "title": "시한부라 혼인은 거절합니다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cP1XLt/dJMcagOB0QH/GuR9jbbRupdHkLluYXMFKK&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": true,
     "waitFreeType": "기다무",
-    "ageRating": null,
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 6
+    }
+  },
+  {
+    "rank": 17,
+    "workId": "71153652",
+    "title": "쌍방 짝사랑 연애담",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bb6gJe/dJMcacSCg2Q/vFP0tzhnsED6ZKXMRIw0Uk&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 5
+      "amount": 25
+    }
+  },
+  {
+    "rank": 18,
+    "workId": "66985319",
+    "title": "랭킹 1위와 매칭되었다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=QWx9b/dJMcahsEVLk/8DW4KozIspdIzuXnFhEr5k&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 56
+    }
+  },
+  {
+    "rank": 19,
+    "workId": "71781411",
+    "title": "왕따 에스퍼가 되어버린 빙의자는 물 수 있습니다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 7
     }
   },
   {
     "rank": 20,
+    "workId": "66985528",
+    "title": "랭킹 1위와 매칭되었다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 222
+    }
+  },
+  {
+    "rank": 21,
     "workId": "69521241",
     "title": "감정쓰레기통 서브공에 빙의했습니다",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b6Eip2/dJMcaiZpBSz/CothxcqujIbWlJVGhEl8Kk&filename=th3",
@@ -335,80 +352,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 21,
-    "workId": "68522057",
-    "title": "던전에서 돌아온 애인이 다정해졌다 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 6
+      "type": "down",
+      "amount": 1
     }
   },
   {
     "rank": 22,
-    "workId": "68630549",
-    "title": "꿀 발린 S급 가이드 (외전) [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 16
-    }
-  },
-  {
-    "rank": 23,
-    "workId": "71471438",
-    "title": "오판의 대가 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 24,
-    "workId": "71099841",
-    "title": "향이 돌아오는 자리 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 6
-    }
-  },
-  {
-    "rank": 25,
     "workId": "71782057",
     "title": "짝사랑 이엔디 [19세 완전판]",
     "thumbnail": null,
@@ -425,9 +374,9 @@
     }
   },
   {
-    "rank": 26,
-    "workId": "69834177",
-    "title": "엑스트라 청소부에게 집착하지 마세요! [19세 완전판]",
+    "rank": 23,
+    "workId": "71099841",
+    "title": "향이 돌아오는 자리 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -438,13 +387,64 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 31
+      "amount": 1
+    }
+  },
+  {
+    "rank": 24,
+    "workId": "68522057",
+    "title": "던전에서 돌아온 애인이 다정해졌다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 3
+    }
+  },
+  {
+    "rank": 25,
+    "workId": "67233253",
+    "title": "천관사복 (삽화본)[단행본][개정판]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=guWjG/dJMb81Uax0b/k9extvJ14BYAlGuyJOnBMk&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 26,
+    "workId": "60486132",
+    "title": "소년환상지 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 61
     }
   },
   {
     "rank": 27,
-    "workId": "64904037",
-    "title": "집착광공이 아방수에 미치는 이유 [19세 완전판]",
+    "workId": "70743281",
+    "title": "이 빙의, 어딘가 잘못된 것 같다 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -454,29 +454,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 2
+      "type": "down",
+      "amount": 9
     }
   },
   {
     "rank": 28,
-    "workId": "63878652",
-    "title": "도망가는 어린 양을 쫓는 법 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 6
-    }
-  },
-  {
-    "rank": 29,
     "workId": "71317639",
     "title": "외로운 괴담에게는 친구가 필요하다",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bnplEe/dJMcafhG9f6/Zt5IeyMv2WAiDLzuFmALxK&filename=th3",
@@ -488,97 +471,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 6
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 29,
+    "workId": "65733054",
+    "title": "첫사랑은 그만할래 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 117
     }
   },
   {
     "rank": 30,
-    "workId": "71708903",
-    "title": "비밀을 가진 S급 가이드로 빙의되었다 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 15
-    }
-  },
-  {
-    "rank": 31,
-    "workId": "70866976",
-    "title": "모래와 함께 춤을 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 13
-    }
-  },
-  {
-    "rank": 32,
-    "workId": "68486811",
-    "title": "광공이 나를 오작교로 쓰려고 한다 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 20
-    }
-  },
-  {
-    "rank": 33,
-    "workId": "70277417",
-    "title": "나만 빼고 연애 중 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 7
-    }
-  },
-  {
-    "rank": 34,
-    "workId": "71157059",
-    "title": "우리 사이는 촬영 금지입니다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=FvItV/dJMcafWc2eK/rynPeqasDxCYtYMTKgjyR1&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 35,
     "workId": "67900897",
     "title": "순결을 위해 오늘, 죽기로 했습니다 [19세 완전판]",
     "thumbnail": null,
@@ -595,9 +510,9 @@
     }
   },
   {
-    "rank": 36,
-    "workId": "70706270",
-    "title": "안 사귀니까 엮지 마세요;[19세 완전판]",
+    "rank": 31,
+    "workId": "66799985",
+    "title": "단짝 V-log인데 단짝은 아닙니다 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -607,14 +522,99 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
+      "type": "up",
+      "amount": 9
+    }
+  },
+  {
+    "rank": 32,
+    "workId": "69329615",
+    "title": "우리는 단지 봄을 사랑하지 않았을 뿐 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 33
+    }
+  },
+  {
+    "rank": 33,
+    "workId": "67399172",
+    "title": "남주와 침대에서 뒹굴었다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=goq3C/dJMcadQ7tYg/rjKkRCdHdM7pgA4f1DkJR1&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 15
+    }
+  },
+  {
+    "rank": 34,
+    "workId": "69595747",
+    "title": "악역은 맡은 역할을 다하겠습니다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 96
+    }
+  },
+  {
+    "rank": 35,
+    "workId": "71808024",
+    "title": "배덕한 구원의 끝 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 254
+    }
+  },
+  {
+    "rank": 36,
+    "workId": "71157059",
+    "title": "우리 사이는 촬영 금지입니다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=FvItV/dJMcafWc2eK/rynPeqasDxCYtYMTKgjyR1&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
       "type": "down",
-      "amount": 5
+      "amount": 2
     }
   },
   {
     "rank": 37,
-    "workId": "67403126",
-    "title": "우리 애는 안 물어요, 제가 물어요 [19세 완전판]",
+    "workId": "70277417",
+    "title": "나만 빼고 연애 중 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -630,193 +630,6 @@
   },
   {
     "rank": 38,
-    "workId": "71322157",
-    "title": "필요불가분적 가이드 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 247
-    }
-  },
-  {
-    "rank": 39,
-    "workId": "68630367",
-    "title": "꿀 발린 S급 가이드",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=UPVCX/dJMcahi1FU7/97fFeQHaKrbjYrI1b9Icr0&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 17
-    }
-  },
-  {
-    "rank": 40,
-    "workId": "66799985",
-    "title": "단짝 V-log인데 단짝은 아닙니다 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 10
-    }
-  },
-  {
-    "rank": 41,
-    "workId": "66862516",
-    "title": "러트 파트너 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 25
-    }
-  },
-  {
-    "rank": 42,
-    "workId": "71153652",
-    "title": "쌍방 짝사랑 연애담",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bb6gJe/dJMcacSCg2Q/vFP0tzhnsED6ZKXMRIw0Uk&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 7
-    }
-  },
-  {
-    "rank": 43,
-    "workId": "71787453",
-    "title": "소꿉친구와 던전에 갇히면 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 27
-    }
-  },
-  {
-    "rank": 44,
-    "workId": "70321261",
-    "title": "어느 날, 아기맹수가 청혼했다 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 5
-    }
-  },
-  {
-    "rank": 45,
-    "workId": "65740947",
-    "title": "오늘도 서브공은 개수작질 중 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 39
-    }
-  },
-  {
-    "rank": 46,
-    "workId": "71510942",
-    "title": "두 번째 생은 대공과의 약혼부터 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 44
-    }
-  },
-  {
-    "rank": 47,
-    "workId": "66799856",
-    "title": "단짝 V-log인데 단짝은 아닙니다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=eF7Lq/dJMcadaosPe/mD9RcR3Zl49cRXB7K1uEz1&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 8
-    }
-  },
-  {
-    "rank": 48,
-    "workId": "67399172",
-    "title": "남주와 침대에서 뒹굴었다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=goq3C/dJMcadQ7tYg/rjKkRCdHdM7pgA4f1DkJR1&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 7
-    }
-  },
-  {
-    "rank": 49,
     "workId": "70330991",
     "title": "믿을 수 없게도 악녀의 오빠가 되었다[19세 완전판]",
     "thumbnail": null,
@@ -829,13 +642,13 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 2
+      "amount": 11
     }
   },
   {
-    "rank": 50,
-    "workId": "68906907",
-    "title": "미친 황제가 나를 자꾸 울리려 든다 [19세 완전판]",
+    "rank": 39,
+    "workId": "71471438",
+    "title": "오판의 대가 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -846,30 +659,81 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 2
+      "amount": 16
     }
   },
   {
-    "rank": 51,
-    "workId": "71099579",
-    "title": "향이 돌아오는 자리",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dRI0c/dJMcahzxeXk/cmPjkr3v1j5kthdo73Qmc1&filename=th3",
+    "rank": 40,
+    "workId": "70706270",
+    "title": "안 사귀니까 엮지 마세요;[19세 완전판]",
+    "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 9
+      "amount": 4
     }
   },
   {
-    "rank": 52,
-    "workId": "71649125",
-    "title": "오해유발 애드리브 [19세 완전판]",
+    "rank": 41,
+    "workId": "70050069",
+    "title": "세뇌를 풀려다가 각인이 돼 버렸다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 42,
+    "workId": "71422182",
+    "title": "공포게임에 빙의했는데, 퇴사하고 싶다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 43,
+    "workId": "68486811",
+    "title": "광공이 나를 오작교로 쓰려고 한다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 11
+    }
+  },
+  {
+    "rank": 44,
+    "workId": "68122774",
+    "title": "짝사랑 탈곡기 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -880,11 +744,215 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 48
+      "amount": 203
+    }
+  },
+  {
+    "rank": 45,
+    "workId": "70331844",
+    "title": "금쪽이 에스퍼의 업보 청산은 셀프입니다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 192
+    }
+  },
+  {
+    "rank": 46,
+    "workId": "67403126",
+    "title": "우리 애는 안 물어요, 제가 물어요 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 9
+    }
+  },
+  {
+    "rank": 47,
+    "workId": "71510942",
+    "title": "두 번째 생은 대공과의 약혼부터 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 48,
+    "workId": "68674685",
+    "title": "지금부터 청혼만이 살길이다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 13
+    }
+  },
+  {
+    "rank": 49,
+    "workId": "70837454",
+    "title": "동절기 [19세완전판][단행본]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 189
+    }
+  },
+  {
+    "rank": 50,
+    "workId": "69262714",
+    "title": "에스퍼와 매칭률이 폭주 중입니다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 36
+    }
+  },
+  {
+    "rank": 51,
+    "workId": "69474246",
+    "title": "히든 매치 : 알파와 오메가의 연애 리얼리티 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 8
+    }
+  },
+  {
+    "rank": 52,
+    "workId": "66799856",
+    "title": "단짝 V-log인데 단짝은 아닙니다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=eF7Lq/dJMcadaosPe/mD9RcR3Zl49cRXB7K1uEz1&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 5
     }
   },
   {
     "rank": 53,
+    "workId": "70321261",
+    "title": "어느 날, 아기맹수가 청혼했다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 9
+    }
+  },
+  {
+    "rank": 54,
+    "workId": "69931202",
+    "title": "그만 들어와, 인마! [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 223
+    }
+  },
+  {
+    "rank": 55,
+    "workId": "66003622",
+    "title": "비밀 사이 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 100
+    }
+  },
+  {
+    "rank": 56,
+    "workId": "66352519",
+    "title": "레가스(Regas) [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 66
+    }
+  },
+  {
+    "rank": 57,
     "workId": "70583593",
     "title": "페로몬 쇼크 [19세 완전판]",
     "thumbnail": null,
@@ -896,82 +964,14 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
-    "rank": 54,
-    "workId": "69436429",
-    "title": "이자율 50% [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
-    "rank": 55,
-    "workId": "70168719",
-    "title": "퇴사시켜 주세요, 주인님 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 5
-    }
-  },
-  {
-    "rank": 56,
-    "workId": "68285556",
-    "title": "헌터TV: SSS급 에스퍼와 산다 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 6
-    }
-  },
-  {
-    "rank": 57,
-    "workId": "69894807",
-    "title": "아이코닉 무드 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
       "type": "down",
-      "amount": 7
+      "amount": 4
     }
   },
   {
     "rank": 58,
-    "workId": "69887670",
-    "title": "미래의 광공을 덕질 중입니다 [19세 완전판]",
+    "workId": "63955984",
+    "title": "죽음을 피하고 싶었을 뿐인데 [19세 완전판][완결]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -987,8 +987,8 @@
   },
   {
     "rank": 59,
-    "workId": "69474246",
-    "title": "히든 매치 : 알파와 오메가의 연애 리얼리티 [19세 완전판]",
+    "workId": "63878652",
+    "title": "도망가는 어린 양을 쫓는 법 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -999,130 +999,11 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 10
+      "amount": 31
     }
   },
   {
     "rank": 60,
-    "workId": "69976123",
-    "title": "적당한 상실 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 29
-    }
-  },
-  {
-    "rank": 61,
-    "workId": "68674685",
-    "title": "지금부터 청혼만이 살길이다 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 61
-    }
-  },
-  {
-    "rank": 62,
-    "workId": "71156893",
-    "title": "메리 좀비 아포칼립스! [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 6
-    }
-  },
-  {
-    "rank": 63,
-    "workId": "71102131",
-    "title": "시한부 마물을 위한 메르헨 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 17
-    }
-  },
-  {
-    "rank": 64,
-    "workId": "71637220",
-    "title": "남편이 셋인 오메가 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 13
-    }
-  },
-  {
-    "rank": 65,
-    "workId": "69329615",
-    "title": "우리는 단지 봄을 사랑하지 않았을 뿐 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
-    "rank": 66,
-    "workId": "70191004",
-    "title": "내가 죽인 연인의 집착이 시작됐다 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 103
-    }
-  },
-  {
-    "rank": 67,
     "workId": "68084269",
     "title": "폭군 황제의 목줄을 쥐는 법 [19세 완전판]",
     "thumbnail": null,
@@ -1134,14 +1015,14 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 13
+      "type": "up",
+      "amount": 7
     }
   },
   {
-    "rank": 68,
-    "workId": "62181989",
-    "title": "결혼과 부부생활 [19세 완전판]",
+    "rank": 61,
+    "workId": "65860414",
+    "title": "폐급 가이드가 되었는데 후배들이 내게 집착한다 [19세 완전판] [완결]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -1152,11 +1033,79 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 11
+      "amount": 115
     }
   },
   {
-    "rank": 69,
+    "rank": 62,
+    "workId": "64904037",
+    "title": "집착광공이 아방수에 미치는 이유 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 35
+    }
+  },
+  {
+    "rank": 63,
+    "workId": "70866976",
+    "title": "모래와 함께 춤을 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 32
+    }
+  },
+  {
+    "rank": 64,
+    "workId": "68704196",
+    "title": "리와인드 릴레이션십 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 172
+    }
+  },
+  {
+    "rank": 65,
+    "workId": "68906907",
+    "title": "미친 황제가 나를 자꾸 울리려 든다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 15
+    }
+  },
+  {
+    "rank": 66,
     "workId": "68697150",
     "title": "SOS! 악역을 강제당하는 중입니다",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=byUhiJ/dJMcad4Gb0w/Gx73zu3l1VvJKwJaQKjlDK&filename=th3",
@@ -1168,29 +1117,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 26
+      "type": "up",
+      "amount": 3
     }
   },
   {
-    "rank": 70,
-    "workId": "68634543",
-    "title": "좀비물은 항상 쓰레기들이 오래 산다 [19세 완전판]",
-    "thumbnail": null,
+    "rank": 67,
+    "workId": "62632120",
+    "title": "악역인데 임신했다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ltUpw/hAd4blbcqq/HRgDKiRKT42AK5TpxfN05k&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": false,
     "waitFreeType": null,
-    "ageRating": "19세",
+    "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 45
+      "type": "new",
+      "amount": null
     }
   },
   {
-    "rank": 71,
+    "rank": 68,
     "workId": "62389304",
     "title": "캠퍼스 트랩[19세 완전판]",
     "thumbnail": null,
@@ -1203,11 +1152,28 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 60
+      "amount": 3
     }
   },
   {
-    "rank": 72,
+    "rank": 69,
+    "workId": "70546075",
+    "title": "이혼만을 기다립니다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 28
+    }
+  },
+  {
+    "rank": 70,
     "workId": "65296615",
     "title": "주인공의 악역 형이 되었습니다 [19세 완전판]",
     "thumbnail": null,
@@ -1220,11 +1186,130 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 16
+      "amount": 2
+    }
+  },
+  {
+    "rank": 71,
+    "workId": "68630367",
+    "title": "꿀 발린 S급 가이드",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=UPVCX/dJMcahi1FU7/97fFeQHaKrbjYrI1b9Icr0&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 32
+    }
+  },
+  {
+    "rank": 72,
+    "workId": "62327245",
+    "title": "[BL] 국가대표 A군과 B군의 스캔들 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
     }
   },
   {
     "rank": 73,
+    "workId": "71637220",
+    "title": "남편이 셋인 오메가 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 9
+    }
+  },
+  {
+    "rank": 74,
+    "workId": "68681081",
+    "title": "쓰레기통 가이드 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 186
+    }
+  },
+  {
+    "rank": 75,
+    "workId": "62913731",
+    "title": "작야 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 72
+    }
+  },
+  {
+    "rank": 76,
+    "workId": "69894807",
+    "title": "아이코닉 무드 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 19
+    }
+  },
+  {
+    "rank": 77,
+    "workId": "69887670",
+    "title": "미래의 광공을 덕질 중입니다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 19
+    }
+  },
+  {
+    "rank": 78,
     "workId": "63775143",
     "title": "아저씨가 저를 좋아하는 것 같아요 [19세 완전판]",
     "thumbnail": null,
@@ -1236,46 +1321,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "down",
+      "amount": 5
     }
   },
   {
-    "rank": 74,
-    "workId": "66985319",
-    "title": "랭킹 1위와 매칭되었다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=QWx9b/dJMcahsEVLk/8DW4KozIspdIzuXnFhEr5k&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
-    "rank": 75,
-    "workId": "69133114",
-    "title": "탁월한 거짓말 [19세 완전판]",
-    "thumbnail": null,
+    "rank": 79,
+    "workId": "71422181",
+    "title": "공포게임에 빙의했는데, 퇴사하고 싶다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=TcISw/dJMcacywfhU/i0X1JGLi6LPjNX99KMRQU1&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": false,
     "waitFreeType": null,
-    "ageRating": "19세",
+    "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 6
+      "amount": 15
     }
   },
   {
-    "rank": 76,
+    "rank": 80,
     "workId": "69512228",
     "title": "불멸자들 [19세 완전판][개정판]",
     "thumbnail": null,
@@ -1288,13 +1356,115 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 23
+      "amount": 4
     }
   },
   {
-    "rank": 77,
-    "workId": "69899491",
-    "title": "전남친을 아이돌 서바이벌에서 만나면 [19세 완전판]",
+    "rank": 81,
+    "workId": "71102131",
+    "title": "시한부 마물을 위한 메르헨 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 18
+    }
+  },
+  {
+    "rank": 82,
+    "workId": "69133114",
+    "title": "탁월한 거짓말 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 7
+    }
+  },
+  {
+    "rank": 83,
+    "workId": "68285556",
+    "title": "헌터TV: SSS급 에스퍼와 산다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 27
+    }
+  },
+  {
+    "rank": 84,
+    "workId": "66862516",
+    "title": "러트 파트너 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 43
+    }
+  },
+  {
+    "rank": 85,
+    "workId": "68634543",
+    "title": "좀비물은 항상 쓰레기들이 오래 산다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 15
+    }
+  },
+  {
+    "rank": 86,
+    "workId": "69834177",
+    "title": "엑스트라 청소부에게 집착하지 마세요! [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 60
+    }
+  },
+  {
+    "rank": 87,
+    "workId": "70192082",
+    "title": "빙의했는데 막장 전개 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -1305,13 +1475,13 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 93
+      "amount": 33
     }
   },
   {
-    "rank": 78,
-    "workId": "64746419",
-    "title": "나를 사랑한 에스퍼 [19세 완전판]",
+    "rank": 88,
+    "workId": "68932760",
+    "title": "가장 안전한 세계 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -1322,13 +1492,47 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 137
+      "amount": 10
     }
   },
   {
-    "rank": 79,
-    "workId": "69762632",
-    "title": "뎀뎀(Damn! Damn!) [19세 완전판]",
+    "rank": 89,
+    "workId": "71322157",
+    "title": "필요불가분적 가이드 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 51
+    }
+  },
+  {
+    "rank": 90,
+    "workId": "67460299",
+    "title": "빙의에서 벗어나고 싶었을 뿐인데 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 71
+    }
+  },
+  {
+    "rank": 91,
+    "workId": "65138256",
+    "title": "서브 남주로 살아남기 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -1343,9 +1547,9 @@
     }
   },
   {
-    "rank": 80,
-    "workId": "69598017",
-    "title": "개차반 S급 악역에 빙의했습니다 [19세 완전판]",
+    "rank": 92,
+    "workId": "66542592",
+    "title": "이 결혼은 문제가 있다 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -1356,14 +1560,48 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 100
+      "amount": 32
     }
   },
   {
-    "rank": 81,
-    "workId": "71471381",
-    "title": "오판의 대가",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bYVS2t/dJMcackZPE7/iu71eRSDwuHEQeTz7Lznn0&filename=th3",
+    "rank": 93,
+    "workId": "71156893",
+    "title": "메리 좀비 아포칼립스! [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 31
+    }
+  },
+  {
+    "rank": 94,
+    "workId": "67277518",
+    "title": "악역의 보좌관이 도망쳤다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 95,
+    "workId": "66463649",
+    "title": "힐러인데 엉덩이가 바쁨",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dhQxVn/dJMcadctTmd/WUumV8yCrnpek1mCkdjfe0&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": true,
@@ -1372,12 +1610,97 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 12
+      "type": "up",
+      "amount": 161
     }
   },
   {
-    "rank": 82,
+    "rank": 96,
+    "workId": "71649125",
+    "title": "오해유발 애드리브 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 44
+    }
+  },
+  {
+    "rank": 97,
+    "workId": "65276665",
+    "title": "짝사랑 가이드 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 98,
+    "workId": "70337575",
+    "title": "잠입수사관의 능욕 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 99,
+    "workId": "55649617",
+    "title": "Restart",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=z6wIV/hynaHbFi4v/tbX2eiDq7mDQn8h2NwIni0&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 10
+    }
+  },
+  {
+    "rank": 100,
+    "workId": "68630549",
+    "title": "꿀 발린 S급 가이드 (외전) [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 78
+    }
+  },
+  {
+    "rank": 101,
     "workId": "71584227",
     "title": "그 에스퍼는 사실 문란하다 [19세 완전판]",
     "thumbnail": null,
@@ -1394,9 +1717,9 @@
     }
   },
   {
-    "rank": 83,
-    "workId": "70968310",
-    "title": "감각의 재정립 [19세 완전판]",
+    "rank": 102,
+    "workId": "70309097",
+    "title": "수인 콜렉터의 수난 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -1407,149 +1730,30 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 25
-    }
-  },
-  {
-    "rank": 84,
-    "workId": "71729579",
-    "title": "골라먹는 음기 보충 세트 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 45
-    }
-  },
-  {
-    "rank": 85,
-    "workId": "71052549",
-    "title": "빙의했는데 악역이 아닌 것 같다 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 143
-    }
-  },
-  {
-    "rank": 86,
-    "workId": "69262714",
-    "title": "에스퍼와 매칭률이 폭주 중입니다 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 8
-    }
-  },
-  {
-    "rank": 87,
-    "workId": "60486132",
-    "title": "소년환상지 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 56
-    }
-  },
-  {
-    "rank": 88,
-    "workId": "70780025",
-    "title": "이 빙의, 어딘가 잘못된 것 같다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=USche/dJMcag1c1uY/7P46cNSgim6fKBkl0lnW8k&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 17
-    }
-  },
-  {
-    "rank": 89,
-    "workId": "71240286",
-    "title": "패션 : 스위트(suite)",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bpWVrU/dJMcajxyuuG/ZW694p0bkYdEkcv4KJkHw1&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 18
-    }
-  },
-  {
-    "rank": 90,
-    "workId": "65917866",
-    "title": "그 형제가 부부가 된 사정 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 3
-    }
-  },
-  {
-    "rank": 91,
-    "workId": "70321251",
-    "title": "어느 날, 아기맹수가 청혼했다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bhL7yq/dJMb998wzTM/42IGVTPaXl3VQmLgl1KhgK&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
       "amount": 1
     }
   },
   {
-    "rank": 92,
-    "workId": "68950537",
-    "title": "정지우, 전국 서열 2위에 빙의하다 [19세 완전판]",
+    "rank": 103,
+    "workId": "60485968",
+    "title": "패션(PASSION) [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 5
+    }
+  },
+  {
+    "rank": 104,
+    "workId": "67475247",
+    "title": "하기 싫어요, 아저씨 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -1564,10 +1768,61 @@
     }
   },
   {
-    "rank": 93,
-    "workId": "65661940",
-    "title": "진짜 악역이 아닌 악역",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=pcd2l/hAJrPleuGF/nkvZKU2AfgB9cKBVYPKHdk&filename=th3",
+    "rank": 105,
+    "workId": "71537077",
+    "title": "가이드가 되어 세상을 구하라고? [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 106,
+    "workId": "69436429",
+    "title": "이자율 50% [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 52
+    }
+  },
+  {
+    "rank": 107,
+    "workId": "65451218",
+    "title": "호감도 올리려다 광공들을 꼬셔버렸다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 108,
+    "workId": "70780025",
+    "title": "이 빙의, 어딘가 잘못된 것 같다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=USche/dJMcag1c1uY/7P46cNSgim6fKBkl0lnW8k&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": true,
@@ -1577,30 +1832,217 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 6
+      "amount": 20
     }
   },
   {
-    "rank": 94,
-    "workId": "71422181",
-    "title": "공포게임에 빙의했는데, 퇴사하고 싶다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=TcISw/dJMcacywfhU/i0X1JGLi6LPjNX99KMRQU1&filename=th3",
+    "rank": 109,
+    "workId": "71787453",
+    "title": "소꿉친구와 던전에 갇히면 [19세 완전판]",
+    "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": false,
     "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 66
+    }
+  },
+  {
+    "rank": 110,
+    "workId": "66380011",
+    "title": "내 매니저를 소개합니다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 17
+    }
+  },
+  {
+    "rank": 111,
+    "workId": "70327636",
+    "title": "죽은 첫사랑이 돌아왔다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 112,
+    "workId": "70168719",
+    "title": "퇴사시켜 주세요, 주인님 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 57
+    }
+  },
+  {
+    "rank": 113,
+    "workId": "70191522",
+    "title": "능력 없다고 쫓겨난 내가 사실은 S급 헌터? [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 30
+    }
+  },
+  {
+    "rank": 114,
+    "workId": "70191004",
+    "title": "내가 죽인 연인의 집착이 시작됐다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 48
+    }
+  },
+  {
+    "rank": 115,
+    "workId": "62146480",
+    "title": "위시 리스트 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 98
+    }
+  },
+  {
+    "rank": 116,
+    "workId": "69598017",
+    "title": "개차반 S급 악역에 빙의했습니다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 36
+    }
+  },
+  {
+    "rank": 117,
+    "workId": "70851194",
+    "title": "스페어 오메가 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 65
+    }
+  },
+  {
+    "rank": 118,
+    "workId": "71575102",
+    "title": "악역 가문의 시한부 막내가 되었다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 53
+    }
+  },
+  {
+    "rank": 119,
+    "workId": "70324001",
+    "title": "피폐물 서브공은 쓰레기 관둡니다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 4
+    }
+  },
+  {
+    "rank": 120,
+    "workId": "68522021",
+    "title": "던전에서 돌아온 애인이 다정해졌다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=9YKSp/dJMcaazvPAx/DU9uKWAeBAhKOyxMfvmk71&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": true,
+    "waitFreeType": "기다무",
     "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 47
+      "amount": 20
     }
   },
   {
-    "rank": 95,
-    "workId": "65138256",
-    "title": "서브 남주로 살아남기 [19세 완전판]",
+    "rank": 121,
+    "workId": "69643430",
+    "title": "얼음성의 가이드 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -1610,31 +2052,14 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 31
+      "type": "new",
+      "amount": null
     }
   },
   {
-    "rank": 96,
-    "workId": "68790945",
-    "title": "악마 조교 가이드가 사는 법 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 6
-    }
-  },
-  {
-    "rank": 97,
-    "workId": "70546075",
-    "title": "이혼만을 기다립니다 [19세 완전판]",
+    "rank": 122,
+    "workId": "62227737",
+    "title": "쓰레기 전 남친 버리고 호구 탈출합니다 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -1645,13 +2070,13 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 15
+      "amount": 81
     }
   },
   {
-    "rank": 98,
-    "workId": "68932760",
-    "title": "가장 안전한 세계 [19세 완전판]",
+    "rank": 123,
+    "workId": "69976123",
+    "title": "적당한 상실 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -1662,11 +2087,45 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 31
+      "amount": 63
     }
   },
   {
-    "rank": 99,
+    "rank": 124,
+    "workId": "69262703",
+    "title": "에스퍼와 매칭률이 폭주 중입니다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=c63NP/dJMcacdFclP/LaYfKN1vUxIKdkpR5WeysK&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 20
+    }
+  },
+  {
+    "rank": 125,
+    "workId": "60800539",
+    "title": "메인공 간택에 내 목숨이 걸려 있다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ba01aq/hzVqEeSSei/8MuzQvIdEKnfMWLRi0iTlk&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 126
+    }
+  },
+  {
+    "rank": 126,
     "workId": "63263063",
     "title": "블레스 유, 블레스 미(Bless you, bless me) [19세 완전판]",
     "thumbnail": null,
@@ -1683,78 +2142,10 @@
     }
   },
   {
-    "rank": 100,
-    "workId": "68522021",
-    "title": "던전에서 돌아온 애인이 다정해졌다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=9YKSp/dJMcaazvPAx/DU9uKWAeBAhKOyxMfvmk71&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 28
-    }
-  },
-  {
-    "rank": 101,
-    "workId": "70309097",
-    "title": "수인 콜렉터의 수난 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 3
-    }
-  },
-  {
-    "rank": 102,
-    "workId": "71102132",
-    "title": "시한부 마물을 위한 메르헨",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b005nO/dJMcaatH9eG/kWsAC3McZwKOE9mq3XFA2K&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 5
-    }
-  },
-  {
-    "rank": 103,
-    "workId": "68511219",
-    "title": "애프터워크: 원나잇 프레젠테이션 [19세 완전판] ",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 6
-    }
-  },
-  {
-    "rank": 104,
-    "workId": "61146912",
-    "title": "이런 주인공은 사절합니다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cZmJeT/hzVqE6yFtn/RhQ7APkkKsxDccjDS2Ojs0&filename=th3",
+    "rank": 127,
+    "workId": "68902103",
+    "title": "메인 빌런이 껌딱지가 되어버렸다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=JwfTR/dJMcahcCgA1/KxrEioJgwQkakLQ7vmrnf0&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": false,
@@ -1768,179 +2159,9 @@
     }
   },
   {
-    "rank": 105,
-    "workId": "61919461",
-    "title": "남팬은 유사를 하면 안 되나요?",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=JQ96S/hAdNUwVedm/0R3ZrPKH9cmiyxsib1Wny1&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 154
-    }
-  },
-  {
-    "rank": 106,
-    "workId": "71028435",
-    "title": "원사이드 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 24
-    }
-  },
-  {
-    "rank": 107,
-    "workId": "71625827",
-    "title": "인챈트(Enchant) [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 108,
-    "workId": "60485968",
-    "title": "패션(PASSION) [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 9
-    }
-  },
-  {
-    "rank": 109,
-    "workId": "55649617",
-    "title": "Restart",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=z6wIV/hynaHbFi4v/tbX2eiDq7mDQn8h2NwIni0&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 64
-    }
-  },
-  {
-    "rank": 110,
-    "workId": "64538584",
-    "title": "피폐 소설 속 악역 오메가로 살아남기 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 17
-    }
-  },
-  {
-    "rank": 111,
-    "workId": "65990696",
-    "title": "기억상실 베타테스터 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 36
-    }
-  },
-  {
-    "rank": 112,
-    "workId": "69507336",
-    "title": "영웅 헌터는 육아 휴직 중! [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 44
-    }
-  },
-  {
-    "rank": 113,
-    "workId": "70864122",
-    "title": "망돌 탈출했더니 결혼하자고?",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b5lZY1/dJMcajjEpFi/rXikiigkPMVU8BiuQczqzk&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 31
-    }
-  },
-  {
-    "rank": 114,
-    "workId": "62266953",
-    "title": "인투 더 쓰릴[19세 완전판][단행본]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 75
-    }
-  },
-  {
-    "rank": 115,
-    "workId": "70324001",
-    "title": "피폐물 서브공은 쓰레기 관둡니다 [19세 완전판]",
+    "rank": 128,
+    "workId": "62783665",
+    "title": "[BL] 이웃집 길드원 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -1955,10 +2176,10 @@
     }
   },
   {
-    "rank": 116,
-    "workId": "63248593",
-    "title": "에스퍼님, 조금 따끔합니다. 따끔~",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=RUkgt/hAd4EVk3aD/dXYM7HVba7WPql4O8rpCM0&filename=th3",
+    "rank": 129,
+    "workId": "70321251",
+    "title": "어느 날, 아기맹수가 청혼했다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bhL7yq/dJMb998wzTM/42IGVTPaXl3VQmLgl1KhgK&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": true,
@@ -1967,14 +2188,14 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 86
+      "type": "down",
+      "amount": 38
     }
   },
   {
-    "rank": 117,
-    "workId": "66075077",
-    "title": "나의 존귀한 자여 [19세 완전판]",
+    "rank": 130,
+    "workId": "68950537",
+    "title": "정지우, 전국 서열 2위에 빙의하다 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -1985,62 +2206,11 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 6
+      "amount": 38
     }
   },
   {
-    "rank": 118,
-    "workId": "71493926",
-    "title": "말랑말랑 스폰서 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 77
-    }
-  },
-  {
-    "rank": 119,
-    "workId": "62029696",
-    "title": "킬 더 라이츠",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 171
-    }
-  },
-  {
-    "rank": 120,
-    "workId": "70192082",
-    "title": "빙의했는데 막장 전개 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 61
-    }
-  },
-  {
-    "rank": 121,
+    "rank": 131,
     "workId": "68630552",
     "title": "꿀 발린 S급 가이드 (외전) [19세 완전판][단행본]",
     "thumbnail": null,
@@ -2053,217 +2223,13 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 27
-    }
-  },
-  {
-    "rank": 122,
-    "workId": "66352519",
-    "title": "레가스(Regas) [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 14
-    }
-  },
-  {
-    "rank": 123,
-    "workId": "68657241",
-    "title": "빌런의 레시피 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 9
-    }
-  },
-  {
-    "rank": 124,
-    "workId": "66542592",
-    "title": "이 결혼은 문제가 있다 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 21
-    }
-  },
-  {
-    "rank": 125,
-    "workId": "59812398",
-    "title": "패션 : 다이아포닉 심포니아",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ddj0JZ/hzCtcgOUBB/gmtb0fZyjHRNlfs1L4Gly1&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 30
-    }
-  },
-  {
-    "rank": 126,
-    "workId": "65670435",
-    "title": "보편적 가이드의 평범한 일상 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 30
-    }
-  },
-  {
-    "rank": 127,
-    "workId": "66380011",
-    "title": "내 매니저를 소개합니다 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 36
-    }
-  },
-  {
-    "rank": 128,
-    "workId": "65182855",
-    "title": "병약한 내가 강아지에 빙의된 걸 숨김 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 24
-    }
-  },
-  {
-    "rank": 129,
-    "workId": "71704756",
-    "title": "어쩌다 보니 가이드 행세 중입니다 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 43
-    }
-  },
-  {
-    "rank": 130,
-    "workId": "69595747",
-    "title": "악역은 맡은 역할을 다하겠습니다 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 51
-    }
-  },
-  {
-    "rank": 131,
-    "workId": "61114566",
-    "title": "어프록시말 가이드",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cefz7L/hzVqHimlYH/rjuOZJDGE0ej61xLzwKauk&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 51
+      "amount": 10
     }
   },
   {
     "rank": 132,
-    "workId": "63857098",
-    "title": "프롤로그 엑스트라",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=v0zjx/hzXaqmi6ph/SmzHbV6JbjnR3mA3Xnz4CK&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
-    "rank": 133,
-    "workId": "63259034",
-    "title": "악당에게 살아있는 걸 들켜버리면",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ookRQ/hAd42IF7ps/WKiXypweEqYkripF7GT2g1&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 14
-    }
-  },
-  {
-    "rank": 134,
-    "workId": "62512436",
-    "title": "수태고지 [19세 완전판]",
+    "workId": "65740947",
+    "title": "오늘도 서브공은 개수작질 중 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -2273,14 +2239,14 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 43
+      "type": "down",
+      "amount": 87
     }
   },
   {
-    "rank": 135,
-    "workId": "62482774",
-    "title": "조폭인 내가 고등학생이 되었습니다 [19세 완전판]",
+    "rank": 133,
+    "workId": "66696390",
+    "title": "웹툰 속 악역, 흑화 드래곤이 되었다 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -2295,9 +2261,43 @@
     }
   },
   {
+    "rank": 134,
+    "workId": "69398370",
+    "title": "살파랑 [삽화본][단행본][개정판]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=d4CLhN/dJMcacDkoxz/RridiLV3ZCZUBWan7o4YV1&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 20
+    }
+  },
+  {
+    "rank": 135,
+    "workId": "68790994",
+    "title": "악마 조교 가이드가 사는 법",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ZmWto/dJMcahjgkT8/0aHrWNB6Qq1R8uJSaa0hw0&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
     "rank": 136,
-    "workId": "66696390",
-    "title": "웹툰 속 악역, 흑화 드래곤이 되었다 [19세 완전판]",
+    "workId": "68511219",
+    "title": "애프터워크: 원나잇 프레젠테이션 [19세 완전판] ",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -2308,28 +2308,11 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 2
+      "amount": 33
     }
   },
   {
     "rank": 137,
-    "workId": "66189788",
-    "title": "Radiant [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
-    "rank": 138,
     "workId": "60319128",
     "title": "윈터필드",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=eprXyh/hzKkWDO16F/5eKAM2dgDCXz4zY5E4ktdK&filename=th3",
@@ -2341,14 +2324,31 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "new",
-      "amount": null
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 138,
+    "workId": "62181989",
+    "title": "결혼과 부부생활 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 70
     }
   },
   {
     "rank": 139,
-    "workId": "69518534",
-    "title": "감금 피폐물에 대처하는 올바른 자세 [19세 완전판]",
+    "workId": "70380024",
+    "title": "무채색(無彩色) [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -2358,14 +2358,14 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 2
+      "type": "new",
+      "amount": null
     }
   },
   {
     "rank": 140,
-    "workId": "70308220",
-    "title": "로열 블러핑 [19세 완전판]",
+    "workId": "69819568",
+    "title": "황자님들, 집착 대상이 잘못되었습니다만 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -2376,13 +2376,30 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 15
+      "amount": 32
     }
   },
   {
     "rank": 141,
-    "workId": "65804507",
-    "title": "악역 오메가는 드라마에서 탈출하고 싶다 [19세 완전판]",
+    "workId": "71405739",
+    "title": "리더가 색귀에 씌어버렸다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 142,
+    "workId": "69762632",
+    "title": "뎀뎀(Damn! Damn!) [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -2393,30 +2410,13 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 6
-    }
-  },
-  {
-    "rank": 142,
-    "workId": "67900542",
-    "title": "순결을 위해 오늘, 죽기로 했습니다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b7QKfp/dJMb9YJ06Kg/XQOPjkWvtlr7vgxj6OqlJ1&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 97
+      "amount": 63
     }
   },
   {
     "rank": 143,
-    "workId": "70191522",
-    "title": "능력 없다고 쫓겨난 내가 사실은 S급 헌터? [19세 완전판]",
+    "workId": "65335011",
+    "title": "XX 보호를 시작하겠습니다[19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -2426,71 +2426,71 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "new",
-      "amount": null
+      "type": "up",
+      "amount": 105
     }
   },
   {
     "rank": 144,
-    "workId": "69262703",
-    "title": "에스퍼와 매칭률이 폭주 중입니다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=c63NP/dJMcacdFclP/LaYfKN1vUxIKdkpR5WeysK&filename=th3",
+    "workId": "71729579",
+    "title": "골라먹는 음기 보충 세트 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 60
+    }
+  },
+  {
+    "rank": 145,
+    "workId": "70307329",
+    "title": "비인기 멤버가 사라진 결과 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 4
+    }
+  },
+  {
+    "rank": 146,
+    "workId": "69615179",
+    "title": "(강제로) 병약한 가이드가 되어버린 건에 대하여 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 11
+    }
+  },
+  {
+    "rank": 147,
+    "workId": "58509394",
+    "title": "BL 웹드라마의 남주가 되었다.",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cAEgk/hzVqMKJ4J0/D5YGlzPMVgWPsF2LLvkCqK&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": true,
     "waitFreeType": "기다무",
     "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 101
-    }
-  },
-  {
-    "rank": 145,
-    "workId": "66749660",
-    "title": "남주가 서브남을 숨김 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 43
-    }
-  },
-  {
-    "rank": 146,
-    "workId": "65733054",
-    "title": "첫사랑은 그만할래 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
-    "rank": 147,
-    "workId": "62913731",
-    "title": "작야 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
@@ -2500,8 +2500,42 @@
   },
   {
     "rank": 148,
-    "workId": "61538131",
-    "title": "짐승공의 아이를 키우는 방법 [19세 완전판]",
+    "workId": "71164467",
+    "title": "평생소원이 누룽지 [19세 완전판][단행본]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 149,
+    "workId": "63955986",
+    "title": "죽음을 피하고 싶었을 뿐인데 [완결]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=jfZm9/hAL2eWuf46/46jRn4dQMTKDlKkK7X5gwK&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 59
+    }
+  },
+  {
+    "rank": 150,
+    "workId": "65182855",
+    "title": "병약한 내가 강아지에 빙의된 걸 숨김 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -2516,9 +2550,9 @@
     }
   },
   {
-    "rank": 149,
-    "workId": "70307329",
-    "title": "비인기 멤버가 사라진 결과 [19세 완전판]",
+    "rank": 151,
+    "workId": "61369353",
+    "title": "[BL] 폼리스 (Formless) [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -2528,14 +2562,14 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 30
+      "type": "up",
+      "amount": 11
     }
   },
   {
-    "rank": 150,
-    "workId": "71805526",
-    "title": "그 오메가 왕자가 원하던 것은 [19세 완전판]",
+    "rank": 152,
+    "workId": "71236997",
+    "title": "대한민국 유일한 가이드가 되어버렸다 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -2550,9 +2584,60 @@
     }
   },
   {
-    "rank": 151,
-    "workId": "69959286",
-    "title": "패션 : 다이아포닉 심포니아 [19세 완전판]",
+    "rank": 153,
+    "workId": "71493926",
+    "title": "말랑말랑 스폰서 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 35
+    }
+  },
+  {
+    "rank": 154,
+    "workId": "66339017",
+    "title": "이런 장르 아니었잖아요! [19세 완전판][완결]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 155,
+    "workId": "67403101",
+    "title": "우리 애는 안 물어요, 제가 물어요",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bCUdQ8/dJMb9PGbNL6/kHpzPFUnqI8ubGMfqspNk0&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 156,
+    "workId": "71176444",
+    "title": "원나잇 스캔들 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -2563,13 +2648,64 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 47
+      "amount": 53
     }
   },
   {
-    "rank": 152,
-    "workId": "69937571",
-    "title": "나의 다정한 포식자 [19세 완전판]",
+    "rank": 157,
+    "workId": "60898093",
+    "title": "작가님, 아직입니까?",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=tJvEx/hAKLCkY0Y9/ND6DFx9rkFPeVmnXmiRgHK&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 27
+    }
+  },
+  {
+    "rank": 158,
+    "workId": "62266953",
+    "title": "인투 더 쓰릴[19세 완전판][단행본]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 44
+    }
+  },
+  {
+    "rank": 159,
+    "workId": "62443594",
+    "title": "사랑은 쿵떡쿵 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 160,
+    "workId": "70769483",
+    "title": "왓에버 유 두(whatever you do)[19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -2584,9 +2720,9 @@
     }
   },
   {
-    "rank": 153,
-    "workId": "70547661",
-    "title": "릭 미 업 이프 유 캔(Lick Me Up If You Can) [19세 완전판]",
+    "rank": 161,
+    "workId": "69959286",
+    "title": "패션 : 다이아포닉 심포니아 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -2596,31 +2732,31 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 70
+      "type": "down",
+      "amount": 10
     }
   },
   {
-    "rank": 154,
-    "workId": "69398370",
-    "title": "살파랑 [삽화본][단행본][개정판]",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=d4CLhN/dJMcacDkoxz/RridiLV3ZCZUBWan7o4YV1&filename=th3",
+    "rank": 162,
+    "workId": "71052549",
+    "title": "빙의했는데 악역이 아닌 것 같다 [19세 완전판]",
+    "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": false,
     "waitFreeType": null,
-    "ageRating": null,
+    "ageRating": "19세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 89
+      "type": "down",
+      "amount": 77
     }
   },
   {
-    "rank": 155,
-    "workId": "66003622",
-    "title": "비밀 사이 [19세 완전판]",
+    "rank": 163,
+    "workId": "70734100",
+    "title": "위대하고 이로운 가이드 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -2635,9 +2771,9 @@
     }
   },
   {
-    "rank": 156,
-    "workId": "66673161",
-    "title": "사기 계약에 주의하세요! [19세 완전판]",
+    "rank": 164,
+    "workId": "65670435",
+    "title": "보편적 가이드의 평범한 일상 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -2647,14 +2783,14 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 107
+      "type": "down",
+      "amount": 38
     }
   },
   {
-    "rank": 157,
-    "workId": "69615179",
-    "title": "(강제로) 병약한 가이드가 되어버린 건에 대하여 [19세 완전판]",
+    "rank": 165,
+    "workId": "64746419",
+    "title": "나를 사랑한 에스퍼 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -2664,12 +2800,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 83
+      "type": "down",
+      "amount": 87
     }
   },
   {
-    "rank": 158,
+    "rank": 166,
+    "workId": "69937571",
+    "title": "나의 다정한 포식자 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 14
+    }
+  },
+  {
+    "rank": 167,
     "workId": "62342420",
     "title": "헤비 레인 (Heavy Rain) [19세 완전판]",
     "thumbnail": null,
@@ -2681,167 +2834,14 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 39
-    }
-  },
-  {
-    "rank": 159,
-    "workId": "71648719",
-    "title": "향기의 언어(외전증보판) [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
       "type": "down",
-      "amount": 46
-    }
-  },
-  {
-    "rank": 160,
-    "workId": "62148783",
-    "title": "아쿠아 블루 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 20
-    }
-  },
-  {
-    "rank": 161,
-    "workId": "67460299",
-    "title": "빙의에서 벗어나고 싶었을 뿐인데 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
-    "rank": 162,
-    "workId": "61369353",
-    "title": "[BL] 폼리스 (Formless) [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 55
-    }
-  },
-  {
-    "rank": 163,
-    "workId": "61248293",
-    "title": "짝사랑을 끝냈더니 소꿉친구들이 나에게 집착한다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=L9mfD/hzMT409sy3/mL67qTJSbS9Fiisp6G7lV1&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 10
-    }
-  },
-  {
-    "rank": 164,
-    "workId": "69970327",
-    "title": "내 친구의 결혼식에 관하여 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 165,
-    "workId": "71793215",
-    "title": "다 주는 룸메이트 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 25
-    }
-  },
-  {
-    "rank": 166,
-    "workId": "69956325",
-    "title": "원래 가이드가 다 이런가요? [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
-    "rank": 167,
-    "workId": "68634574",
-    "title": "가이딩을 거부하는 B급 가이드가 되어버렸다 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 46
+      "amount": 9
     }
   },
   {
     "rank": 168,
-    "workId": "71758682",
-    "title": "기사단장의 전용 비서[19세 완전판]",
+    "workId": "62103154",
+    "title": "마이 블러디 발렌타인 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -2851,14 +2851,14 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 25
+      "type": "new",
+      "amount": null
     }
   },
   {
     "rank": 169,
-    "workId": "70769483",
-    "title": "왓에버 유 두(whatever you do)[19세 완전판]",
+    "workId": "69507336",
+    "title": "영웅 헌터는 육아 휴직 중! [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -2868,14 +2868,14 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 35
+      "type": "down",
+      "amount": 57
     }
   },
   {
     "rank": 170,
-    "workId": "66292101",
-    "title": "낫 포 세일(Not for sale) [19세 완전판]",
+    "workId": "70308567",
+    "title": "봇듀오 팝니다! [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -2891,8 +2891,8 @@
   },
   {
     "rank": 171,
-    "workId": "71575102",
-    "title": "악역 가문의 시한부 막내가 되었다 [19세 완전판]",
+    "workId": "70203594",
+    "title": "배드 블러프(Bad Bluff) [19세 완전판][단행본]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -2902,31 +2902,48 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 21
+      "type": "new",
+      "amount": null
     }
   },
   {
     "rank": 172,
-    "workId": "69819568",
-    "title": "황자님들, 집착 대상이 잘못되었습니다만 [19세 완전판]",
-    "thumbnail": null,
+    "workId": "59194458",
+    "title": "모노크롬 루머 [특별외전 독점]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Nibzm/hzVqKTGU1B/5UkK9k7k0rtmo2AKoJIIDK&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 21
+      "type": "new",
+      "amount": null
     }
   },
   {
     "rank": 173,
-    "workId": "70065457",
-    "title": "피폐가 체질입니다 [19세 완전판]",
+    "workId": "68657189",
+    "title": "빌런의 레시피",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=CBt97/dJMcacxZzXS/UWGKAKLUMFtcKr51gq1Yk0&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 174,
+    "workId": "67926582",
+    "title": "무인도에서 민폐 악역캐로 생존하기 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -2937,30 +2954,13 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 174,
-    "workId": "70868072",
-    "title": "도망수의 복지는 셀프입니다 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 18
+      "amount": 97
     }
   },
   {
     "rank": 175,
-    "workId": "71647068",
-    "title": "페로몬 테라피 [19세 완전판]",
+    "workId": "67918628",
+    "title": "담비꺼야 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -2970,14 +2970,14 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 39
+      "type": "new",
+      "amount": null
     }
   },
   {
     "rank": 176,
-    "workId": "65860414",
-    "title": "폐급 가이드가 되었는데 후배들이 내게 집착한다 [19세 완전판] [완결]",
+    "workId": "69483603",
+    "title": "키스 더 그라운드 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -2993,8 +2993,25 @@
   },
   {
     "rank": 177,
-    "workId": "62850914",
-    "title": "러브 매칭 [19세 완전판]",
+    "workId": "70864122",
+    "title": "망돌 탈출했더니 결혼하자고?",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b5lZY1/dJMcajjEpFi/rXikiigkPMVU8BiuQczqzk&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 64
+    }
+  },
+  {
+    "rank": 178,
+    "workId": "70801847",
+    "title": "완벽한 이혼을 위한 계약 결혼 [19세 완전판] ",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -3005,11 +3022,45 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 122
+      "amount": 23
     }
   },
   {
-    "rank": 178,
+    "rank": 179,
+    "workId": "69703649",
+    "title": "더티 스윗 베이비 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 16
+    }
+  },
+  {
+    "rank": 180,
+    "workId": "71758120",
+    "title": " 보건실에서[19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 181,
     "workId": "71659432",
     "title": "설중매 : 북부대군의 가짜 첩이 되었다 [19세 완전판]",
     "thumbnail": null,
@@ -3022,64 +3073,47 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 20
-    }
-  },
-  {
-    "rank": 179,
-    "workId": "64747873",
-    "title": "테소로 오브 더 가이드 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 35
-    }
-  },
-  {
-    "rank": 180,
-    "workId": "65917865",
-    "title": "그 형제가 부부가 된 사정",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Up4Cl/hAMhidi5Rz/jVvkgVkKqzhi67AZmsYSe1&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
-    "rank": 181,
-    "workId": "61060342",
-    "title": "얼굴 깡패 가이드가 되었다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cHdqFh/hzVqJN1Gu3/LFKVWRsLXjHYm97E1902V1&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
+      "amount": 3
     }
   },
   {
     "rank": 182,
-    "workId": "70851194",
-    "title": "스페어 오메가 [19세 완전판]",
+    "workId": "61538131",
+    "title": "짐승공의 아이를 키우는 방법 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 34
+    }
+  },
+  {
+    "rank": 183,
+    "workId": "70274808",
+    "title": "일방적 계약 해지 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 184,
+    "workId": "71236766",
+    "title": "체리 케이크 [19세 완전판][단행본]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -3090,11 +3124,11 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 99
+      "amount": 96
     }
   },
   {
-    "rank": 183,
+    "rank": 185,
     "workId": "55797206",
     "title": "달콤한 복수",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=EkFxy/hyF23HGdWc/iosZsn1zj4NfDXWxB37qSk&filename=th3",
@@ -3106,48 +3140,14 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 4
-    }
-  },
-  {
-    "rank": 184,
-    "workId": "60898093",
-    "title": "작가님, 아직입니까?",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=tJvEx/hAKLCkY0Y9/ND6DFx9rkFPeVmnXmiRgHK&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 98
-    }
-  },
-  {
-    "rank": 185,
-    "workId": "71412309",
-    "title": "방송 끄고 듀오 하실래요? [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 95
+      "type": "down",
+      "amount": 2
     }
   },
   {
     "rank": 186,
-    "workId": "67826855",
-    "title": "메인수는 납치를 희망합니다 [19세 완전판]",
+    "workId": "62482774",
+    "title": "조폭인 내가 고등학생이 되었습니다 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -3157,14 +3157,14 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 10
+      "type": "down",
+      "amount": 51
     }
   },
   {
     "rank": 187,
-    "workId": "61504151",
-    "title": "광공에게 브로콜리를 먹이는 방법 [19세 완전판]",
+    "workId": "70075906",
+    "title": "친구 몰래 숨기자 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -3175,13 +3175,13 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 97
+      "amount": 32
     }
   },
   {
     "rank": 188,
-    "workId": "71274787",
-    "title": "회귀자 구원 레시피 [19세 완전판]",
+    "workId": "70162444",
+    "title": "하절기 [19세 완전판][단행본]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -3197,8 +3197,25 @@
   },
   {
     "rank": 189,
-    "workId": "70766045",
-    "title": "또라이 알파 본부장을 피해 사직서를 냈더니 감금 당함 [19세 완전판]",
+    "workId": "71185392",
+    "title": "배드 체리(Bad Cherry) [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 190,
+    "workId": "70065457",
+    "title": "피폐가 체질입니다 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -3209,11 +3226,113 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 18
+      "amount": 17
     }
   },
   {
-    "rank": 190,
+    "rank": 191,
+    "workId": "71788767",
+    "title": "이혼 후 부부 XX[19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 192,
+    "workId": "65743427",
+    "title": "맹수주의보 [개정판]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=izk3X/hAJmzWDZlC/ldB5goDCbIvkYLSfmbLxLk&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 193,
+    "workId": "63136492",
+    "title": "내 남편은 나를 싫어한다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 91
+    }
+  },
+  {
+    "rank": 194,
+    "workId": "69581572",
+    "title": "뱀 신부 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 195,
+    "workId": "70136731",
+    "title": "임테기 두 줄이라고 임신은 아니다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 64
+    }
+  },
+  {
+    "rank": 196,
+    "workId": "66292101",
+    "title": "낫 포 세일(Not for sale) [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 26
+    }
+  },
+  {
+    "rank": 197,
     "workId": "71104432",
     "title": "디졸브 : His Last Choice [19세 완전판]",
     "thumbnail": null,
@@ -3226,13 +3345,13 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 24
+      "amount": 7
     }
   },
   {
-    "rank": 191,
-    "workId": "69434707",
-    "title": "서브남 그만두니까 원작이 망했는데요 [19세 완전판]",
+    "rank": 198,
+    "workId": "69974281",
+    "title": "파트너 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -3242,14 +3361,14 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 85
     }
   },
   {
-    "rank": 192,
-    "workId": "69833669",
-    "title": "살기 위해 세뇌당한 척을 합니다 [19세 완전판]",
+    "rank": 199,
+    "workId": "62512436",
+    "title": "수태고지 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -3260,217 +3379,47 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 29
-    }
-  },
-  {
-    "rank": 193,
-    "workId": "62403860",
-    "title": "깜빡이 좀 켜줄래 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 40
-    }
-  },
-  {
-    "rank": 194,
-    "workId": "61547672",
-    "title": "주인님의 아기를 가지고 도망쳤다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=peNJO/hzVqGjm4dG/rqgPfRrQ1vU8gOwKs4I3R0&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 36
-    }
-  },
-  {
-    "rank": 195,
-    "workId": "69703649",
-    "title": "더티 스윗 베이비 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 73
-    }
-  },
-  {
-    "rank": 196,
-    "workId": "48907226",
-    "title": "바다의 신부",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bLpADS/hybOUfNL3G/2QPf2k1frLXueGy4c7KK5K&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 28
-    }
-  },
-  {
-    "rank": 197,
-    "workId": "65670492",
-    "title": "보편적 가이드의 평범한 일상 [19세 완전판] [단행본]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 45
-    }
-  },
-  {
-    "rank": 198,
-    "workId": "71099027",
-    "title": "시한부 감마는 살고 싶어요? [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
-    "rank": 199,
-    "workId": "63095507",
-    "title": "페일 던[19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 45
-    }
-  },
-  {
-    "rank": 200,
-    "workId": "71809991",
-    "title": "불온한 바다에게 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
-    "rank": 201,
-    "workId": "70801847",
-    "title": "완벽한 이혼을 위한 계약 결혼 [19세 완전판] ",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
       "amount": 65
     }
   },
   {
-    "rank": 202,
-    "workId": "71677209",
-    "title": "죽여줘, 내가 세상을 멸망시키기 전에 [19세 완전판]",
-    "thumbnail": null,
+    "rank": 200,
+    "workId": "64560001",
+    "title": "환생 후 데뷔합니다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bZZkQ6/hAMhjpKjVW/5R1VcNmEX0wGJORYJ66X11&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 19
-    }
-  },
-  {
-    "rank": 203,
-    "workId": "62227737",
-    "title": "쓰레기 전 남친 버리고 호구 탈출합니다 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 50
-    }
-  },
-  {
-    "rank": 204,
-    "workId": "65182889",
-    "title": "집착 알파가 만든 오메가 비서",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b5qJoN/hAFrQaJITX/ssjpkd2fOfWBYVawrYTfj1&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
+    "waitFree": true,
+    "waitFreeType": "기다무",
     "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 87
+      "amount": 44
     }
   },
   {
-    "rank": 205,
-    "workId": "61645212",
-    "title": "전쟁 중인 서브공1에 빙의했다 [19세 완전판]",
+    "rank": 201,
+    "workId": "68634574",
+    "title": "가이딩을 거부하는 B급 가이드가 되어버렸다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 34
+    }
+  },
+  {
+    "rank": 202,
+    "workId": "62471576",
+    "title": "대쉬(DASH)[19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -3485,9 +3434,9 @@
     }
   },
   {
-    "rank": 206,
-    "workId": "71567622",
-    "title": "종이 한 장 차이 [19세 완전판]",
+    "rank": 203,
+    "workId": "71815024",
+    "title": "킬러 딜러(Killer Diller) [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -3498,13 +3447,13 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 52
+      "amount": 38
     }
   },
   {
-    "rank": 207,
-    "workId": "66672196",
-    "title": "시에라 투 줄리엣 [19세 완전판]",
+    "rank": 204,
+    "workId": "68098803",
+    "title": "데드 엔딩을 피해 보겠습니다 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -3519,10 +3468,78 @@
     }
   },
   {
+    "rank": 205,
+    "workId": "69956325",
+    "title": "원래 가이드가 다 이런가요? [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 39
+    }
+  },
+  {
+    "rank": 206,
+    "workId": "67198007",
+    "title": "궁전 모텔 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 207,
+    "workId": "68742829",
+    "title": "이 하이틴 미드는 조기종영 예정입니다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 17
+    }
+  },
+  {
     "rank": 208,
-    "workId": "63955986",
-    "title": "죽음을 피하고 싶었을 뿐인데 [완결]",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=jfZm9/hAL2eWuf46/46jRn4dQMTKDlKkK7X5gwK&filename=th3",
+    "workId": "70203577",
+    "title": "소꿉친구와 감금당했다 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 86
+    }
+  },
+  {
+    "rank": 209,
+    "workId": "65798898",
+    "title": "병약미인수는 망나니 내 동생",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cEDUQ/hAL17QAuPD/jKdZo6Gxa1DbkbsbOPa5Xk&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": true,
@@ -3536,26 +3553,9 @@
     }
   },
   {
-    "rank": 209,
-    "workId": "71176444",
-    "title": "원나잇 스캔들 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 32
-    }
-  },
-  {
     "rank": 210,
-    "workId": "64609941",
-    "title": "복귀 유저를 소중히 할 것 [19세 완전판][완결]",
+    "workId": "70867426",
+    "title": "남자 아이돌 친목의 올바른 예시 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -3571,25 +3571,25 @@
   },
   {
     "rank": 211,
-    "workId": "71312910",
-    "title": "원래 집착도 전염이 되나요? [19세 완전판]",
-    "thumbnail": null,
+    "workId": "59631397",
+    "title": "호위무사는 떠나야 하고 황제는 몰라야 한다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=8nJTq/hzCtbIDQEr/g7ISAkQ7pBQKHc1kzCbvvK&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": false,
     "waitFreeType": null,
-    "ageRating": "19세",
+    "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 51
+      "amount": 5
     }
   },
   {
     "rank": 212,
-    "workId": "60520709",
-    "title": "치치 시리즈 [19세 완전판]",
+    "workId": "70513438",
+    "title": "채귀 [19세 완전판][단행본]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -3605,8 +3605,8 @@
   },
   {
     "rank": 213,
-    "workId": "62146480",
-    "title": "위시 리스트 [19세 완전판]",
+    "workId": "69970327",
+    "title": "내 친구의 결혼식에 관하여 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -3616,14 +3616,14 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 38
+      "type": "down",
+      "amount": 49
     }
   },
   {
     "rank": 214,
-    "workId": "69210253",
-    "title": "호의주의보 [19세 완전판]",
+    "workId": "70864123",
+    "title": "망돌 탈출했더니 결혼하자고? [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -3633,14 +3633,14 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 62
+      "type": "new",
+      "amount": null
     }
   },
   {
     "rank": 215,
-    "workId": "69325465",
-    "title": "맹수주의보 [19세 완전판][단행본]",
+    "workId": "62344919",
+    "title": "[BL] 무해한 영역 [19세 완전판][단행본]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -3656,14 +3656,14 @@
   },
   {
     "rank": 216,
-    "workId": "59631397",
-    "title": "호위무사는 떠나야 하고 황제는 몰라야 한다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=8nJTq/hzCtbIDQEr/g7ISAkQ7pBQKHc1kzCbvvK&filename=th3",
+    "workId": "70206712",
+    "title": "B급도 서러웠는데 F급이라니 [19세 완전판]",
+    "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": false,
     "waitFreeType": null,
-    "ageRating": "15세",
+    "ageRating": "19세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
@@ -3673,13 +3673,47 @@
   },
   {
     "rank": 217,
-    "workId": "70307306",
-    "title": "비인기 멤버가 사라진 결과",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=LaCDD/dJMcacqIixW/ayRxiqvtRESa4SklkJ3gBk&filename=th3",
+    "workId": "65819705",
+    "title": "레종 데트르(Raison D'etre) [19세 완전판]",
+    "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": false,
     "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 10
+    }
+  },
+  {
+    "rank": 218,
+    "workId": "61724299",
+    "title": "블랙 리프",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=FimP8/hyZIbtE29O/rsOI8wRkHLJqf5sZDXVnH0&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 74
+    }
+  },
+  {
+    "rank": 219,
+    "workId": "66339024",
+    "title": "이런 장르 아니었잖아요! [완결]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=q4hSJ/hAKLJjRHWT/xd231gZoZYSOHyE96Ees3K&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": true,
+    "waitFreeType": "기다무",
     "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
@@ -3689,43 +3723,9 @@
     }
   },
   {
-    "rank": 218,
-    "workId": "69872632",
-    "title": "평생소원이 누룽지 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
-    "rank": 219,
-    "workId": "70075906",
-    "title": "친구 몰래 숨기자 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
     "rank": 220,
-    "workId": "71643245",
-    "title": "N번째 남자친구 [19세 완전판]",
+    "workId": "70738958",
+    "title": "망돌은 연프 주인공으로 환승하겠습니다 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -3741,26 +3741,26 @@
   },
   {
     "rank": 221,
-    "workId": "64860217",
-    "title": "친절한 사이코에게 살해당할 악역입니다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dz5E8/hAJmwMAm2Q/NFuh9VrOpkRN7MbjSrZCjK&filename=th3",
+    "workId": "70724860",
+    "title": "나의 낭만적인 적 [19세 완전판]",
+    "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "new",
-      "amount": null
+      "type": "up",
+      "amount": 9
     }
   },
   {
     "rank": 222,
-    "workId": "65415857",
-    "title": "블루 아워(Blue Hour)",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b8F3OC/dJMcag79eLM/Zc7BkkvRTJfkG3H9x5F731&filename=th3",
+    "workId": "69887643",
+    "title": "미래의 광공을 덕질 중입니다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=mInhR/dJMcaafXJak/p5tiDjcI7FYte64SfnOmMK&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": true,
@@ -3775,8 +3775,8 @@
   },
   {
     "rank": 223,
-    "workId": "71350040",
-    "title": "궁금해하지마 [19세 완전판]",
+    "workId": "70188215",
+    "title": "안녕하세요, 불법 가이딩 판매소입니다 [19세 완전판][단행본]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -3792,43 +3792,9 @@
   },
   {
     "rank": 224,
-    "workId": "68742829",
-    "title": "이 하이틴 미드는 조기종영 예정입니다 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
-    "rank": 225,
-    "workId": "61761952",
-    "title": "네프라타스의 저주 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
-    "rank": 226,
-    "workId": "66361129",
-    "title": "왜 하필 흑막의 동생이죠?",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cgeOvM/hAFPJJlDOC/RSrqApaIcOOoH0m7pLXDI1&filename=th3",
+    "workId": "68630512",
+    "title": "꿀 발린 S급 가이드 [단행본]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=gWr0I/dJMcabiNZsA/ZRtkz4KvoNKwobnKRNFmx0&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": false,
@@ -3842,9 +3808,43 @@
     }
   },
   {
+    "rank": 225,
+    "workId": "70793442",
+    "title": "메인수에게 깔려버렸다? [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 44
+    }
+  },
+  {
+    "rank": 226,
+    "workId": "70561174",
+    "title": "쿼터백이 두 명일 때 [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
     "rank": 227,
-    "workId": "65819705",
-    "title": "레종 데트르(Raison D'etre) [19세 완전판]",
+    "workId": "63461260",
+    "title": "시맨틱 에러 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -3860,42 +3860,8 @@
   },
   {
     "rank": 228,
-    "workId": "58992794",
-    "title": "NPC의 사정",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cTfM5F/hzp2kxYiTZ/INKGDaKGDLKL6q707wUa41&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
-    "rank": 229,
-    "workId": "69133111",
-    "title": "탁월한 거짓말",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=N365D/dJMcadX0RqN/bjrjJLC6eBV6Zxf7MUcU8k&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
-    "rank": 230,
-    "workId": "70724860",
-    "title": "나의 낭만적인 적 [19세 완전판]",
+    "workId": "62897404",
+    "title": "황제야결록 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -3910,9 +3876,43 @@
     }
   },
   {
+    "rank": 229,
+    "workId": "56816081",
+    "title": "고의적 동거(삽화본)",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=iJqmC/hyZ8wpEurI/tkKVcwnGE4IkbqJldsJco1&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 230,
+    "workId": "69474254",
+    "title": "히든 매치 : 알파와 오메가의 연애 리얼리티",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cqYUyZ/dJMcaiyjCrJ/qf3wo9vA9xvmHSkQ1rBGSk&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
     "rank": 231,
-    "workId": "69984903",
-    "title": "회귀한 악역은 메인공이 싫다 [19세 완전판]",
+    "workId": "70170573",
+    "title": "그 짓을 관뒀더니 공들이 미쳐 날뜁니다 [19세 완전판][단행본]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -3928,25 +3928,25 @@
   },
   {
     "rank": 232,
-    "workId": "68486750",
-    "title": "광공이 나를 오작교로 쓰려고 한다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=uy2Fc/dJMcaiv2WoK/3gh2I0jauBhw8GdwAIc9kK&filename=th3",
+    "workId": "64396018",
+    "title": "병약한 악역에 빙의한 건에 대해",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=im4cJ/hAFrPh0swF/XowIQTUuJjInwG9O80yYW0&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
+    "waitFree": false,
+    "waitFreeType": null,
     "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "new",
-      "amount": null
+      "type": "up",
+      "amount": 35
     }
   },
   {
     "rank": 233,
-    "workId": "66626927",
-    "title": "아웃사이더 오메가는 혼자이고 싶어! [19세 완전판]",
+    "workId": "69676672",
+    "title": "너와의 결말을 알고 있다 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -3962,23 +3962,6 @@
   },
   {
     "rank": 234,
-    "workId": "69221819",
-    "title": "기억상실 전남친이 옆집으로 이사 왔다 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
-    "rank": 235,
     "workId": "62115219",
     "title": "지금 우리 사이는 [19세 완전판]",
     "thumbnail": null,
@@ -3990,20 +3973,37 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 235,
+    "workId": "49207165",
+    "title": "이토록 아름다운 나를",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b9Y2bx/hycupTxdXA/7fghPo2qyKkhyeiDjuEcdk&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
       "type": "new",
       "amount": null
     }
   },
   {
     "rank": 236,
-    "workId": "68704196",
-    "title": "리와인드 릴레이션십 [19세 완전판]",
-    "thumbnail": null,
+    "workId": "64351009",
+    "title": "피폐 소설 속 악역 오메가로 살아남기",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=rFOhL/hAFrQgUMod/pTQA6S5mRBA41prx2HJOd1&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": false,
     "waitFreeType": null,
-    "ageRating": "19세",
+    "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
@@ -4013,8 +4013,8 @@
   },
   {
     "rank": 237,
-    "workId": "70331844",
-    "title": "금쪽이 에스퍼의 업보 청산은 셀프입니다 [19세 완전판]",
+    "workId": "70105826",
+    "title": "눈부신 숨 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4024,14 +4024,14 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 218
+      "type": "up",
+      "amount": 26
     }
   },
   {
     "rank": 238,
-    "workId": "70837454",
-    "title": "동절기 [19세완전판][단행본]",
+    "workId": "67618447",
+    "title": "남편 퇴치 프로젝트 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4047,14 +4047,14 @@
   },
   {
     "rank": 239,
-    "workId": "55050555",
-    "title": "가면극",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Y0Uxs/hAFPOcAinV/GBpVfPdDkMIsZah9CD8v7K&filename=th3",
+    "workId": "71611557",
+    "title": "미완성 연인 [19세 완전판]",
+    "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
@@ -4064,25 +4064,25 @@
   },
   {
     "rank": 240,
-    "workId": "71156523",
-    "title": "메리 좀비 아포칼립스!",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b4qYju/dJMcajjVEIQ/E3N4QtWD1OJyYqqb6Qge31&filename=th3",
+    "workId": "71813737",
+    "title": "야수님, 제 집사가 돼 주세요 [19세 완전판]",
+    "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "new",
-      "amount": null
+      "type": "up",
+      "amount": 21
     }
   },
   {
     "rank": 241,
-    "workId": "71815024",
-    "title": "킬러 딜러(Killer Diller) [19세 완전판]",
+    "workId": "71709922",
+    "title": "오메가 소유권 [19세 완전판][단행본]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4098,25 +4098,8 @@
   },
   {
     "rank": 242,
-    "workId": "66985528",
-    "title": "랭킹 1위와 매칭되었다 [19세 완전판]",
-    "thumbnail": null,
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 169
-    }
-  },
-  {
-    "rank": 243,
-    "workId": "63469222",
-    "title": "죽었더니 서브남주가 집착한다 [19세 완전판]",
+    "workId": "69704355",
+    "title": "열여덟의 침대 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4131,15 +4114,32 @@
     }
   },
   {
-    "rank": 244,
-    "workId": "64560001",
-    "title": "환생 후 데뷔합니다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bZZkQ6/hAMhjpKjVW/5R1VcNmEX0wGJORYJ66X11&filename=th3",
+    "rank": 243,
+    "workId": "71609615",
+    "title": "조폭 아저씨와의 24시간[19세 완전판]",
+    "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 35
+    }
+  },
+  {
+    "rank": 244,
+    "workId": "65416120",
+    "title": "블루 아워(Blue Hour) [19세 완전판]",
+    "thumbnail": null,
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
@@ -4149,8 +4149,8 @@
   },
   {
     "rank": 245,
-    "workId": "66005551",
-    "title": "에스퍼가 다섯 [19세 완전판]",
+    "workId": "62897381",
+    "title": "슈가 러시 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4160,14 +4160,14 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "new",
-      "amount": null
+      "type": "up",
+      "amount": 8
     }
   },
   {
     "rank": 246,
-    "workId": "71534562",
-    "title": "슬로우 댄싱 [19세완전판][단행본]",
+    "workId": "69530912",
+    "title": "인과응보 [19세 완전판][단행본]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4183,8 +4183,8 @@
   },
   {
     "rank": 247,
-    "workId": "68122774",
-    "title": "짝사랑 탈곡기 [19세 완전판]",
+    "workId": "71414397",
+    "title": "회귀한 주인공의 상태가 이상하다 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4200,8 +4200,25 @@
   },
   {
     "rank": 248,
-    "workId": "65335011",
-    "title": "XX 보호를 시작하겠습니다[19세 완전판]",
+    "workId": "62702897",
+    "title": "쥐방울은 제가 가져갑니다!",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dwhJzJ/hzXaoBwxRh/tWtkU4nS10vit0Rw3nqrCK&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 249,
+    "workId": "71731920",
+    "title": "미드서머 트릴로지 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4216,27 +4233,10 @@
     }
   },
   {
-    "rank": 249,
-    "workId": "68084267",
-    "title": "폭군 황제의 목줄을 쥐는 법",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=iMl7G/dJMcagcOjJC/TIIjAueWpKy60p6EsPj3DK&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
     "rank": 250,
-    "workId": "69329606",
-    "title": "우리는 단지 봄을 사랑하지 않았을 뿐",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b16CNA/dJMcaaAklKI/i3r2NDd50SPSC0XJrW7tJ1&filename=th3",
+    "workId": "70330747",
+    "title": "믿을 수 없게도 악녀의 오빠가 되었다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ewdJT/dJMb998EW83/2PdnzJ5fGH16D7e4oHvAf1&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": true,
@@ -4251,25 +4251,8 @@
   },
   {
     "rank": 251,
-    "workId": "60800539",
-    "title": "메인공 간택에 내 목숨이 걸려 있다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ba01aq/hzVqEeSSei/8MuzQvIdEKnfMWLRi0iTlk&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
-    "rank": 252,
-    "workId": "69790170",
-    "title": "상속된 남자 [BL][19세 완전판]",
+    "workId": "62145404",
+    "title": "개의 가면 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4279,14 +4262,31 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
+      "type": "up",
+      "amount": 49
+    }
+  },
+  {
+    "rank": 252,
+    "workId": "61454779",
+    "title": "나의 지호",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cHZbIr/hzXao8OIy9/MFdvK4CeZCZH9OzKkVoMkk&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
       "type": "new",
       "amount": null
     }
   },
   {
     "rank": 253,
-    "workId": "62897381",
-    "title": "슈가 러시 [19세 완전판]",
+    "workId": "71406021",
+    "title": "망국 기사의 애완미학 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4302,9 +4302,43 @@
   },
   {
     "rank": 254,
-    "workId": "62967330",
-    "title": "망돌의 공식 수가 되겠습니다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=caAd5V/hzN2g0uidl/3RX7BZ5t5pZTa82pCB9rak&filename=th3",
+    "workId": "57625693",
+    "title": "뱀생 [BL]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=blpsXy/hy41IsPWqc/gMXm2WkkuU0fRRFfkEkmc1&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 255,
+    "workId": "70270283",
+    "title": "나만 빼고 연애 중",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Bmo2l/dJMcafuIT0U/3mHoBZAptDyjuSh8o2uu30&filename=th3",
+    "category": "웹소설",
+    "subCategory": "BL",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
+    "rank": 256,
+    "workId": "61111821",
+    "title": "오메가 악역이 살아남는 방법",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bHHSCr/hyoXx6X9Th/HMz2VLNKBlo2KkAdA3tgVk&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": false,
@@ -4318,9 +4352,9 @@
     }
   },
   {
-    "rank": 255,
-    "workId": "63213050",
-    "title": "시한부 가이드에게 고백 금지 [19세 완전판]",
+    "rank": 257,
+    "workId": "60486146",
+    "title": "결혼 계약 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4335,43 +4369,9 @@
     }
   },
   {
-    "rank": 256,
-    "workId": "66463649",
-    "title": "힐러인데 엉덩이가 바쁨",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dhQxVn/dJMcadctTmd/WUumV8yCrnpek1mCkdjfe0&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
-    "rank": 257,
-    "workId": "66626928",
-    "title": "아웃사이더 오메가는 혼자이고 싶어!",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cx6BCr/dJMcadQ7rR3/t21u23oDqKPdLHadvyYyZk&filename=th3",
-    "category": "웹소설",
-    "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "new",
-      "amount": null
-    }
-  },
-  {
     "rank": 258,
-    "workId": "69631999",
-    "title": "살구비누의 맛 [19세 완전판]",
+    "workId": "71371609",
+    "title": "필드 오브 플라워즈 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4387,8 +4387,8 @@
   },
   {
     "rank": 259,
-    "workId": "70136731",
-    "title": "임테기 두 줄이라고 임신은 아니다 [19세 완전판]",
+    "workId": "71677064",
+    "title": "대표님, 저 내일 퇴사할게요 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4398,20 +4398,20 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "new",
-      "amount": null
+      "type": "up",
+      "amount": 36
     }
   },
   {
     "rank": 260,
-    "workId": "68681081",
-    "title": "쓰레기통 가이드 [19세 완전판]",
-    "thumbnail": null,
+    "workId": "61942695",
+    "title": "막내 도련님은 퇴마되고 싶어!",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ckM2io/hAdNTEML0y/QLXj6MMllRPjua3DvRkKuK&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": false,
     "waitFreeType": null,
-    "ageRating": "19세",
+    "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
@@ -4421,8 +4421,8 @@
   },
   {
     "rank": 261,
-    "workId": "71813737",
-    "title": "야수님, 제 집사가 돼 주세요 [19세 완전판]",
+    "workId": "68666236",
+    "title": "연애결혼 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4438,8 +4438,8 @@
   },
   {
     "rank": 262,
-    "workId": "71618120",
-    "title": "교수님, 나빠요! [19세 완전판]",
+    "workId": "71032792",
+    "title": "마왕성의 몽글몽글 침입자 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4455,8 +4455,8 @@
   },
   {
     "rank": 263,
-    "workId": "70105826",
-    "title": "눈부신 숨 [19세 완전판]",
+    "workId": "69991165",
+    "title": "친구 혹은 파트너 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4472,13 +4472,13 @@
   },
   {
     "rank": 264,
-    "workId": "71027873",
-    "title": "원사이드",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=F88gB/dJMcafIxaJt/BttDSTVS6beTKwmWN4R0WK&filename=th3",
+    "workId": "53801300",
+    "title": "마도조사",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=x4KOW/hywgIUAGY6/GStuRUrkQL0fagdV3yMla1&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
+    "waitFree": false,
+    "waitFreeType": null,
     "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
@@ -4489,14 +4489,14 @@
   },
   {
     "rank": 265,
-    "workId": "61778052",
-    "title": "와일드 카드(Wild Card)",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=biKVbv/dJMb99OFXzb/48kuRIXpetB2qLvrVXS4S1&filename=th3",
+    "workId": "71799934",
+    "title": "소년 [19세 완전판]",
+    "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
@@ -4506,8 +4506,8 @@
   },
   {
     "rank": 266,
-    "workId": "71667132",
-    "title": "공주님 내 불행을 가져가 주세요! [19세 완전판]",
+    "workId": "61518647",
+    "title": "스윗 스팟 (Sweet Spot) [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4523,13 +4523,13 @@
   },
   {
     "rank": 267,
-    "workId": "64396018",
-    "title": "병약한 악역에 빙의한 건에 대해",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=im4cJ/hAFrPh0swF/XowIQTUuJjInwG9O80yYW0&filename=th3",
+    "workId": "63358489",
+    "title": "시한부 악역에게 필요한 건 북극여우",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=m1spc/dJMcad4FIK0/VknawMrdVHDfstf6a081AK&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
+    "waitFree": true,
+    "waitFreeType": "기다무",
     "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
@@ -4540,8 +4540,8 @@
   },
   {
     "rank": 268,
-    "workId": "71606311",
-    "title": "남편이 셋인 오메가 [19세 완전판][단행본]",
+    "workId": "66444105",
+    "title": "캠퍼스 블루 [19세 완전판] ",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4557,8 +4557,8 @@
   },
   {
     "rank": 269,
-    "workId": "70793442",
-    "title": "메인수에게 깔려버렸다? [19세 완전판]",
+    "workId": "70337569",
+    "title": "잠입수사관의 능욕 [19세 완전판][단행본]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4574,14 +4574,14 @@
   },
   {
     "rank": 270,
-    "workId": "65664595",
-    "title": "악당인데 용사 일행 최약체로 오해받는 중",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Sk7U8/hAJre59GT8/8Q0lJooFUTGKqpSvrJ4bKk&filename=th3",
+    "workId": "63959408",
+    "title": "어느 날, 기사단에서 생긴 일 [19세 완전판] ",
+    "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
@@ -4591,8 +4591,8 @@
   },
   {
     "rank": 271,
-    "workId": "67926582",
-    "title": "무인도에서 민폐 악역캐로 생존하기 [19세 완전판]",
+    "workId": "71536492",
+    "title": "여주의 능력을 훔쳤다 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4608,14 +4608,14 @@
   },
   {
     "rank": 272,
-    "workId": "71788728",
-    "title": "도련님의 구멍[19세 완전판]",
-    "thumbnail": null,
+    "workId": "51577234",
+    "title": "키스 미 이프 유 캔(Kiss Me If You Can)",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=c3DEF/hymrgeWWAT/vrISqUmGT8VrtxIJMsTj31&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": false,
     "waitFreeType": null,
-    "ageRating": "19세",
+    "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
@@ -4625,14 +4625,14 @@
   },
   {
     "rank": 273,
-    "workId": "71646422",
-    "title": "비빈열락전 [19세 완전판]",
-    "thumbnail": null,
+    "workId": "67277511",
+    "title": "악역의 보좌관이 도망쳤다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=J019l/dJMcaaNOVJZ/pZZqPW9F6KE2FFKvvJwhv0&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
@@ -4642,8 +4642,8 @@
   },
   {
     "rank": 274,
-    "workId": "62785466",
-    "title": "[BL] 죽여주는 산호 가이딩 샵! [19세 완전판]",
+    "workId": "62231773",
+    "title": "나래아 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4659,14 +4659,14 @@
   },
   {
     "rank": 275,
-    "workId": "60262178",
-    "title": "빙의자를 가족으로 두면 안 되는 이유",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Wr5Nc/hyRyQcsghW/ppPOEJfDPPOnUwoPBSZmeK&filename=th3",
+    "workId": "65731967",
+    "title": "최악의 매칭 가이드 [19세 완전판]",
+    "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
@@ -4676,8 +4676,8 @@
   },
   {
     "rank": 276,
-    "workId": "70066581",
-    "title": "게이 연프에서 나는 홀로 [19세 완전판]",
+    "workId": "70311470",
+    "title": "XX가 이상해요 여보! [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4693,8 +4693,8 @@
   },
   {
     "rank": 277,
-    "workId": "69931202",
-    "title": "그만 들어와, 인마! [19세 완전판]",
+    "workId": "62318280",
+    "title": "[BL] 더블 다운 (Double Down) [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4710,8 +4710,8 @@
   },
   {
     "rank": 278,
-    "workId": "71609615",
-    "title": "조폭 아저씨와의 24시간[19세 완전판]",
+    "workId": "71433153",
+    "title": "거짓말쟁이 신부 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4727,8 +4727,8 @@
   },
   {
     "rank": 279,
-    "workId": "65296069",
-    "title": "알파 집안의 하나뿐인 오메가 [19세 완전판]",
+    "workId": "64482197",
+    "title": "병약한 악역에 빙의한 건에 대해 [19세 완전판][외전]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4744,14 +4744,14 @@
   },
   {
     "rank": 280,
-    "workId": "71236766",
-    "title": "체리 케이크 [19세 완전판][단행본]",
-    "thumbnail": null,
+    "workId": "47910387",
+    "title": "바니바니",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=4rqYS/hycukrahPm/tkou7O6RQwlhl2qJXJ5yL1&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": false,
     "waitFreeType": null,
-    "ageRating": "19세",
+    "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
@@ -4761,8 +4761,8 @@
   },
   {
     "rank": 281,
-    "workId": "71371527",
-    "title": "다이아몬드 앤드 러스트 [19세 완전판]",
+    "workId": "71239816",
+    "title": "백치(白痴) [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4778,8 +4778,8 @@
   },
   {
     "rank": 282,
-    "workId": "68726762",
-    "title": "불완전 개화[19세 완전판]",
+    "workId": "61612997",
+    "title": "톡신 [특별외전 독점 19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4795,8 +4795,8 @@
   },
   {
     "rank": 283,
-    "workId": "69974281",
-    "title": "파트너 [19세 완전판]",
+    "workId": "62146013",
+    "title": "셋 아닌 둘 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4812,8 +4812,8 @@
   },
   {
     "rank": 284,
-    "workId": "63136492",
-    "title": "내 남편은 나를 싫어한다 [19세 완전판]",
+    "workId": "70893819",
+    "title": "여보 몰래 숨기자 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4829,13 +4829,13 @@
   },
   {
     "rank": 285,
-    "workId": "48851947",
-    "title": "별보다 더 빛나는",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=CTeoE/hybO2rnTnj/qaVlsbbK7qppJNwU5MGk20&filename=th3",
+    "workId": "60129137",
+    "title": "끝내 닿는 봄",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ehFcD/dJMcabX0ZJp/VukECos03n9XkNC2QpX1mk&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
+    "waitFree": true,
+    "waitFreeType": "기다무",
     "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
@@ -4846,8 +4846,8 @@
   },
   {
     "rank": 286,
-    "workId": "62148981",
-    "title": "대충 가이드합니다 [19세 완전판]",
+    "workId": "71569181",
+    "title": "선도제일소백검 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4863,8 +4863,8 @@
   },
   {
     "rank": 287,
-    "workId": "63251159",
-    "title": "퍼플 하트 [19세 완전판]",
+    "workId": "70550107",
+    "title": "우두머리 킹도마뱀에게 물린 암컷 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4880,14 +4880,14 @@
   },
   {
     "rank": 288,
-    "workId": "71806920",
-    "title": "버스환승센터 [19세 완전판]",
-    "thumbnail": null,
+    "workId": "58825645",
+    "title": "망나니 황자가 오메가인 걸 숨김",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=wS5JR/hzp2hnldSV/XteZ6yp3KwJozUaOj4AjhK&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": false,
     "waitFreeType": null,
-    "ageRating": "19세",
+    "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
@@ -4897,8 +4897,8 @@
   },
   {
     "rank": 289,
-    "workId": "71808024",
-    "title": "배덕한 구원의 끝 [19세 완전판]",
+    "workId": "71557565",
+    "title": "암컷 토끼 만들기♥ [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4914,8 +4914,8 @@
   },
   {
     "rank": 290,
-    "workId": "71176910",
-    "title": "보스 몰래 숨기자 [19세 완전판]",
+    "workId": "70505543",
+    "title": "벼락맞은 가이드 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4931,8 +4931,8 @@
   },
   {
     "rank": 291,
-    "workId": "69812018",
-    "title": "짝사랑을 포기한 날부터  [19세 완전판]",
+    "workId": "68173137",
+    "title": "미친개는 길들여야 제맛이다[19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4948,9 +4948,9 @@
   },
   {
     "rank": 292,
-    "workId": "61724299",
-    "title": "블랙 리프",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=FimP8/hyZIbtE29O/rsOI8wRkHLJqf5sZDXVnH0&filename=th3",
+    "workId": "50872152",
+    "title": "길라잡이의 등불",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cKWQSa/dJMcaioIW9r/VRmZXkr5RW4ofKoSmjlVs0&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": false,
@@ -4965,14 +4965,14 @@
   },
   {
     "rank": 293,
-    "workId": "62380297",
-    "title": "내가 광공인데 수가 없어",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=blFCoO/hAd4vjxxey/GGEpkQUL2DK5JxqF5K0QiK&filename=th3",
+    "workId": "71730658",
+    "title": "국보급 천연기념물은 건들지 마세요! [19세 완전판]",
+    "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
@@ -4982,8 +4982,8 @@
   },
   {
     "rank": 294,
-    "workId": "70203577",
-    "title": "소꿉친구와 감금당했다 [19세 완전판]",
+    "workId": "69483573",
+    "title": "키스 더 그라운드 [19세 완전판][단행본]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -4999,14 +4999,14 @@
   },
   {
     "rank": 295,
-    "workId": "71677064",
-    "title": "대표님, 저 내일 퇴사할게요 [19세 완전판]",
-    "thumbnail": null,
+    "workId": "60462469",
+    "title": "[BL] 알파 접근 금지",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=tg8ez/hyoXBVrtFN/qpbHixJNmdLh4AWCvaKdW1&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": false,
     "waitFreeType": null,
-    "ageRating": "19세",
+    "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
@@ -5016,9 +5016,9 @@
   },
   {
     "rank": 296,
-    "workId": "53815346",
-    "title": "블랙 메일 ; 협박",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=yQcco/hAdNWa6dij/zLjLvT3WrN1InB45JxzdLk&filename=th3",
+    "workId": "63387505",
+    "title": "빙의했더니 장르가 달라졌는데요?",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cBq0oE/hAJrfRwBC1/xIImItFhinLd7cFJZBBOJK&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
     "waitFree": true,
@@ -5033,8 +5033,8 @@
   },
   {
     "rank": 297,
-    "workId": "64146096",
-    "title": "남팬은 유사를 하면 안 되나요? 외전 [19세 완전판]",
+    "workId": "71046754",
+    "title": "새끼 흑막을 키우고 싶지 않아 [19세 완전판]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -5050,8 +5050,8 @@
   },
   {
     "rank": 298,
-    "workId": "66373286",
-    "title": "그 기억의 끝에[19세 완전판]",
+    "workId": "71164784",
+    "title": "원래 가이드가 다 이런가요? [19세 완전판][단행본]",
     "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
@@ -5067,14 +5067,14 @@
   },
   {
     "rank": 299,
-    "workId": "67919726",
-    "title": "병약 회귀자의 복수 플랜",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Nm9gO/dJMcajHgLw7/OcykdfSORIBFDwOg3qVknk&filename=th3",
+    "workId": "62397844",
+    "title": "야쿠자라 육아가 위험해 [19세 완전판]",
+    "thumbnail": null,
     "category": "웹소설",
     "subCategory": "BL",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "19세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
@@ -5084,14 +5084,14 @@
   },
   {
     "rank": 300,
-    "workId": "62145404",
-    "title": "개의 가면 [19세 완전판]",
-    "thumbnail": null,
+    "workId": "68285548",
+    "title": "헌터TV: SSS급 에스퍼와 산다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=9s5FF/dJMcabRggUD/vGc9Ulj4EQ2qBA3KOi4un0&filename=th3",
     "category": "웹소설",
     "subCategory": "BL",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "19세",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
