@@ -1,9 +1,9 @@
 {
   "29226849": [],
   "46287258": [],
+  "46288050": [],
   "46304288": [],
   "46433681": [],
-  "46563867": [],
   "47026662": [
     {
       "bannerUid": "115602",
@@ -23,6 +23,18 @@
   "50827118": [],
   "50866481": [],
   "51513025": [],
+  "51703113": [
+    {
+      "bannerUid": "227626",
+      "title": "환골탈태",
+      "link": "https://page.kakao.com/landing/series/list/page/landing/20096/"
+    },
+    {
+      "bannerUid": "226922",
+      "title": "미리 메리 크리스마스",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
+    }
+  ],
   "51863028": [],
   "51880368": [],
   "52044069": [
@@ -57,6 +69,7 @@
     }
   ],
   "52697368": [],
+  "52822434": [],
   "52882308": [
     {
       "bannerUid": "226220",
@@ -64,6 +77,7 @@
       "link": "https://page.kakao.com/landing/series/poster/page/landing/19989/"
     }
   ],
+  "52903324": [],
   "53190884": [],
   "53192279": [
     {
@@ -72,14 +86,20 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=101f1eec59258fbf6488c3acf90e6559"
     }
   ],
-  "53216022": [],
+  "53216022": [
+    {
+      "bannerUid": "227635",
+      "title": "묵향 다크레이디",
+      "link": "https://page.kakao.com/landing/series/list/page/landing/20098/"
+    }
+  ],
   "53483967": [],
   "53666782": [],
   "53682421": [],
   "53742689": [],
   "53811972": [],
   "54015654": [],
-  "54097394": [],
+  "54179700": [],
   "54189843": [
     {
       "bannerUid": "226654",
@@ -97,6 +117,11 @@
   "54399895": [],
   "54418049": [
     {
+      "bannerUid": "227719",
+      "title": "[연말 특선 명작]",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=37af1a9992a544cab2ad36392e2312bd"
+    },
+    {
       "bannerUid": "224403",
       "title": "12월의 스탬프 투어!",
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=ec78b2ca0569708c217aae769ee7f3fe"
@@ -110,7 +135,6 @@
     }
   ],
   "54498159": [],
-  "54588885": [],
   "54701995": [],
   "54727849": [
     {
@@ -124,8 +148,16 @@
       "link": "https://page.kakao.com/landing/series/list/page/landing/19993/"
     }
   ],
+  "54748024": [],
   "54845189": [],
   "54872059": [
+    {
+      "bannerUid": "226922",
+      "title": "미리 메리 크리스마스",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
+    }
+  ],
+  "54884637": [
     {
       "bannerUid": "226922",
       "title": "미리 메리 크리스마스",
@@ -139,11 +171,19 @@
       "link": "https://page.kakao.com/landing/series/list/page/landing/14821/"
     }
   ],
+  "55123570": [],
   "55516007": [
     {
       "bannerUid": "224403",
       "title": "12월의 스탬프 투어!",
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=ec78b2ca0569708c217aae769ee7f3fe"
+    }
+  ],
+  "55526226": [
+    {
+      "bannerUid": "223600",
+      "title": "MILLION PAGE",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=035f0c29db44e1cc9e2afc41618cc23d"
     }
   ],
   "55553244": [],
@@ -231,6 +271,14 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=ec78b2ca0569708c217aae769ee7f3fe"
     }
   ],
+  "56611441": [
+    {
+      "bannerUid": "226922",
+      "title": "미리 메리 크리스마스",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
+    }
+  ],
+  "56681254": [],
   "56702100": [
     {
       "bannerUid": "226922",
@@ -255,14 +303,15 @@
     }
   ],
   "57218156": [],
-  "57508924": [],
-  "57616627": [
+  "57311327": [
     {
-      "bannerUid": "226922",
-      "title": "미리 메리 크리스마스",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
+      "bannerUid": "226930",
+      "title": "시즌4 론칭!",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=ce9597b2f5bf57607a57454283076574"
     }
   ],
+  "57352245": [],
+  "57508924": [],
   "57668776": [
     {
       "bannerUid": "224403",
@@ -271,6 +320,11 @@
     }
   ],
   "57708610": [
+    {
+      "bannerUid": "227719",
+      "title": "[연말 특선 명작]",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=37af1a9992a544cab2ad36392e2312bd"
+    },
     {
       "bannerUid": "223600",
       "title": "MILLION PAGE",
@@ -304,9 +358,9 @@
   ],
   "57948732": [
     {
-      "bannerUid": "226999",
-      "title": "컴백기념 전원선물!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=9d9b5ca57f08da184d0d8c0907de330b"
+      "bannerUid": "227586",
+      "title": "환생한 암살자는 검술…",
+      "link": "https://page.kakao.com/landing/series/list/page/landing/20100/"
     },
     {
       "bannerUid": "224403",
@@ -375,13 +429,7 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=ec78b2ca0569708c217aae769ee7f3fe"
     }
   ],
-  "58834728": [
-    {
-      "bannerUid": "225241",
-      "title": "영웅, 회귀하다",
-      "link": "https://page.kakao.com/landing/series/list/page/landing/19920/"
-    }
-  ],
+  "58834728": [],
   "59041686": [],
   "59071959": [],
   "59091554": [],
@@ -435,7 +483,6 @@
     }
   ],
   "59782511": [],
-  "59854139": [],
   "59882406": [
     {
       "bannerUid": "225765",
@@ -455,7 +502,6 @@
       "link": "https://page.kakao.com/landing/series/list/page/landing/20009/"
     }
   ],
-  "59976402": [],
   "59978716": [],
   "60009099": [
     {
@@ -473,7 +519,7 @@
     }
   ],
   "60105861": [],
-  "60180921": [],
+  "60173393": [],
   "60228966": [
     {
       "bannerUid": "224403",
@@ -517,15 +563,10 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=d4274bc9226b678db571ee292505ecaf"
     }
   ],
-  "60536198": [
-    {
-      "bannerUid": "225426",
-      "title": "재능 vs 노력",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=f3c84866aa207898ded5c755c7b6df24"
-    }
-  ],
+  "60536198": [],
   "60558545": [],
   "60564644": [],
+  "60609590": [],
   "60701523": [
     {
       "bannerUid": "221228",
@@ -546,8 +587,6 @@
     }
   ],
   "60728286": [],
-  "60754076": [],
-  "60772282": [],
   "60903181": [
     {
       "bannerUid": "224403",
@@ -555,7 +594,13 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=ec78b2ca0569708c217aae769ee7f3fe"
     }
   ],
-  "60907554": [],
+  "60907554": [
+    {
+      "bannerUid": "227719",
+      "title": "[연말 특선 명작]",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=37af1a9992a544cab2ad36392e2312bd"
+    }
+  ],
   "60910969": [
     {
       "bannerUid": "226922",
@@ -572,6 +617,7 @@
     }
   ],
   "60957530": [],
+  "61001975": [],
   "61043122": [
     {
       "bannerUid": "227092",
@@ -599,7 +645,6 @@
     }
   ],
   "61116938": [],
-  "61145798": [],
   "61182610": [],
   "61192421": [
     {
@@ -608,14 +653,13 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
     }
   ],
-  "61314651": [
+  "61483612": [
     {
-      "bannerUid": "226922",
-      "title": "미리 메리 크리스마스",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
+      "bannerUid": "227719",
+      "title": "[연말 특선 명작]",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=37af1a9992a544cab2ad36392e2312bd"
     }
   ],
-  "61483612": [],
   "61488489": [
     {
       "bannerUid": "226922",
@@ -624,7 +668,6 @@
     }
   ],
   "61614855": [],
-  "61641059": [],
   "61641111": [],
   "61641118": [],
   "61677168": [],
@@ -667,6 +710,13 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=035f0c29db44e1cc9e2afc41618cc23d"
     }
   ],
+  "61965984": [
+    {
+      "bannerUid": "224403",
+      "title": "12월의 스탬프 투어!",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=ec78b2ca0569708c217aae769ee7f3fe"
+    }
+  ],
   "62060570": [
     {
       "bannerUid": "227092",
@@ -684,6 +734,16 @@
   ],
   "62263340": [],
   "62302584": [
+    {
+      "bannerUid": "227719",
+      "title": "[연말 특선 명작]",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=37af1a9992a544cab2ad36392e2312bd"
+    },
+    {
+      "bannerUid": "227605",
+      "title": "2레벨로 회귀한 무신",
+      "link": "https://page.kakao.com/landing/series/list/page/landing/20089/"
+    },
     {
       "bannerUid": "223600",
       "title": "MILLION PAGE",
@@ -707,13 +767,6 @@
       "link": "https://page.kakao.com/landing/series/list/page/landing/20084/"
     }
   ],
-  "62631873": [
-    {
-      "bannerUid": "224403",
-      "title": "12월의 스탬프 투어!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=ec78b2ca0569708c217aae769ee7f3fe"
-    }
-  ],
   "62646168": [
     {
       "bannerUid": "224403",
@@ -735,6 +788,7 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=035f0c29db44e1cc9e2afc41618cc23d"
     }
   ],
+  "62664421": [],
   "62674092": [],
   "62698929": [
     {
@@ -763,7 +817,15 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=a020f2fcd6e3f403f923af69cd5878ba"
     }
   ],
+  "62730241": [],
   "62762648": [],
+  "62812341": [
+    {
+      "bannerUid": "225956",
+      "title": "3다무+무료증량+캐시!",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=35461f36b2a4dee91105015af0773a75"
+    }
+  ],
   "62887990": [
     {
       "bannerUid": "226922",
@@ -773,13 +835,6 @@
   ],
   "62909356": [],
   "62942256": [],
-  "62961130": [
-    {
-      "bannerUid": "224403",
-      "title": "12월의 스탬프 투어!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=ec78b2ca0569708c217aae769ee7f3fe"
-    }
-  ],
   "62996432": [],
   "63136561": [
     {
@@ -793,13 +848,6 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=e3a07782ea1f7e0473838349c35a8225"
     }
   ],
-  "63184618": [
-    {
-      "bannerUid": "221084",
-      "title": "형아, 나 귀엽지?",
-      "link": "https://page.kakao.com/landing/series/list/page/landing/20028/"
-    }
-  ],
   "63190086": [],
   "63243048": [
     {
@@ -809,11 +857,19 @@
     }
   ],
   "63243059": [],
+  "63244126": [],
   "63302278": [
     {
       "bannerUid": "227120",
       "title": "흑백무제",
       "link": "https://page.kakao.com/landing/series/list/page/landing/20056/"
+    }
+  ],
+  "63502527": [
+    {
+      "bannerUid": "227525",
+      "title": "다시 태어난 베토벤",
+      "link": "https://page.kakao.com/landing/series/list/page/landing/20088/"
     }
   ],
   "63529403": [
@@ -845,7 +901,7 @@
       "link": "https://page.kakao.com/landing/series/card/page/landing/16061/"
     }
   ],
-  "63822193": [],
+  "63808837": [],
   "63838467": [
     {
       "bannerUid": "224403",
@@ -855,6 +911,11 @@
   ],
   "63849899": [],
   "63857471": [
+    {
+      "bannerUid": "227719",
+      "title": "[연말 특선 명작]",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=37af1a9992a544cab2ad36392e2312bd"
+    },
     {
       "bannerUid": "226922",
       "title": "미리 메리 크리스마스",
@@ -963,7 +1024,6 @@
     }
   ],
   "64688740": [],
-  "64720232": [],
   "64725199": [],
   "64839848": [
     {
@@ -980,6 +1040,7 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=101f1eec59258fbf6488c3acf90e6559"
     }
   ],
+  "64862108": [],
   "65003906": [],
   "65015393": [],
   "65024919": [],
@@ -1019,14 +1080,6 @@
       "link": "https://page.kakao.com/landing/series/card/page/landing/16061/"
     }
   ],
-  "65234026": [],
-  "65237169": [
-    {
-      "bannerUid": "225866",
-      "title": "기간 한정 이벤트!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=ed0d57db64668ed4e84417aa00b333da"
-    }
-  ],
   "65258039": [],
   "65258110": [],
   "65259534": [],
@@ -1063,7 +1116,14 @@
     }
   ],
   "65535809": [],
-  "65575525": [],
+  "65553526": [],
+  "65575525": [
+    {
+      "bannerUid": "227719",
+      "title": "[연말 특선 명작]",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=37af1a9992a544cab2ad36392e2312bd"
+    }
+  ],
   "65584383": [
     {
       "bannerUid": "168250",
@@ -1151,7 +1211,6 @@
     }
   ],
   "66100724": [],
-  "66110131": [],
   "66112032": [
     {
       "bannerUid": "227092",
@@ -1167,11 +1226,11 @@
     }
   ],
   "66129102": [],
-  "66133314": [
+  "66133946": [
     {
-      "bannerUid": "168250",
-      "title": "카카오페이지 초신작",
-      "link": "https://page.kakao.com/landing/series/list/page/landing/16064/"
+      "bannerUid": "226922",
+      "title": "미리 메리 크리스마스",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
     }
   ],
   "66160093": [],
@@ -1196,9 +1255,7 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=b941baff8d009fa408ab84fb70060ddc"
     }
   ],
-  "66395559": [],
   "66442464": [],
-  "66458403": [],
   "66476840": [
     {
       "bannerUid": "223600",
@@ -1212,7 +1269,6 @@
     }
   ],
   "66518946": [],
-  "66536598": [],
   "66540166": [],
   "66562231": [
     {
@@ -1221,12 +1277,20 @@
       "link": "https://page.kakao.com/landing/series/list/page/landing/19969/"
     }
   ],
+  "66566586": [],
   "66578139": [],
   "66659332": [
     {
       "bannerUid": "226233",
       "title": "환생무신",
       "link": "https://page.kakao.com/landing/series/list/page/landing/19996/"
+    }
+  ],
+  "66711389": [
+    {
+      "bannerUid": "226922",
+      "title": "미리 메리 크리스마스",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
     }
   ],
   "66715629": [],
@@ -1246,7 +1310,6 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=ec78b2ca0569708c217aae769ee7f3fe"
     }
   ],
-  "66881777": [],
   "66921235": [
     {
       "bannerUid": "225428",
@@ -1298,9 +1361,14 @@
   ],
   "67277923": [],
   "67288184": [],
-  "67331697": [],
+  "67331670": [],
   "67344263": [],
   "67354574": [
+    {
+      "bannerUid": "227719",
+      "title": "[연말 특선 명작]",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=37af1a9992a544cab2ad36392e2312bd"
+    },
     {
       "bannerUid": "168248",
       "title": "카카오페이지 초신작",
@@ -1329,10 +1397,7 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
     }
   ],
-  "67430104": [],
-  "67437111": [],
   "67454645": [],
-  "67474473": [],
   "67483902": [
     {
       "bannerUid": "226848",
@@ -1361,6 +1426,7 @@
     }
   ],
   "67498693": [],
+  "67509332": [],
   "67524047": [],
   "67537823": [
     {
@@ -1389,13 +1455,6 @@
     }
   ],
   "67590332": [],
-  "67621672": [
-    {
-      "bannerUid": "226922",
-      "title": "미리 메리 크리스마스",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
-    }
-  ],
   "67654503": [
     {
       "bannerUid": "168250",
@@ -1413,7 +1472,6 @@
   ],
   "67711392": [],
   "67725813": [],
-  "67755197": [],
   "67759999": [
     {
       "bannerUid": "227519",
@@ -1446,7 +1504,6 @@
       "link": "https://page.kakao.com/landing/series/card/page/landing/16061/"
     }
   ],
-  "67874088": [],
   "67879420": [
     {
       "bannerUid": "225739",
@@ -1468,13 +1525,6 @@
   ],
   "67899689": [],
   "67906799": [],
-  "67915284": [
-    {
-      "bannerUid": "225642",
-      "title": "민 유니버스 기획전",
-      "link": "https://page.kakao.com/landing/series/list/page/landing/19958/"
-    }
-  ],
   "67924815": [],
   "67924901": [
     {
@@ -1510,6 +1560,11 @@
   ],
   "68020142": [],
   "68023741": [
+    {
+      "bannerUid": "227719",
+      "title": "[연말 특선 명작]",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=37af1a9992a544cab2ad36392e2312bd"
+    },
     {
       "bannerUid": "168248",
       "title": "카카오페이지 초신작",
@@ -1572,13 +1627,6 @@
       "bannerUid": "227001",
       "title": "띵동! 로판 연재작…",
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=9bf004af2ab4d80c5425e401e42b0ced"
-    }
-  ],
-  "68129014": [
-    {
-      "bannerUid": "226922",
-      "title": "미리 메리 크리스마스",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
     }
   ],
   "68130539": [],
@@ -1645,18 +1693,6 @@
       "link": "https://page.kakao.com/landing/series/list/page/landing/16064/"
     }
   ],
-  "68303123": [
-    {
-      "bannerUid": "226922",
-      "title": "미리 메리 크리스마스",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
-    },
-    {
-      "bannerUid": "225956",
-      "title": "3다무+무료증량+캐시!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=35461f36b2a4dee91105015af0773a75"
-    }
-  ],
   "68303310": [
     {
       "bannerUid": "227094",
@@ -1693,7 +1729,6 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
     }
   ],
-  "68374719": [],
   "68380409": [
     {
       "bannerUid": "226922",
@@ -1706,13 +1741,7 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=e3a07782ea1f7e0473838349c35a8225"
     }
   ],
-  "68388632": [
-    {
-      "bannerUid": "168248",
-      "title": "카카오페이지 초신작",
-      "link": "https://page.kakao.com/landing/series/card/page/landing/16061/"
-    }
-  ],
+  "68386708": [],
   "68426226": [],
   "68442049": [],
   "68473234": [],
@@ -1724,7 +1753,6 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=101f1eec59258fbf6488c3acf90e6559"
     }
   ],
-  "68550311": [],
   "68625320": [
     {
       "bannerUid": "168248",
@@ -1732,6 +1760,7 @@
       "link": "https://page.kakao.com/landing/series/card/page/landing/16061/"
     }
   ],
+  "68688002": [],
   "68690124": [],
   "68705441": [
     {
@@ -1750,6 +1779,13 @@
     }
   ],
   "68742536": [],
+  "68742662": [
+    {
+      "bannerUid": "225330",
+      "title": "악당을 바르게 키워보겠",
+      "link": "https://page.kakao.com/landing/series/list/page/landing/19931/"
+    }
+  ],
   "68772236": [
     {
       "bannerUid": "226782",
@@ -1823,11 +1859,6 @@
       "bannerUid": "226922",
       "title": "미리 메리 크리스마스",
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
-    },
-    {
-      "bannerUid": "225082",
-      "title": "시즌1 완결 기념",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=59d93130593384dcbfe09ecf21b9b38c"
     }
   ],
   "69120696": [],
@@ -1848,18 +1879,6 @@
     }
   ],
   "69199641": [],
-  "69225967": [
-    {
-      "bannerUid": "226922",
-      "title": "미리 메리 크리스마스",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
-    },
-    {
-      "bannerUid": "226628",
-      "title": "원작 파괴 기획전",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=bcfc99571deae7c822adc2493a0f4f3c"
-    }
-  ],
   "69229506": [
     {
       "bannerUid": "226922",
@@ -1886,11 +1905,18 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
     }
   ],
-  "69284655": [],
+  "69290911": [
+    {
+      "bannerUid": "226414",
+      "title": "죽지 않는 천재 창잡이",
+      "link": "https://page.kakao.com/landing/series/list/page/landing/20003/"
+    }
+  ],
   "69296515": [],
   "69298942": [],
   "69299983": [],
   "69304189": [],
+  "69401797": [],
   "69427264": [],
   "69458278": [
     {
@@ -1943,6 +1969,13 @@
     }
   ],
   "69500840": [],
+  "69510748": [
+    {
+      "bannerUid": "226922",
+      "title": "미리 메리 크리스마스",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
+    }
+  ],
   "69519621": [
     {
       "bannerUid": "226922",
@@ -1954,6 +1987,13 @@
   "69521459": [],
   "69521597": [],
   "69528873": [],
+  "69579435": [
+    {
+      "bannerUid": "226922",
+      "title": "미리 메리 크리스마스",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
+    }
+  ],
   "69587110": [],
   "69613701": [
     {
@@ -1969,20 +2009,7 @@
   ],
   "69637657": [],
   "69661339": [],
-  "69696544": [
-    {
-      "bannerUid": "225580",
-      "title": "돌발 퀘스트 발생!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=bb4a4d620b0017b82be3e1b0ae5bbd28"
-    }
-  ],
-  "69701275": [
-    {
-      "bannerUid": "226922",
-      "title": "미리 메리 크리스마스",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
-    }
-  ],
+  "69696544": [],
   "69758721": [],
   "69760545": [
     {
@@ -2031,6 +2058,18 @@
   "69866689": [],
   "69883909": [],
   "69913171": [],
+  "69915336": [
+    {
+      "bannerUid": "227617",
+      "title": "저 후회물 여주..",
+      "link": "https://page.kakao.com/landing/series/list/page/landing/20092/"
+    },
+    {
+      "bannerUid": "226922",
+      "title": "미리 메리 크리스마스",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
+    }
+  ],
   "69921371": [],
   "69946624": [
     {
@@ -2049,7 +2088,6 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=35461f36b2a4dee91105015af0773a75"
     }
   ],
-  "70077717": [],
   "70160326": [
     {
       "bannerUid": "226922",
@@ -2070,14 +2108,9 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
     }
   ],
+  "70185274": [],
   "70229719": [],
-  "70240603": [
-    {
-      "bannerUid": "225580",
-      "title": "돌발 퀘스트 발생!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=bb4a4d620b0017b82be3e1b0ae5bbd28"
-    }
-  ],
+  "70240603": [],
   "70245551": [
     {
       "bannerUid": "226782",
@@ -2115,6 +2148,8 @@
   "70288249": [],
   "70299680": [],
   "70316665": [],
+  "70318214": [],
+  "70325104": [],
   "70332628": [
     {
       "bannerUid": "227001",
@@ -2140,7 +2175,6 @@
   "70354513": [],
   "70357033": [],
   "70365985": [],
-  "70427898": [],
   "70435619": [
     {
       "bannerUid": "226922",
@@ -2160,7 +2194,6 @@
       "link": "https://page.kakao.com/landing/series/list/page/landing/19994/"
     }
   ],
-  "70438349": [],
   "70496652": [
     {
       "bannerUid": "223217",
@@ -2171,6 +2204,14 @@
       "bannerUid": "168250",
       "title": "카카오페이지 초신작",
       "link": "https://page.kakao.com/landing/series/list/page/landing/16064/"
+    }
+  ],
+  "70511208": [],
+  "70556421": [
+    {
+      "bannerUid": "226922",
+      "title": "미리 메리 크리스마스",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
     }
   ],
   "70601328": [],
@@ -2195,13 +2236,7 @@
     }
   ],
   "70692694": [],
-  "70711321": [
-    {
-      "bannerUid": "225580",
-      "title": "돌발 퀘스트 발생!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=bb4a4d620b0017b82be3e1b0ae5bbd28"
-    }
-  ],
+  "70711321": [],
   "70712651": [],
   "70716953": [],
   "70717294": [],
@@ -2241,23 +2276,10 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=420059a4b679bcc15b8c01801650cab7"
     }
   ],
-  "70842032": [
-    {
-      "bannerUid": "226922",
-      "title": "미리 메리 크리스마스",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
-    }
-  ],
   "70843327": [],
   "70850523": [],
   "70864930": [],
-  "70874414": [
-    {
-      "bannerUid": "225243",
-      "title": "중세 판타지의 마법사가",
-      "link": "https://page.kakao.com/landing/series/list/page/landing/19921/"
-    }
-  ],
+  "70874414": [],
   "70877428": [
     {
       "bannerUid": "223217",
@@ -2275,19 +2297,9 @@
       "bannerUid": "226617",
       "title": "역대급 네크로맨서가…",
       "link": "https://page.kakao.com/landing/series/list/page/landing/20014/"
-    },
-    {
-      "bannerUid": "225580",
-      "title": "돌발 퀘스트 발생!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=bb4a4d620b0017b82be3e1b0ae5bbd28"
     }
   ],
   "70933370": [
-    {
-      "bannerUid": "225580",
-      "title": "돌발 퀘스트 발생!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=bb4a4d620b0017b82be3e1b0ae5bbd28"
-    },
     {
       "bannerUid": "225422",
       "title": "독식하는 재벌 사위",
@@ -2327,14 +2339,7 @@
       "link": "https://page.kakao.com/landing/series/list/page/landing/19973/"
     }
   ],
-  "71053926": [
-    {
-      "bannerUid": "225580",
-      "title": "돌발 퀘스트 발생!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=bb4a4d620b0017b82be3e1b0ae5bbd28"
-    }
-  ],
-  "71056146": [],
+  "71053926": [],
   "71056968": [
     {
       "bannerUid": "226800",
@@ -2349,26 +2354,26 @@
   ],
   "71065763": [
     {
+      "bannerUid": "227303",
+      "title": "여의주 좀 주워주세용",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=5715a8600145b33a8542b61543c7a641"
+    },
+    {
       "bannerUid": "225762",
       "title": "내가 만든 아포칼립스…",
       "link": "https://page.kakao.com/landing/series/list/page/landing/19968/"
-    },
-    {
-      "bannerUid": "225580",
-      "title": "돌발 퀘스트 발생!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=bb4a4d620b0017b82be3e1b0ae5bbd28"
     }
   ],
   "71070298": [
     {
+      "bannerUid": "227303",
+      "title": "여의주 좀 주워주세용",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=5715a8600145b33a8542b61543c7a641"
+    },
+    {
       "bannerUid": "224885",
       "title": "귀환한 대마도사는…",
       "link": "https://page.kakao.com/landing/series/list/page/landing/19909/"
-    },
-    {
-      "bannerUid": "225580",
-      "title": "돌발 퀘스트 발생!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=bb4a4d620b0017b82be3e1b0ae5bbd28"
     }
   ],
   "71072373": [
@@ -2425,6 +2430,7 @@
   ],
   "71174993": [],
   "71201564": [],
+  "71212077": [],
   "71222629": [
     {
       "bannerUid": "227001",
@@ -2465,14 +2471,14 @@
   ],
   "71394872": [
     {
+      "bannerUid": "227078",
+      "title": "NEW RELEASE",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=7a7e0390b796597960f8cba656d8017b"
+    },
+    {
       "bannerUid": "226922",
       "title": "미리 메리 크리스마스",
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=076efa74c251b1bbaafa892d2d19f7e3"
-    },
-    {
-      "bannerUid": "225397",
-      "title": "꼬마 며느리가 다 살림",
-      "link": "https://page.kakao.com/landing/series/list/page/landing/19935/"
     }
   ],
   "71405951": [],
@@ -2480,9 +2486,9 @@
   "71412451": [],
   "71416994": [
     {
-      "bannerUid": "225580",
-      "title": "돌발 퀘스트 발생!",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=bb4a4d620b0017b82be3e1b0ae5bbd28"
+      "bannerUid": "227303",
+      "title": "여의주 좀 주워주세용",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=5715a8600145b33a8542b61543c7a641"
     },
     {
       "bannerUid": "223217",
@@ -2503,7 +2509,6 @@
     }
   ],
   "71421260": [],
-  "71424501": [],
   "71430117": [
     {
       "bannerUid": "227092",
@@ -2512,6 +2517,18 @@
     }
   ],
   "71433932": [],
+  "71437200": [
+    {
+      "bannerUid": "227329",
+      "title": "퍼스널 하트",
+      "link": "https://page.kakao.com/landing/series/list/page/landing/20083/"
+    },
+    {
+      "bannerUid": "227065",
+      "title": "하트를 받으시겠습니까?",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=a8c181506bb8637830a9f8b16207e0e3"
+    }
+  ],
   "71439643": [
     {
       "bannerUid": "226932",
@@ -2538,11 +2555,6 @@
     }
   ],
   "71465428": [
-    {
-      "bannerUid": "227317",
-      "title": "스페셜 오픈런",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=3b7e6237a582e33c5192b548bf3e2c15"
-    },
     {
       "bannerUid": "227319",
       "title": "악녀 아기님의 영지…",
@@ -2576,7 +2588,6 @@
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=9bf004af2ab4d80c5425e401e42b0ced"
     }
   ],
-  "71483628": [],
   "71483859": [
     {
       "bannerUid": "225797",
@@ -2586,13 +2597,7 @@
   ],
   "71483862": [],
   "71484183": [],
-  "71485773": [
-    {
-      "bannerUid": "225925",
-      "title": "아기 정원사인데, 몰…",
-      "link": "https://page.kakao.com/landing/series/list/page/landing/19974/"
-    }
-  ],
+  "71485773": [],
   "71506646": [],
   "71511553": [],
   "71518273": [],
@@ -2627,11 +2632,6 @@
       "bannerUid": "227065",
       "title": "하트를 받으시겠습니까?",
       "link": "https://page.kakao.com/open/webview/event/?hash_uid=a8c181506bb8637830a9f8b16207e0e3"
-    },
-    {
-      "bannerUid": "225787",
-      "title": "생계형 넷카마의 슬기…",
-      "link": "https://page.kakao.com/open/webview/event/?hash_uid=e6aef3225b40e3805811b31c8ade9743"
     }
   ],
   "71547152": [],
@@ -2645,13 +2645,8 @@
   "71578116": [],
   "71613544": [],
   "71662849": [],
-  "71680669": [
-    {
-      "bannerUid": "226810",
-      "title": "또 봐도 또 봐도 무료",
-      "link": "https://page.kakao.com/landing/series/list/page/landing/20029/"
-    }
-  ],
+  "71683310": [],
+  "71683996": [],
   "71709892": [
     {
       "bannerUid": "227326",
@@ -2673,6 +2668,14 @@
       "link": "https://page.kakao.com/landing/series/list/page/landing/20075/"
     }
   ],
+  "71744187": [
+    {
+      "bannerUid": "227305",
+      "title": "굿 키드",
+      "link": "https://page.kakao.com/open/webview/event/?hash_uid=496b6b97a4a3046cae5bcf2422517f4c"
+    }
+  ],
+  "71744447": [],
   "71788796": [],
   "71803371": []
 }
