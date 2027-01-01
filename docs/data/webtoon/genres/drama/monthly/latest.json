@@ -120,77 +120,9 @@
   },
   {
     "rank": 8,
-    "workId": "66112032",
-    "title": "망나니 PD 아이돌로 살아남기",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dKPAwD/dJMcadocRhQ/w1KT5gHlkxt95MAUnvdFFk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 9,
-    "workId": "66346705",
-    "title": "남의 남자 [19세 완전판]",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bQctO4/dJMcaasisEc/X32ESeWlkZZgJVoGkzgNaK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "자율심의 19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 10,
     "workId": "60269069",
     "title": "배우로서 살겠다",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bdlqIU/hAJrkL6Ekh/n2Kc1g74Io5fb1kPO3Vik1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 3
-    }
-  },
-  {
-    "rank": 11,
-    "workId": "49793269",
-    "title": "닥터 최태수",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b6c1Op/hAd4KVLJBL/zFrM31uFRUBUKG8K2YOiKk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 12,
-    "workId": "57369982",
-    "title": "1년차 만렙 매니저",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=VXuI6/dJMcaiF57ey/sAKlrHoyvNYU8bKGuW0vA1&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": false,
@@ -204,7 +136,58 @@
     }
   },
   {
-    "rank": 13,
+    "rank": 9,
+    "workId": "66112032",
+    "title": "망나니 PD 아이돌로 살아남기",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dKPAwD/dJMcadocRhQ/w1KT5gHlkxt95MAUnvdFFk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 10,
+    "workId": "66346705",
+    "title": "남의 남자 [19세 완전판]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bQctO4/dJMcaasisEc/X32ESeWlkZZgJVoGkzgNaK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "자율심의 19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 11,
+    "workId": "57369982",
+    "title": "1년차 만렙 매니저",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=VXuI6/dJMcaiF57ey/sAKlrHoyvNYU8bKGuW0vA1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 12,
     "workId": "62711843",
     "title": "수의사님! 안녕하세요?",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b9I85H/hAd4bsrL3v/IjH6yiFRZ1yOyNI9yCQ1d0&filename=th3",
@@ -216,8 +199,25 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 13,
+    "workId": "49793269",
+    "title": "닥터 최태수",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b6c1Op/hAd4KVLJBL/zFrM31uFRUBUKG8K2YOiKk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
       "type": "down",
-      "amount": 3
+      "amount": 2
     }
   },
   {
@@ -233,80 +233,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 2
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 15,
-    "workId": "66936307",
-    "title": "내 새끼 데뷔시키려다 내가 데뷔하게 생김",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=v05O6/dJMcailznkZ/h2uGENuAx30DcVXw4JKH71&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 16,
-    "workId": "60957530",
-    "title": "백작가의 불청객들 [19세 완전판]",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=z9YPT/dJMcacWgCKk/AKvk4o9Nx0yf9wl5YLKh40&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "자율심의 19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 17,
-    "workId": "67394591",
-    "title": "얼굴천재 0살 톱스타",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=zvLHO/dJMcabR5vhC/xEJ8tayfdz8UyLaQttwjfK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 18,
-    "workId": "67331697",
-    "title": "단비에 서서히 젖을뿐 [19세 완전판]",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dk6ixk/dJMcadQcc5x/HufDXNXDhC9MapWGKSjuYk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "자율심의 19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 19,
     "workId": "65858726",
     "title": "이 집안을 일으켜세우겠습니다!",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bYNATr/dJMcahFIwY6/LrpQAk83GaR1qxZEgn9cVK&filename=th3",
@@ -318,8 +250,76 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 4
+    }
+  },
+  {
+    "rank": 16,
+    "workId": "66936307",
+    "title": "내 새끼 데뷔시키려다 내가 데뷔하게 생김",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=v05O6/dJMcailznkZ/h2uGENuAx30DcVXw4JKH71&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 17,
+    "workId": "67331697",
+    "title": "단비에 서서히 젖을뿐 [19세 완전판]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dk6ixk/dJMcadQcc5x/HufDXNXDhC9MapWGKSjuYk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "자율심의 19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 18,
+    "workId": "60957530",
+    "title": "백작가의 불청객들 [19세 완전판]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=z9YPT/dJMcacWgCKk/AKvk4o9Nx0yf9wl5YLKh40&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "자율심의 19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 19,
+    "workId": "67394591",
+    "title": "얼굴천재 0살 톱스타",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=zvLHO/dJMcabR5vhC/xEJ8tayfdz8UyLaQttwjfK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 2
     }
   },
   {
@@ -341,23 +341,6 @@
   },
   {
     "rank": 21,
-    "workId": "61488489",
-    "title": "0살부터 슈퍼스타",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=fwCsF/dJMcabERpJ1/SgD1K3IPuCiXSPtwKF92s0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 22,
     "workId": "61641111",
     "title": "퀴퀴한 일기",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=eHZES/hAd4iyllum/fKjOMcRwwqDu9iCDDdiET0&filename=th3",
@@ -369,12 +352,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 1
     }
   },
   {
-    "rank": 23,
+    "rank": 22,
     "workId": "64637178",
     "title": "초심 잃은 아이돌을 위한 회귀 백서",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=K1em4/hAMBYMhEEM/DpIO1GY0EJDuo3bpvIN2c0&filename=th3",
@@ -386,29 +369,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 1
     }
   },
   {
-    "rank": 24,
-    "workId": "61641059",
-    "title": "오무라이스 잼잼",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=beMGu0/hAFPQHCOUa/R9PK4jNbjwtYqJQePYvEs1&filename=th3",
+    "rank": 23,
+    "workId": "61488489",
+    "title": "0살부터 슈퍼스타",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=fwCsF/dJMcabERpJ1/SgD1K3IPuCiXSPtwKF92s0&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
+    "waitFree": true,
+    "waitFreeType": "기다무",
     "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "down",
+      "amount": 2
     }
   },
   {
-    "rank": 25,
+    "rank": 24,
     "workId": "65466082",
     "title": "경성 란제리 의상실 [19세 완전판]",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dmJfjx/dJMcai41Viv/y1ZtFONT6OCcgk5XkZXQak&filename=th3",
@@ -420,15 +403,15 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 1
     }
   },
   {
-    "rank": 26,
-    "workId": "71312857",
-    "title": "키몽의 강원관광두레 여행기 - 만나보자! 강원특별자치도!",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dySYC/dJMcackWn3K/eizg5NbKoYkzmwLLfyvV51&filename=th3",
+    "rank": 25,
+    "workId": "61641059",
+    "title": "오무라이스 잼잼",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=beMGu0/hAFPQHCOUa/R9PK4jNbjwtYqJQePYvEs1&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": false,
@@ -437,29 +420,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "down",
+      "amount": 1
     }
   },
   {
-    "rank": 27,
-    "workId": "61641093",
-    "title": "유부녀 킬러",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=f3aN3/hAd4wi2Xq5/X2tZswZ3wLpum9yCdA5kb1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 28,
+    "rank": 26,
     "workId": "64720232",
     "title": "예술고 음악천재는 환생한 파가니니",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dPDXl9/dJMcabQkQWX/Af0RcEUgdhx4NNBsExx0Hk&filename=th3",
@@ -471,12 +437,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 2
     }
   },
   {
-    "rank": 29,
+    "rank": 27,
     "workId": "67711392",
     "title": "야구의 정치",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cYu1DT/dJMb9eF2woJ/3bUiad3CHnPtkRuk2TBcI1&filename=th3",
@@ -488,19 +454,53 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
+      "type": "up",
       "amount": 2
     }
   },
   {
-    "rank": 30,
-    "workId": "63184618",
-    "title": "형아, 나 귀엽지?",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ixVBO/dJMcadn1spp/FK5seTEeekB7uyGCOBWuh0&filename=th3",
+    "rank": 28,
+    "workId": "61641093",
+    "title": "유부녀 킬러",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=f3aN3/hAd4wi2Xq5/X2tZswZ3wLpum9yCdA5kb1&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": true,
     "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 29,
+    "workId": "71312857",
+    "title": "키몽의 강원관광두레 여행기 - 만나보자! 강원특별자치도!",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dySYC/dJMcackWn3K/eizg5NbKoYkzmwLLfyvV51&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 3
+    }
+  },
+  {
+    "rank": 30,
+    "workId": "61581734",
+    "title": "수린당 성군전",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dHb19v/dJMcagGia8f/KYjs6kJUQPDxeg6cbMuzKK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
     "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
@@ -522,24 +522,24 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 32,
-    "workId": "61581734",
-    "title": "수린당 성군전",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dHb19v/dJMcagGia8f/KYjs6kJUQPDxeg6cbMuzKK&filename=th3",
+    "workId": "63184618",
+    "title": "형아, 나 귀엽지?",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ixVBO/dJMcadn1spp/FK5seTEeekB7uyGCOBWuh0&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
+    "waitFree": true,
+    "waitFreeType": "기다무",
     "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
+      "type": "down",
       "amount": 2
     }
   },
@@ -556,12 +556,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 2
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 34,
+    "workId": "64664499",
+    "title": "완전한 정복 [19세 완전판]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=htom7/dJMcafUTnDR/XOHN2C2wpYOrvqWPXL4YrK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "자율심의 19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 35,
     "workId": "65287622",
     "title": "명탐정 코난 [단행본]",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=fvleo/dJMcabeewBS/PQ4DkTtymCkm8OuzXntadK&filename=th3",
@@ -575,23 +592,6 @@
     "change": {
       "type": "down",
       "amount": 1
-    }
-  },
-  {
-    "rank": 35,
-    "workId": "64664499",
-    "title": "완전한 정복 [19세 완전판]",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=htom7/dJMcafUTnDR/XOHN2C2wpYOrvqWPXL4YrK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "자율심의 19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
     }
   },
   {
@@ -641,8 +641,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 2
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -658,8 +658,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -675,12 +675,46 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
+      "type": "same",
+      "amount": null
+    }
+  },
+  {
+    "rank": 41,
+    "workId": "66381784",
+    "title": "망할 운명의 걸그룹 리더가 되었습니다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cyyMj5/dJMcaiRtW1T/OlP4zMNMBSm8QWyVZ614d0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
       "type": "up",
       "amount": 1
     }
   },
   {
-    "rank": 41,
+    "rank": 42,
+    "workId": "52044069",
+    "title": "치트라",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=c59pTF/dJMcaiL2ZLb/3pwtSS4a0htf5dZM0FSWQk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 43,
     "workId": "71430117",
     "title": "독식하는 재벌 3세",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=efkfcr/dJMcahtihYd/t7AopSnZkCyjL9tU94KdIK&filename=th3",
@@ -697,40 +731,6 @@
     }
   },
   {
-    "rank": 42,
-    "workId": "66381784",
-    "title": "망할 운명의 걸그룹 리더가 되었습니다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cyyMj5/dJMcaiRtW1T/OlP4zMNMBSm8QWyVZ614d0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 43,
-    "workId": "52044069",
-    "title": "치트라",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=c59pTF/dJMcaiL2ZLb/3pwtSS4a0htf5dZM0FSWQk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 1
-    }
-  },
-  {
     "rank": 44,
     "workId": "63808837",
     "title": "신인인데 천만배우",
@@ -743,8 +743,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -794,8 +794,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -811,8 +811,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -828,12 +828,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
+      "type": "same",
+      "amount": null
+    }
+  },
+  {
+    "rank": 50,
+    "workId": "69886532",
+    "title": "호스트 레이디 [19세 완전판]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cOCmSC/dJMcafgWP64/fNgMZAlkCb51inQ2ZwjDmk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "자율심의 19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
       "type": "up",
       "amount": 1
     }
   },
   {
-    "rank": 50,
+    "rank": 51,
     "workId": "61289689",
     "title": "재활용 머학생",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=spaRX/hAd4qpCN07/NAMtLxdZyIwY3yT3wrLkx0&filename=th3",
@@ -847,23 +864,6 @@
     "change": {
       "type": "down",
       "amount": 1
-    }
-  },
-  {
-    "rank": 51,
-    "workId": "69886532",
-    "title": "호스트 레이디 [19세 완전판]",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cOCmSC/dJMcafgWP64/fNgMZAlkCb51inQ2ZwjDmk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "자율심의 19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
     }
   },
   {
@@ -913,12 +913,46 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
+      "type": "same",
+      "amount": null
+    }
+  },
+  {
+    "rank": 55,
+    "workId": "66001394",
+    "title": "조선왕자가 미국갔다 안 돌아옴",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=jyBMS/hAKLGGTVkj/5tcuKinhhZGJhJioLxoWR0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
       "type": "up",
       "amount": 1
     }
   },
   {
-    "rank": 55,
+    "rank": 56,
+    "workId": "54407499",
+    "title": "프로야구생존기",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=mXByw/hAd4b0j6tl/BJXb5MsKOIQMnKmJJNcssK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 57,
     "workId": "63629025",
     "title": "던전 호텔에 오신 것을 환영합니다",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b57wp6/dJMcaaL4r6a/mffALAZNVxFQOQpbYnUad0&filename=th3",
@@ -931,41 +965,7 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 56,
-    "workId": "66001394",
-    "title": "조선왕자가 미국갔다 안 돌아옴",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=jyBMS/hAKLGGTVkj/5tcuKinhhZGJhJioLxoWR0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 57,
-    "workId": "54407499",
-    "title": "프로야구생존기",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=mXByw/hAd4b0j6tl/BJXb5MsKOIQMnKmJJNcssK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
+      "amount": 2
     }
   },
   {
@@ -1015,8 +1015,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -1032,8 +1032,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -1049,8 +1049,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 2
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -1066,8 +1066,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -1083,8 +1083,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -1100,46 +1100,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 3
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 66,
-    "workId": "67125239",
-    "title": "미완결",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=AlvFF/dJMcabP8ewa/oAhjOrlltHMLGI2KSXtIv0&filename=th3",
+    "workId": "69515183",
+    "title": "인어기담",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=eWMm2/dJMcagzeCoc/sMDIIUuegjZsDfPN4Lsk00&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": false,
     "waitFreeType": null,
-    "ageRating": "자율심의 19세",
+    "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 8
     }
   },
   {
     "rank": 67,
-    "workId": "63328082",
-    "title": "블랙기업조선",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=CKHon/hAd4HSglrT/WZNgQsMflBmDvx1SYGIRs1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 68,
     "workId": "69699104",
     "title": "걸즈 밴드 크라이 ~Secret Live~",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b90nNs/dJMcabsB0S2/eJYGURA5GohWE5wM07OHQ0&filename=th3",
@@ -1156,20 +1139,37 @@
     }
   },
   {
-    "rank": 69,
-    "workId": "68742134",
-    "title": "너의 뜻대로",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bKs1Vl/dJMcacw397N/K8DUkYRnonRgfddbNehwp1&filename=th3",
+    "rank": 68,
+    "workId": "67125239",
+    "title": "미완결",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=AlvFF/dJMcabP8ewa/oAhjOrlltHMLGI2KSXtIv0&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": false,
     "waitFreeType": null,
-    "ageRating": "15세",
+    "ageRating": "자율심의 19세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 4
+      "amount": 2
+    }
+  },
+  {
+    "rank": 69,
+    "workId": "63328082",
+    "title": "블랙기업조선",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=CKHon/hAd4HSglrT/WZNgQsMflBmDvx1SYGIRs1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 2
     }
   },
   {
@@ -1191,6 +1191,23 @@
   },
   {
     "rank": 71,
+    "workId": "68742134",
+    "title": "너의 뜻대로",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bKs1Vl/dJMcacw397N/K8DUkYRnonRgfddbNehwp1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 72,
     "workId": "57755758",
     "title": "미생 [전 시즌 합본]",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cjMQjL/hAd4BR3cvz/oKGK0vXtmAKqRcj3Kd7lJ1&filename=th3",
@@ -1202,24 +1219,7 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 72,
-    "workId": "61641075",
-    "title": "쌍갑포차",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=VAm2L/hAd4cdPofR/i5p8egQCmlcJqR0KBL97e0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
+      "type": "down",
       "amount": 1
     }
   },
@@ -1236,25 +1236,25 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 74,
-    "workId": "69515183",
-    "title": "인어기담",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=eWMm2/dJMcagzeCoc/sMDIIUuegjZsDfPN4Lsk00&filename=th3",
+    "workId": "61641075",
+    "title": "쌍갑포차",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=VAm2L/hAd4cdPofR/i5p8egQCmlcJqR0KBL97e0&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": false,
     "waitFreeType": null,
-    "ageRating": "15세",
+    "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 9
+      "type": "down",
+      "amount": 2
     }
   },
   {
@@ -1287,8 +1287,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 2
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -1304,12 +1304,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 78,
+    "workId": "69141454",
+    "title": "루나파크 일인용 우주",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=j2mO7/dJMcahKZXm7/ewUfh6XVXBqaQVhRK8GEBK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 79,
     "workId": "68741872",
     "title": "농부 이삼탁",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bby1gg/dJMcagydD6y/j30O22NufWTlvpG82HyfZk&filename=th3",
@@ -1326,24 +1343,24 @@
     }
   },
   {
-    "rank": 79,
-    "workId": "69141454",
-    "title": "루나파크 일인용 우주",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=j2mO7/dJMcahKZXm7/ewUfh6XVXBqaQVhRK8GEBK&filename=th3",
+    "rank": 80,
+    "workId": "69291140",
+    "title": "기생찬 [19세 완전판]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bWirOZ/dJMcadCnwtL/z7USVzn4pTK44Efj4XABkk&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": false,
     "waitFreeType": null,
-    "ageRating": null,
+    "ageRating": "자율심의 19세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
+      "type": "up",
       "amount": 1
     }
   },
   {
-    "rank": 80,
+    "rank": 81,
     "workId": "66286896",
     "title": "스튜디오 카바나 [단행본]",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Cp2zM/hAKLCSoe6T/6Mm5Ir0ypjaSHic8gTcRY0&filename=th3",
@@ -1360,41 +1377,7 @@
     }
   },
   {
-    "rank": 81,
-    "workId": "69291140",
-    "title": "기생찬 [19세 완전판]",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bWirOZ/dJMcadCnwtL/z7USVzn4pTK44Efj4XABkk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "자율심의 19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 1
-    }
-  },
-  {
     "rank": 82,
-    "workId": "48417448",
-    "title": "[만화] 클로저 이상용 (완결)",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=beywuO/dJMb9Qd13Bo/KGFhx7msHHYS3ZkikpIl11&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 83,
     "workId": "61665250",
     "title": "부르다가 내가 죽을 여자뮤지션",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=buai6a/dJMcai22yik/GDkTZzgK1Fw0xXRNeWIyj0&filename=th3",
@@ -1403,6 +1386,23 @@
     "waitFree": false,
     "waitFreeType": null,
     "ageRating": "자율심의 19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 83,
+    "workId": "48417448",
+    "title": "[만화] 클로저 이상용 (완결)",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=beywuO/dJMb9Qd13Bo/KGFhx7msHHYS3ZkikpIl11&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
@@ -1474,8 +1474,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 4
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -1491,12 +1491,46 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 89,
+    "workId": "60009718",
+    "title": "살인마의 인터뷰",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=1ZmJz/hAJjGaz1iG/EWoK1Y0KTnFOcdpvf9QL20&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 90,
+    "workId": "63834752",
+    "title": "의원님이 보우하사",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=boWRKM/hAKLCrL6Cx/1BK5W2g8j1KPSBdG0ZPmh0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 3
+    }
+  },
+  {
+    "rank": 91,
     "workId": "61268805",
     "title": "달마부장",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cTVjyE/dJMcacFNXvK/1LcQVROQA6EGrqAuwfpsy0&filename=th3",
@@ -1509,28 +1543,11 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 1
+      "amount": 2
     }
   },
   {
-    "rank": 90,
-    "workId": "60009718",
-    "title": "살인마의 인터뷰",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=1ZmJz/hAJjGaz1iG/EWoK1Y0KTnFOcdpvf9QL20&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 91,
+    "rank": 92,
     "workId": "49887474",
     "title": "지옥사원",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=EipqV/hAd4KnWhnC/XmLqYeyKmL4T6ohPKrV2R1&filename=th3",
@@ -1547,7 +1564,7 @@
     }
   },
   {
-    "rank": 92,
+    "rank": 93,
     "workId": "68741768",
     "title": "인생이 레몬을 건네면 위스키를 더하라",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=eqzTp/dJMcaih9TCj/xFibjqpKiIbkmiZm6G2YfK&filename=th3",
@@ -1559,25 +1576,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 93,
-    "workId": "63834752",
-    "title": "의원님이 보우하사",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=boWRKM/hAKLCrL6Cx/1BK5W2g8j1KPSBdG0ZPmh0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
+      "type": "down",
+      "amount": 1
     }
   },
   {
@@ -1593,12 +1593,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 95,
+    "workId": "52500124",
+    "title": "양말도깨비",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cSul3N/hAd4hGcRFl/O2ONm6cwYO1aLkxgf3z0u0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 4
+    }
+  },
+  {
+    "rank": 96,
     "workId": "59936004",
     "title": "존재",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=o5FGA/hAC1NfIKJI/LQHCEpYfTuk9bEHwEkvfh0&filename=th3",
@@ -1615,41 +1632,7 @@
     }
   },
   {
-    "rank": 96,
-    "workId": "64430471",
-    "title": "어쿠스틱 라이프",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=CIR4s/hAFsDvA747/GAnJIJNJN2Ku8CgxmuqMf1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
     "rank": 97,
-    "workId": "56854672",
-    "title": "이것이 법이다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bvg1CP/dJMcaijlErN/U7GCpt3ukvaB5LoBm36we1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 98,
     "workId": "69627131",
     "title": "프리랜서 [19세 완전판]",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ZM63o/dJMcacw9rFo/VLGQLdqaPLvS0l6uptean0&filename=th3",
@@ -1661,15 +1644,32 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 98,
+    "workId": "56854672",
+    "title": "이것이 법이다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bvg1CP/dJMcaijlErN/U7GCpt3ukvaB5LoBm36we1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
     }
   },
   {
     "rank": 99,
-    "workId": "52500124",
-    "title": "양말도깨비",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cSul3N/hAd4hGcRFl/O2ONm6cwYO1aLkxgf3z0u0&filename=th3",
+    "workId": "64430471",
+    "title": "어쿠스틱 라이프",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=CIR4s/hAFsDvA747/GAnJIJNJN2Ku8CgxmuqMf1&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": false,
@@ -1678,8 +1678,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "down",
+      "amount": 3
     }
   },
   {
@@ -1729,8 +1729,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 2
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -1746,46 +1746,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 4
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 104,
-    "workId": "67402552",
-    "title": "폭군 아빠가 내 생각대로 움직여요",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bhyEew/dJMcaiwt1lI/KZyliZlqn0wdWXlpgPHDb1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 105,
-    "workId": "62831445",
-    "title": "근육조선",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=M4BDV/hAFsGTE3j9/fH3njrYWkYkfnjBnJiCKMk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 106,
     "workId": "65013683",
     "title": "진혼기",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=jU0jF/hAFsD3NdxN/QeTpMpqAdTOEluF5K0aq21&filename=th3",
@@ -1802,10 +1768,44 @@
     }
   },
   {
-    "rank": 107,
+    "rank": 105,
+    "workId": "48619886",
+    "title": "전당포 시노부의 보석상자",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cIfZ7S/hAd4iylgvO/irOtPrZdb4q3jWpuEd0fOk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 3
+    }
+  },
+  {
+    "rank": 106,
     "workId": "53607472",
     "title": "메디컬 환생",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=blFNmy/hAd4NLI6kw/JOGR1nOWW5TbfSIMSjukd0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 107,
+    "workId": "62831445",
+    "title": "근육조선",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=M4BDV/hAFsGTE3j9/fH3njrYWkYkfnjBnJiCKMk&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": true,
@@ -1820,19 +1820,19 @@
   },
   {
     "rank": 108,
-    "workId": "48619886",
-    "title": "전당포 시노부의 보석상자",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cIfZ7S/hAd4iylgvO/irOtPrZdb4q3jWpuEd0fOk&filename=th3",
+    "workId": "67402552",
+    "title": "폭군 아빠가 내 생각대로 움직여요",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bhyEew/dJMcaiwt1lI/KZyliZlqn0wdWXlpgPHDb1&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
+    "waitFree": true,
+    "waitFreeType": "기다무",
     "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "down",
+      "amount": 4
     }
   },
   {
@@ -1848,15 +1848,15 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 110,
-    "workId": "50212383",
-    "title": "GM 시즌1 + 시즌2 (완결)",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cp5KY/dJMb9MvVZPK/QeqFXkUC2lFwbTl5Ka43yK&filename=th3",
+    "workId": "50587826",
+    "title": "우주형제",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bBdsr7/hzXarrXgS7/tZVYombL0tBW7KkM99Tjw0&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": true,
@@ -1866,7 +1866,7 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 1
+      "amount": 4
     }
   },
   {
@@ -1882,8 +1882,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 2
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -1899,8 +1899,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 2
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -1916,25 +1916,25 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 3
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 114,
-    "workId": "50587826",
-    "title": "우주형제",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bBdsr7/hzXarrXgS7/tZVYombL0tBW7KkM99Tjw0&filename=th3",
+    "workId": "50212383",
+    "title": "GM 시즌1 + 시즌2 (완결)",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cp5KY/dJMb9MvVZPK/QeqFXkUC2lFwbTl5Ka43yK&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
+    "waitFree": true,
+    "waitFreeType": "기다무",
     "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "down",
+      "amount": 4
     }
   },
   {
@@ -1950,8 +1950,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 3
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -1967,46 +1967,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 3
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 117,
-    "workId": "70551609",
-    "title": "대환영",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=4Ckny/dJMcafVMhBN/kfvktsSUs7Kmyvt337ek70&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 118,
-    "workId": "64396721",
-    "title": "던전 안 푸드 트럭 사장님",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=O87hv/hAFsxWfSiN/xNlgU6gB6sdP0zO6FRHLpk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 119,
     "workId": "56012666",
     "title": "접경지역의 동물병원",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bqhKEU/hAdNVDg1HT/ZK3pFX88N4sYD315RkSJ0k&filename=th3",
@@ -2023,6 +1989,40 @@
     }
   },
   {
+    "rank": 118,
+    "workId": "70551609",
+    "title": "대환영",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=4Ckny/dJMcafVMhBN/kfvktsSUs7Kmyvt337ek70&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 119,
+    "workId": "64396721",
+    "title": "던전 안 푸드 트럭 사장님",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=O87hv/hAFsxWfSiN/xNlgU6gB6sdP0zO6FRHLpk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
+    }
+  },
+  {
     "rank": 120,
     "workId": "64044322",
     "title": "아버지의 집밥",
@@ -2035,8 +2035,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 2
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -2052,25 +2052,25 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 2
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 122,
-    "workId": "68214069",
-    "title": "카스트라토 ~거세 가수 이야기~",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=HaaIP/dJMcaiaN8qP/Q9qhWujrIeAi6EKGV7xVSk&filename=th3",
+    "workId": "65986265",
+    "title": "리듬 앤 베이스볼",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bXk04V/hAJrLp1gTx/agtya8mOtrMV0jNrKa8pzK&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "15세",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 2
+      "type": "up",
+      "amount": 11
     }
   },
   {
@@ -2086,63 +2086,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 124,
-    "workId": "57162799",
-    "title": "이그레트",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=crxQKa/hAC1PECMu6/HoQLYy1fXwDdnwnhbKzm8k&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 125,
-    "workId": "61641065",
-    "title": "딩스뚱스",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Zq7Us/hAdNYfYmbq/mnRqmAJe4WeZ4UL2zq5Js0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
       "type": "same",
       "amount": null
     }
   },
   {
-    "rank": 126,
-    "workId": "54794570",
-    "title": "사정을 모르는 전학생이 거침없이 다가온다.",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bBX8uP/hAJrbPgVqW/raayCvLNAkEpRZsvX557UK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 127,
+    "rank": 124,
     "workId": "70667654",
     "title": "지겨운 X들",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=JkWDX/dJMcacEKTwd/1U4lZAslIFeWtQMu1sTXWK&filename=th3",
@@ -2159,20 +2108,71 @@
     }
   },
   {
-    "rank": 128,
-    "workId": "69632154",
-    "title": "미래거울",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=lGGgJ/dJMcah6kANQ/5y75cn7aH0uGqsnlrc8z70&filename=th3",
+    "rank": 125,
+    "workId": "60971968",
+    "title": "록산",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=UOz4h/dJMb991PWjj/dCFWCkQwOKLUenTIWA9l41&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": true,
     "waitFreeType": "기다무",
-    "ageRating": "15세",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 7
+    }
+  },
+  {
+    "rank": 126,
+    "workId": "54794570",
+    "title": "사정을 모르는 전학생이 거침없이 다가온다.",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bBX8uP/hAJrbPgVqW/raayCvLNAkEpRZsvX557UK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "same",
+      "amount": null
+    }
+  },
+  {
+    "rank": 127,
+    "workId": "57162799",
+    "title": "이그레트",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=crxQKa/hAC1PECMu6/HoQLYy1fXwDdnwnhbKzm8k&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 1
+      "amount": 3
+    }
+  },
+  {
+    "rank": 128,
+    "workId": "61040610",
+    "title": "우정으로 결혼한 소꿉친구",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dHydb/hAd4y8RUwZ/GJyw8CTsZ4m2qdEaqe6h91&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "자율심의 19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 2
     }
   },
   {
@@ -2194,23 +2194,40 @@
   },
   {
     "rank": 130,
-    "workId": "61040610",
-    "title": "우정으로 결혼한 소꿉친구",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dHydb/hAd4y8RUwZ/GJyw8CTsZ4m2qdEaqe6h91&filename=th3",
+    "workId": "68214069",
+    "title": "카스트라토 ~거세 가수 이야기~",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=HaaIP/dJMcaiaN8qP/Q9qhWujrIeAi6EKGV7xVSk&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": false,
     "waitFreeType": null,
-    "ageRating": "자율심의 19세",
+    "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "down",
+      "amount": 8
     }
   },
   {
     "rank": 131,
+    "workId": "61641065",
+    "title": "딩스뚱스",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Zq7Us/hAdNYfYmbq/mnRqmAJe4WeZ4UL2zq5Js0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 6
+    }
+  },
+  {
+    "rank": 132,
     "workId": "56325534",
     "title": "극한견주",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=prFQ3/hAFsEuKPIb/1KV0jJOBJh6R4kNv1hxkak&filename=th3",
@@ -2222,59 +2239,42 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
+      "type": "down",
       "amount": 1
     }
   },
   {
-    "rank": 132,
-    "workId": "60971968",
-    "title": "록산",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=UOz4h/dJMb991PWjj/dCFWCkQwOKLUenTIWA9l41&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 2
-    }
-  },
-  {
     "rank": 133,
-    "workId": "65986265",
-    "title": "리듬 앤 베이스볼",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bXk04V/hAJrLp1gTx/agtya8mOtrMV0jNrKa8pzK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 134,
-    "workId": "66757740",
-    "title": "칠흑이 삼킨 여름",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=vu1Bi/dJMcadIqlA6/jjfC3zx4FexJk8jDE4AAZk&filename=th3",
+    "workId": "68522006",
+    "title": "피어나는 유교 [19세 완전판]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b4gZQB/dJMcahiXCaV/Sfx2175GjgR2KJr5HkuEK0&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": false,
     "waitFreeType": null,
-    "ageRating": "15세",
+    "ageRating": "자율심의 19세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 2
+      "amount": 4
+    }
+  },
+  {
+    "rank": 134,
+    "workId": "69632154",
+    "title": "미래거울",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=lGGgJ/dJMcah6kANQ/5y75cn7aH0uGqsnlrc8z70&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 6
     }
   },
   {
@@ -2290,46 +2290,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 2
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 136,
-    "workId": "61641113",
-    "title": "바리공주",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bpzYnX/hAd4qC9daj/bZY6RhAj32guAELAxAGklK&filename=th3",
+    "workId": "66757740",
+    "title": "칠흑이 삼킨 여름",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=vu1Bi/dJMcadIqlA6/jjfC3zx4FexJk8jDE4AAZk&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
+      "type": "down",
       "amount": 2
     }
   },
   {
     "rank": 137,
-    "workId": "68522006",
-    "title": "피어나는 유교 [19세 완전판]",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b4gZQB/dJMcahiXCaV/Sfx2175GjgR2KJr5HkuEK0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "자율심의 19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 6
-    }
-  },
-  {
-    "rank": 138,
     "workId": "58996223",
     "title": "퍼펙트 써전",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bRpy6h/hAd4W2XCeZ/7gMEdWSXeQK9Ymancasfd1&filename=th3",
@@ -2342,28 +2325,11 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 3
+      "amount": 1
     }
   },
   {
-    "rank": 139,
-    "workId": "56329995",
-    "title": "천재 의사 이무진",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Kat6l/dJMcaiJnxgp/B26TML7K7sLg1R4FtUhcx0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 4
-    }
-  },
-  {
-    "rank": 140,
+    "rank": 138,
     "workId": "61933252",
     "title": "이토록 보통의",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=zapWE/hAd4FfRXqE/B2ndkL25JqxymCnpnAfm40&filename=th3",
@@ -2375,12 +2341,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "up",
+      "amount": 2
     }
   },
   {
-    "rank": 141,
+    "rank": 139,
+    "workId": "61641113",
+    "title": "바리공주",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bpzYnX/hAd4qC9daj/bZY6RhAj32guAELAxAGklK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 3
+    }
+  },
+  {
+    "rank": 140,
     "workId": "57575880",
     "title": "수상한 그녀의 밥상",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bjxZXq/dJMb82r0Vfi/Xr3OipEG6H0aEdFZnaIKEK&filename=th3",
@@ -2397,7 +2380,58 @@
     }
   },
   {
+    "rank": 141,
+    "workId": "56329995",
+    "title": "천재 의사 이무진",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Kat6l/dJMcaiJnxgp/B26TML7K7sLg1R4FtUhcx0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 2
+    }
+  },
+  {
     "rank": 142,
+    "workId": "52270571",
+    "title": "섀도 하우스 [웹툰]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=fNZmU/dJMb9LDNkPP/X7PkzWPjOduNa0MkakwSjk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 32
+    }
+  },
+  {
+    "rank": 143,
+    "workId": "67464785",
+    "title": "생각해볼게",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bNdxqS/dJMb9NInsRc/FqbE4MkdxFBrtkTnonArF1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "same",
+      "amount": null
+    }
+  },
+  {
+    "rank": 144,
     "workId": "51761524",
     "title": "이태원 클라쓰",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bnfv4l/hAd4YmaGn9/Kz5eCATno49Axn6ZROfj10&filename=th3",
@@ -2414,58 +2448,7 @@
     }
   },
   {
-    "rank": 143,
-    "workId": "67464785",
-    "title": "생각해볼게",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bNdxqS/dJMb9NInsRc/FqbE4MkdxFBrtkTnonArF1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 144,
-    "workId": "69610591",
-    "title": "말단 사원이 너무 유능함",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bqGnyV/dJMcadJkopv/Dmc8fSkvRPT6jxXdI46Kc0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 2
-    }
-  },
-  {
     "rank": 145,
-    "workId": "57840545",
-    "title": "미생 시즌2 2부",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=m50rV/hzXau3g9wI/Klujebsntd1gUcV8eXTvxK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 5
-    }
-  },
-  {
-    "rank": 146,
     "workId": "61153998",
     "title": "퍼펙트 게임",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=lFy6w/hAd4gtM5HK/kconJiowOtV03ZKmN907w0&filename=th3",
@@ -2478,14 +2461,31 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 2
+      "amount": 1
+    }
+  },
+  {
+    "rank": 146,
+    "workId": "57840545",
+    "title": "미생 시즌2 2부",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=m50rV/hzXau3g9wI/Klujebsntd1gUcV8eXTvxK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
     }
   },
   {
     "rank": 147,
-    "workId": "51733030",
-    "title": "블루 피리어드",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=RRgaf/hAd4WWcb2f/ddOjda5JLAwdKPeorzXoMK&filename=th3",
+    "workId": "69610591",
+    "title": "말단 사원이 너무 유능함",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bqGnyV/dJMcadJkopv/Dmc8fSkvRPT6jxXdI46Kc0&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": true,
@@ -2495,11 +2495,79 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 45
+      "amount": 3
     }
   },
   {
     "rank": 148,
+    "workId": "60350553",
+    "title": "주인공의 여동생이다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=O4UDd/hAd4TSIfY1/ss3c1kwqn4Asg3u7MEiGB0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 149,
+    "workId": "63126910",
+    "title": "이번 생은 아역부터",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=byHesG/hAC1OeC31s/LoE5et5KozRVp7irBzWLd0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 150,
+    "workId": "68390932",
+    "title": "폐경록",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=zvEGR/dJMcaa45qNY/O8ByVaASl6REYCalydjNkk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 151,
+    "workId": "61345288",
+    "title": "코알랄라",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bXfo59/hAd414kQvJ/DT7Prh9AwVAQmtsafvQ0G0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 152,
     "workId": "53607690",
     "title": "하렘생존기",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bkHhsE/hAC1RPXscw/Hmtgz1NM2B9AUAcsu3siX1&filename=th3",
@@ -2516,24 +2584,7 @@
     }
   },
   {
-    "rank": 149,
-    "workId": "60350553",
-    "title": "주인공의 여동생이다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=O4UDd/hAd4TSIfY1/ss3c1kwqn4Asg3u7MEiGB0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 150,
+    "rank": 153,
     "workId": "61345280",
     "title": "신의 태궁",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bceWZl/hAd40j0txn/XZJlAAyk3KyM5HDzRGZO0k&filename=th3",
@@ -2546,58 +2597,7 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 151,
-    "workId": "63126910",
-    "title": "이번 생은 아역부터",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=byHesG/hAC1OeC31s/LoE5et5KozRVp7irBzWLd0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 152,
-    "workId": "68390932",
-    "title": "폐경록",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=zvEGR/dJMcaa45qNY/O8ByVaASl6REYCalydjNkk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 153,
-    "workId": "61345288",
-    "title": "코알랄라",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bXfo59/hAd414kQvJ/DT7Prh9AwVAQmtsafvQ0G0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 1
+      "amount": 3
     }
   },
   {
@@ -2613,15 +2613,15 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 155,
-    "workId": "61959401",
-    "title": "기적의 물리치료사",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=nZ6Oc/hAC1Pldv8W/ZPug0pmlpi5ohXbejm6fS0&filename=th3",
+    "workId": "69454911",
+    "title": "덕혜옹주를 도와줘",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cddnwh/dJMcah0i8yE/Bz5DV5bN7Nf97dPbofa18K&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": true,
@@ -2630,12 +2630,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 9
     }
   },
   {
     "rank": 156,
+    "workId": "53397318",
+    "title": "부기영화",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=0RPHb/hzXam5d8h6/nJvSdqKpKCKlhK6sjp6Xl1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 3
+    }
+  },
+  {
+    "rank": 157,
     "workId": "70804804",
     "title": "아름다운 퀸에게",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=9C6hp/dJMcabFFMRl/OezYUAMKyGzlameBT6ABm1&filename=th3",
@@ -2647,12 +2664,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 7
+      "type": "down",
+      "amount": 1
     }
   },
   {
-    "rank": 157,
+    "rank": 158,
     "workId": "68757181",
     "title": "탈조클럽",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=lYgZT/dJMcajgZ7Db/5MEp8sDPO59nJdeARa5qm1&filename=th3",
@@ -2664,12 +2681,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 5
+      "type": "down",
+      "amount": 1
     }
   },
   {
-    "rank": 158,
+    "rank": 159,
     "workId": "65394737",
     "title": "S급 정령사의 테이밍 일기",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bsvmDd/dJMb8VsUSX7/mdS0YsoFhbkDFdlrKS5wik&filename=th3",
@@ -2686,24 +2703,41 @@
     }
   },
   {
-    "rank": 159,
-    "workId": "53397318",
-    "title": "부기영화",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=0RPHb/hzXam5d8h6/nJvSdqKpKCKlhK6sjp6Xl1&filename=th3",
+    "rank": 160,
+    "workId": "61959401",
+    "title": "기적의 물리치료사",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=nZ6Oc/hAC1Pldv8W/ZPug0pmlpi5ohXbejm6fS0&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
+    "waitFree": true,
+    "waitFreeType": "기다무",
     "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 3
+      "amount": 5
     }
   },
   {
-    "rank": 160,
+    "rank": 161,
+    "workId": "47118512",
+    "title": "롱리브더킹",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=boQnYC/hAC1PkVlS3/KH63wvavxGlp5YRsB5Zpr1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 162,
     "workId": "63820960",
     "title": "아네미아",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=btiMCM/hAC1QcVqGD/xOD9iNTlBR1GAG21XnyfpK&filename=th3",
@@ -2716,11 +2750,11 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 1
+      "amount": 2
     }
   },
   {
-    "rank": 161,
+    "rank": 163,
     "workId": "56128183",
     "title": "스킵과 로퍼",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=omj3Q/hAL2fnvTOS/4kS2qI9qdBrfm2u0YAgT7K&filename=th3",
@@ -2733,79 +2767,11 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 3
-    }
-  },
-  {
-    "rank": 162,
-    "workId": "47118512",
-    "title": "롱리브더킹",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=boQnYC/hAC1PkVlS3/KH63wvavxGlp5YRsB5Zpr1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 163,
-    "workId": "53081911",
-    "title": "어게인 마이 라이프",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=0Xmwo/hAC1O6MXed/KBJTsrDcrrTKzlBFjVsA2k&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 1
+      "amount": 2
     }
   },
   {
     "rank": 164,
-    "workId": "69454911",
-    "title": "덕혜옹주를 도와줘",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cddnwh/dJMcah0i8yE/Bz5DV5bN7Nf97dPbofa18K&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 3
-    }
-  },
-  {
-    "rank": 165,
-    "workId": "68405903",
-    "title": "얼음 성벽 [단행본]",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=1IXzI/dJMcafthwwy/LTGEIhMTqfjkJiIapRwJ8K&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 8
-    }
-  },
-  {
-    "rank": 166,
     "workId": "61581737",
     "title": "쓰레기 머학생",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b5CR8u/hAd4IXXX69/Wp42SGUpgdBvwEvEsgoyE1&filename=th3",
@@ -2817,12 +2783,97 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 165,
+    "workId": "51733030",
+    "title": "블루 피리어드",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=RRgaf/hAd4WWcb2f/ddOjda5JLAwdKPeorzXoMK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 18
+    }
+  },
+  {
+    "rank": 166,
+    "workId": "65523155",
+    "title": "먼지 덩어리 짱덕",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=gt3CQ/dJMcadOj120/c5wkK0ruKPbVNNAFKT9I30&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 3
     }
   },
   {
     "rank": 167,
+    "workId": "61641109",
+    "title": "열무와 알타리",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=DHLaU/hAd49nH6Q4/x3OKW63NFaQLwodtcHZhAk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 168,
+    "workId": "58677396",
+    "title": "톱스타, 그 자체",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=H6gJW/hAd4LAn4z9/PyBETA4WvZZxKdqKbIoDW0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 169,
+    "workId": "53081911",
+    "title": "어게인 마이 라이프",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=0Xmwo/hAC1O6MXed/KBJTsrDcrrTKzlBFjVsA2k&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 6
+    }
+  },
+  {
+    "rank": 170,
     "workId": "65195039",
     "title": "신입사원이 이렇게 일을 잘했다고?",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bbjDNm/hAJmCsuyRc/rYhmxNVslHbFoYKb78RZmk&filename=th3",
@@ -2835,75 +2886,24 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 7
-    }
-  },
-  {
-    "rank": 168,
-    "workId": "61641109",
-    "title": "열무와 알타리",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=DHLaU/hAd49nH6Q4/x3OKW63NFaQLwodtcHZhAk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
       "amount": 3
     }
   },
   {
-    "rank": 169,
-    "workId": "65523155",
-    "title": "먼지 덩어리 짱덕",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=gt3CQ/dJMcadOj120/c5wkK0ruKPbVNNAFKT9I30&filename=th3",
+    "rank": 171,
+    "workId": "68405903",
+    "title": "얼음 성벽 [단행본]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=1IXzI/dJMcafthwwy/LTGEIhMTqfjkJiIapRwJ8K&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": false,
     "waitFreeType": null,
-    "ageRating": null,
+    "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 170,
-    "workId": "58677396",
-    "title": "톱스타, 그 자체",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=H6gJW/hAd4LAn4z9/PyBETA4WvZZxKdqKbIoDW0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 171,
-    "workId": "66591903",
-    "title": "게임 폐인의 리셋 라이프",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=gsOcA/hAKLzu0ZQA/7lQIdhoRenGKHJ0dEo1Xs0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 2
+      "amount": 6
     }
   },
   {
@@ -2919,8 +2919,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -2936,25 +2936,25 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 12
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 174,
-    "workId": "52270571",
-    "title": "섀도 하우스 [웹툰]",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=fNZmU/dJMb9LDNkPP/X7PkzWPjOduNa0MkakwSjk&filename=th3",
+    "workId": "66591903",
+    "title": "게임 폐인의 리셋 라이프",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=gsOcA/hAKLzu0ZQA/7lQIdhoRenGKHJ0dEo1Xs0&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
+    "waitFree": true,
+    "waitFreeType": "기다무",
     "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "down",
+      "amount": 3
     }
   },
   {
@@ -2970,8 +2970,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 2
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -2987,12 +2987,46 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 4
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 177,
+    "workId": "63188370",
+    "title": "화폐개혁",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cn498L/hzXatwwCAC/DS0ADl1TaUWEikY6DsLNpK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 178,
+    "workId": "61545032",
+    "title": "손맛으로 구제하는 망돌 인생",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=yMeR0/dJMb9XKZk8U/qFzFZOK57ZrsZ4xBTYbqK1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 3
+    }
+  },
+  {
+    "rank": 179,
     "workId": "60716864",
     "title": "아오링 도쿄",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=kPJmv/hAdNWPIZMS/RcHWNWNHdsiOyZPvczuw81&filename=th3",
@@ -3009,7 +3043,7 @@
     }
   },
   {
-    "rank": 178,
+    "rank": 180,
     "workId": "66803989",
     "title": "두 번 사는 미대생",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=SzlyI/dJMcaiPc04c/zVuleUWlkE9udOL0dj3D6K&filename=th3",
@@ -3026,24 +3060,24 @@
     }
   },
   {
-    "rank": 179,
-    "workId": "63188370",
-    "title": "화폐개혁",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cn498L/hzXatwwCAC/DS0ADl1TaUWEikY6DsLNpK&filename=th3",
+    "rank": 181,
+    "workId": "63032403",
+    "title": "음악의 신들과 함께한다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cWCG7X/hAJmxrhO0P/SNyHDZfCmnbLXcmI1T3x91&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
+    "waitFree": true,
+    "waitFreeType": "기다무",
     "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "up",
+      "amount": 3
     }
   },
   {
-    "rank": 180,
+    "rank": 182,
     "workId": "62248521",
     "title": "이대로 멈출 순 없다",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=keijB/hAd4E855OL/dJJ3ztb0JeZ1n9CbNyFCHK&filename=th3",
@@ -3056,28 +3090,11 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 1
+      "amount": 2
     }
   },
   {
-    "rank": 181,
-    "workId": "61545032",
-    "title": "손맛으로 구제하는 망돌 인생",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=yMeR0/dJMb9XKZk8U/qFzFZOK57ZrsZ4xBTYbqK1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 182,
+    "rank": 183,
     "workId": "59495324",
     "title": "레벨업 닥터 최기석",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=DimM1/hAd4JP5bub/GJAOHmibpNiARud6h03cik&filename=th3",
@@ -3089,12 +3106,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 2
+      "type": "down",
+      "amount": 1
     }
   },
   {
-    "rank": 183,
+    "rank": 184,
     "workId": "68630031",
     "title": "팬지",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cux4Ps/dJMcaflkY70/YmkFY7UfROK9adBSaBYjk0&filename=th3",
@@ -3106,25 +3123,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 184,
-    "workId": "63032403",
-    "title": "음악의 신들과 함께한다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cWCG7X/hAJmxrhO0P/SNyHDZfCmnbLXcmI1T3x91&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
       "type": "down",
-      "amount": 3
+      "amount": 1
     }
   },
   {
@@ -3140,29 +3140,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 186,
-    "workId": "63227077",
-    "title": "연기 천재, TOP 아이돌!",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b0FtUK/hAd4O4Wabk/fmt44ryDhoi7LLkGBY2Nh1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 4
-    }
-  },
-  {
-    "rank": 187,
     "workId": "64228160",
     "title": "반월당의 기묘한 이야기",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=eEmQz/hAFPKmWsbr/GhMMX02A3VWL4hRfak8Bp0&filename=th3",
@@ -3175,45 +3158,11 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 2
+      "amount": 1
     }
   },
   {
-    "rank": 188,
-    "workId": "48683376",
-    "title": "소녀신선",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cBExtK/hzXarZMoi1/9kZ8G0R4sDblw6AY2KBAC1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 189,
-    "workId": "58685145",
-    "title": "지박소년 하나코 군",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ccB142/dJMb9Qd13TA/EWKn4LH0jwIKe4GnDhnRu1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 190,
+    "rank": 187,
     "workId": "58642581",
     "title": "존버닥터: 닥터 섬보이",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dWlf2r/hAd4R8qOFd/PRFI1To6tiUPoWU7K02QRK&filename=th3",
@@ -3225,12 +3174,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 3
     }
   },
   {
-    "rank": 191,
+    "rank": 188,
+    "workId": "63227077",
+    "title": "연기 천재, TOP 아이돌!",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b0FtUK/hAd4O4Wabk/fmt44ryDhoi7LLkGBY2Nh1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 189,
     "workId": "64966350",
     "title": "홍택의 반격",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b8HtLo/hAJrHGZkTc/C43iQT0K79kw77sdxk20y0&filename=th3",
@@ -3243,11 +3209,11 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 1
+      "amount": 2
     }
   },
   {
-    "rank": 192,
+    "rank": 190,
     "workId": "46335130",
     "title": "명탐정 코난",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bqBA36/hAC1QpZjZi/a7c8isWJh23KK2MXLelOBK&filename=th3",
@@ -3264,7 +3230,7 @@
     }
   },
   {
-    "rank": 193,
+    "rank": 191,
     "workId": "60957902",
     "title": "조명가게",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=x7EZu/hAd4hTJnB6/jRufOe0P5C0E1DtdiKWx70&filename=th3",
@@ -3276,12 +3242,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
+      "type": "up",
+      "amount": 2
     }
   },
   {
-    "rank": 194,
+    "rank": 192,
+    "workId": "48683376",
+    "title": "소녀신선",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cBExtK/hzXarZMoi1/9kZ8G0R4sDblw6AY2KBAC1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 4
+    }
+  },
+  {
+    "rank": 193,
     "workId": "64630931",
     "title": "천마는 아이돌이 되었다",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ceOGj2/dJMb9MWZJln/KnSTcSdla0vauMfHUX3SfK&filename=th3",
@@ -3298,6 +3281,23 @@
     }
   },
   {
+    "rank": 194,
+    "workId": "58685145",
+    "title": "지박소년 하나코 군",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ccB142/dJMb9Qd13TA/EWKn4LH0jwIKe4GnDhnRu1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 5
+    }
+  },
+  {
     "rank": 195,
     "workId": "60465631",
     "title": "골든 프린트",
@@ -3310,8 +3310,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -3327,29 +3327,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 197,
-    "workId": "64022407",
-    "title": "막내는 아이돌이 되어야 한다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=jdSsi/hAC1PZvaRg/VonIPrCl8hMFD8n1nhWfY0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
       "type": "same",
       "amount": null
     }
   },
   {
-    "rank": 198,
+    "rank": 197,
     "workId": "61543039",
     "title": "카산드라",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=hZjZ9/hAd4g8ndsG/XrnQ6W7Fn7D6tqeMcn9WvK&filename=th3",
@@ -3361,15 +3344,15 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 7
+      "type": "up",
+      "amount": 1
     }
   },
   {
-    "rank": 199,
-    "workId": "64647376",
-    "title": "야구단 신입이 너무 잘함",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=HHi6D/hAFPLzLcYz/phae2RWnrsR6Ul7heZnvDk&filename=th3",
+    "rank": 198,
+    "workId": "64022407",
+    "title": "막내는 아이돌이 되어야 한다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=jdSsi/hAC1PZvaRg/VonIPrCl8hMFD8n1nhWfY0&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": true,
@@ -3378,29 +3361,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 3
+      "type": "down",
+      "amount": 1
     }
   },
   {
-    "rank": 200,
-    "workId": "60466979",
-    "title": "묘진전",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=KMbkc/hzXao9Pgfr/XJEn7MWGY5lAOjbPswcL1K&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 6
-    }
-  },
-  {
-    "rank": 201,
+    "rank": 199,
     "workId": "61239710",
     "title": "왕 그리고 황제",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cdh8N7/hAdNS0RCs9/IrHXwTPZd6VQhMpBZzr950&filename=th3",
@@ -3417,41 +3383,7 @@
     }
   },
   {
-    "rank": 202,
-    "workId": "47968772",
-    "title": "미생 시즌2 1부",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bkwvbJ/hAC1OZ0mNl/T2rlAoKsr7VKTdXi6QMJkK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 9
-    }
-  },
-  {
-    "rank": 203,
-    "workId": "69521798",
-    "title": "뇌전증 일기",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=u8yeZ/dJMcabxWtIQ/wwxoSpV8Ur3oXXeGk16q4k&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 204,
+    "rank": 200,
     "workId": "61923529",
     "title": "뽀짜툰",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dIpskP/hAd4qJVRZ3/qUvQbDTU6kQOhxZriSCkqK&filename=th3",
@@ -3464,14 +3396,31 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
+      "amount": 4
+    }
+  },
+  {
+    "rank": 201,
+    "workId": "60466979",
+    "title": "묘진전",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=KMbkc/hzXao9Pgfr/XJEn7MWGY5lAOjbPswcL1K&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
       "amount": 1
     }
   },
   {
-    "rank": 205,
-    "workId": "50322607",
-    "title": "이세계 주점 노부",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=hVmbk/hzXapATe10/xiGixhuYF1oMciGvkMtRE0&filename=th3",
+    "rank": 202,
+    "workId": "47968772",
+    "title": "미생 시즌2 1부",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bkwvbJ/hAC1OZ0mNl/T2rlAoKsr7VKTdXi6QMJkK&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": false,
@@ -3480,8 +3429,59 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
+      "type": "same",
+      "amount": null
+    }
+  },
+  {
+    "rank": 203,
+    "workId": "64647376",
+    "title": "야구단 신입이 너무 잘함",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=HHi6D/hAFPLzLcYz/phae2RWnrsR6Ul7heZnvDk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
       "type": "down",
-      "amount": 5
+      "amount": 4
+    }
+  },
+  {
+    "rank": 204,
+    "workId": "69521798",
+    "title": "뇌전증 일기",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=u8yeZ/dJMcabxWtIQ/wwxoSpV8Ur3oXXeGk16q4k&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 205,
+    "workId": "66054315",
+    "title": "책 먹는 배우님",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Ieiey/hAL2hr7Gie/xatLjpXB6FR3ac8J4jSEpk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 3
     }
   },
   {
@@ -3497,32 +3497,32 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 2
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 207,
-    "workId": "60979817",
-    "title": "[코믹] 못 미더운 악녀입니다만 ~추궁접서 교체전~",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=s3JNJ/hAFrJWZd5p/jYgdkiP6UdPMK2y44idRbk&filename=th3",
+    "workId": "60456495",
+    "title": "붉은 여우(19세 완전판)",
+    "thumbnail": null,
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": false,
     "waitFreeType": null,
-    "ageRating": null,
+    "ageRating": "19세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 2
+      "amount": 4
     }
   },
   {
     "rank": 208,
-    "workId": "66054315",
-    "title": "책 먹는 배우님",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Ieiey/hAL2hr7Gie/xatLjpXB6FR3ac8J4jSEpk&filename=th3",
+    "workId": "49384606",
+    "title": "고양이와 할아버지",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bXKM5x/hAd4ZSVJH9/LhitLrq3q1KWpocJYAaIM1&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": true,
@@ -3532,7 +3532,7 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 2
+      "amount": 4
     }
   },
   {
@@ -3548,8 +3548,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 2
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -3565,46 +3565,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 7
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 211,
-    "workId": "60456495",
-    "title": "붉은 여우(19세 완전판)",
-    "thumbnail": null,
+    "workId": "50322607",
+    "title": "이세계 주점 노부",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=hVmbk/hzXapATe10/xiGixhuYF1oMciGvkMtRE0&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": false,
     "waitFreeType": null,
-    "ageRating": "19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 212,
-    "workId": "49384606",
-    "title": "고양이와 할아버지",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bXKM5x/hAd4ZSVJH9/LhitLrq3q1KWpocJYAaIM1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
     "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 3
+      "type": "down",
+      "amount": 6
     }
   },
   {
-    "rank": 213,
+    "rank": 212,
     "workId": "54704969",
     "title": "나빌레라",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=taM8M/hzXamEbA9M/arLAHcF17dyVIeqAT4gXW1&filename=th3",
@@ -3617,62 +3600,11 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 6
+      "amount": 1
     }
   },
   {
-    "rank": 214,
-    "workId": "57711142",
-    "title": "다시 한번 아이돌",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=clDu1J/hAd40EwTIc/7Ol12czCNhpvZRyh9IK031&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 8
-    }
-  },
-  {
-    "rank": 215,
-    "workId": "59443544",
-    "title": "생각보다 잘 자랐습니다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ernBCI/hAd4kbSef0/t430jF7H3eIgKYezOxTERK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 3
-    }
-  },
-  {
-    "rank": 216,
-    "workId": "58643223",
-    "title": "세화, 가는 길",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b9f8C0/hAd4xvulJB/J3k20OrDM7jBOiPjriZ3dk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 217,
+    "rank": 213,
     "workId": "59843045",
     "title": "마운드 위의 절대자",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=B71tj/hAd4KuHvIm/AK3Jdk1J5HkCuJ2k6myln0&filename=th3",
@@ -3689,6 +3621,74 @@
     }
   },
   {
+    "rank": 214,
+    "workId": "57711142",
+    "title": "다시 한번 아이돌",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=clDu1J/hAd40EwTIc/7Ol12czCNhpvZRyh9IK031&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "same",
+      "amount": null
+    }
+  },
+  {
+    "rank": 215,
+    "workId": "59443544",
+    "title": "생각보다 잘 자랐습니다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ernBCI/hAd4kbSef0/t430jF7H3eIgKYezOxTERK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "same",
+      "amount": null
+    }
+  },
+  {
+    "rank": 216,
+    "workId": "60979817",
+    "title": "[코믹] 못 미더운 악녀입니다만 ~추궁접서 교체전~",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=s3JNJ/hAFrJWZd5p/jYgdkiP6UdPMK2y44idRbk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 9
+    }
+  },
+  {
+    "rank": 217,
+    "workId": "58643223",
+    "title": "세화, 가는 길",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b9f8C0/hAd4xvulJB/J3k20OrDM7jBOiPjriZ3dk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
+    }
+  },
+  {
     "rank": 218,
     "workId": "55065413",
     "title": "정령왕의 딸",
@@ -3701,8 +3701,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 2
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -3718,8 +3718,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -3735,29 +3735,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 6
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 221,
-    "workId": "56853727",
-    "title": "달고나 육아일기",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=zfdFz/dJMb9QkNHJj/0zR9TVVkU69IktrP0Er6u0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 222,
     "workId": "64641963",
     "title": "냠냠의 철학",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=mTdz0/hAFPQHF7XV/WP10TrS54L29LskxK7K0h0&filename=th3",
@@ -3770,28 +3753,11 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 3
+      "amount": 1
     }
   },
   {
-    "rank": 223,
-    "workId": "66647940",
-    "title": "지박소년 하나코 군 [단행본]",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=SnbxR/dJMcaaR3Yo1/4BZ9tjnbKc9KGCxM8jMMEK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 3
-    }
-  },
-  {
-    "rank": 224,
+    "rank": 222,
     "workId": "67571520",
     "title": "아이실드21 [단행본]",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=wKlIv/dJMb9N2Hmsl/KLb7kbgjbsxx8Y2BYyZLD0&filename=th3",
@@ -3803,32 +3769,15 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 20
-    }
-  },
-  {
-    "rank": 225,
-    "workId": "64412056",
-    "title": "BLOCK",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bOSk3p/hAd4UYNwkI/WkepEfpV5bguCWSLLtZIkk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
       "type": "up",
-      "amount": 3
+      "amount": 2
     }
   },
   {
-    "rank": 226,
-    "workId": "66730528",
-    "title": "천의 얼굴",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=c0Mhf/hAJmzCE0wU/7ukgAR7eW4N4HMTrKclNCk&filename=th3",
+    "rank": 223,
+    "workId": "56853727",
+    "title": "달고나 육아일기",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=zfdFz/dJMb9QkNHJj/0zR9TVVkU69IktrP0Er6u0&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": true,
@@ -3842,7 +3791,75 @@
     }
   },
   {
+    "rank": 224,
+    "workId": "62338172",
+    "title": "만렙 닥터 리턴즈",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=eQHFE/hAd4yVk29Y/3IQavgKxFXbm7OlPe34xd0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 11
+    }
+  },
+  {
+    "rank": 225,
+    "workId": "66730528",
+    "title": "천의 얼굴",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=c0Mhf/hAJmzCE0wU/7ukgAR7eW4N4HMTrKclNCk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 226,
+    "workId": "54591353",
+    "title": "지구의 주인은 고양이다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=vt6kw/hAd4PQjpg8/91QTWYOZ5acqRMvgNOp7v1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 7
+    }
+  },
+  {
     "rank": 227,
+    "workId": "64412056",
+    "title": "BLOCK",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bOSk3p/hAd4UYNwkI/WkepEfpV5bguCWSLLtZIkk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 228,
     "workId": "61345289",
     "title": "동재네 식구들",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bNGzpU/hAd4Uc0aI1/J2kc1MmGSz2wSOh1Gx77OK&filename=th3",
@@ -3854,25 +3871,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 5
-    }
-  },
-  {
-    "rank": 228,
-    "workId": "62054138",
-    "title": "차원을 넘어 이세계아이돌",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=OBmMv/hAC1L3hp7H/ktn4ZuDPopqvyVyajNXA8k&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 3
+      "type": "down",
+      "amount": 1
     }
   },
   {
@@ -3888,148 +3888,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 230,
-    "workId": "57247603",
-    "title": "오늘도 빨루",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=lJ7Tt/hAC1La8IUK/r3qEbXB7VpRXkp4Uwv6BJ1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 6
-    }
-  },
-  {
-    "rank": 231,
-    "workId": "65792883",
-    "title": "이세계 마법 공무원이 되었다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bOM7Zp/dJMcai9AjC9/8tk39bZDx9pl9K88t025tK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 232,
-    "workId": "66066031",
-    "title": "중도 빌라",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Q0tcB/hAJmNOeM4x/pknRgTJ6laOdfToGa9WkU0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 233,
-    "workId": "54591353",
-    "title": "지구의 주인은 고양이다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=vt6kw/hAd4PQjpg8/91QTWYOZ5acqRMvgNOp7v1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 5
-    }
-  },
-  {
-    "rank": 234,
-    "workId": "67561606",
-    "title": "바퀴벌레 잔혹사",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=jTFzc/dJMb9dAj9b6/yHRlnanwkI1LDMXaxJBlLk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 5
-    }
-  },
-  {
-    "rank": 235,
-    "workId": "62338172",
-    "title": "만렙 닥터 리턴즈",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=eQHFE/hAd4yVk29Y/3IQavgKxFXbm7OlPe34xd0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 236,
-    "workId": "51570858",
-    "title": "미슐랭스타",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=EHg3o/hAd4TkTg8l/YdzCfWpNzEIexv0G1fISo1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 37
-    }
-  },
-  {
-    "rank": 237,
-    "workId": "68264025",
-    "title": "학원 베이비시터즈 [단행본]",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=jhCrc/dJMcacpvgSx/sqiMIxkbHnNVbHtFNc0noK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 3
-    }
-  },
-  {
-    "rank": 238,
     "workId": "61345278",
     "title": "쓸개",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bmdctg/hAdNXODgkh/suxY4Y3BCgW1qWNXal4OJ1&filename=th3",
@@ -4042,14 +3906,31 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 3
+      "amount": 8
     }
   },
   {
-    "rank": 239,
-    "workId": "55011578",
-    "title": "사실, 그들은 오직 그녀만을 기억하고 있었습니다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=c8BAa/hAd4ztatOK/IKz4mVqG7Gt9VPB5wI7ngK&filename=th3",
+    "rank": 231,
+    "workId": "57247603",
+    "title": "오늘도 빨루",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=lJ7Tt/hAC1La8IUK/r3qEbXB7VpRXkp4Uwv6BJ1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 232,
+    "workId": "65792883",
+    "title": "이세계 마법 공무원이 되었다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bOM7Zp/dJMcai9AjC9/8tk39bZDx9pl9K88t025tK&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": true,
@@ -4058,12 +3939,63 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 3
+      "type": "down",
+      "amount": 1
     }
   },
   {
-    "rank": 240,
+    "rank": 233,
+    "workId": "62054138",
+    "title": "차원을 넘어 이세계아이돌",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=OBmMv/hAC1L3hp7H/ktn4ZuDPopqvyVyajNXA8k&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 5
+    }
+  },
+  {
+    "rank": 234,
+    "workId": "66066031",
+    "title": "중도 빌라",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Q0tcB/hAJmNOeM4x/pknRgTJ6laOdfToGa9WkU0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 235,
+    "workId": "67561606",
+    "title": "바퀴벌레 잔혹사",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=jTFzc/dJMb9dAj9b6/yHRlnanwkI1LDMXaxJBlLk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 236,
     "workId": "65937782",
     "title": "웰컴 투 언데드파크",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=kuZnk/hAKLDQXrT8/kWSzrd6ZP8HxOZOaAsLGH0&filename=th3",
@@ -4076,14 +4008,14 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 3
+      "amount": 4
     }
   },
   {
-    "rank": 241,
-    "workId": "60760252",
-    "title": "경성야상곡",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=czjfNt/hAdNXA4Opl/HlQkVu9ACIkuUxtbPI5rS1&filename=th3",
+    "rank": 237,
+    "workId": "51570858",
+    "title": "미슐랭스타",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=EHg3o/hAd4TkTg8l/YdzCfWpNzEIexv0G1fISo1&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": true,
@@ -4093,11 +4025,11 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 6
+      "amount": 1
     }
   },
   {
-    "rank": 242,
+    "rank": 238,
     "workId": "61239711",
     "title": "세자전",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=CRkQ0/hzXal6kWUG/ApWpsnpIsN67CRnMhPweM0&filename=th3",
@@ -4110,14 +4042,133 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
+      "amount": 4
+    }
+  },
+  {
+    "rank": 239,
+    "workId": "60760252",
+    "title": "경성야상곡",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=czjfNt/hAdNXA4Opl/HlQkVu9ACIkuUxtbPI5rS1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 240,
+    "workId": "61663241",
+    "title": "괜찮다 안 괜찮다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ufKJn/hAd4MeZ53x/qL4fJCuX5qmnG7kCjmPDv1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
       "amount": 3
     }
   },
   {
+    "rank": 241,
+    "workId": "66119819",
+    "title": "조류공포증",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Oxo5K/hAJq8Lywu2/HcniJEqrxvNpHYDLILtUYK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 3
+    }
+  },
+  {
+    "rank": 242,
+    "workId": "63849896",
+    "title": "방송천재 막내작가",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bGYgML/hALR6Ekc3R/0E78wKQZV6qxkJMItcsiok&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 4
+    }
+  },
+  {
     "rank": 243,
-    "workId": "61663241",
-    "title": "괜찮다 안 괜찮다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=ufKJn/hAd4MeZ53x/qL4fJCuX5qmnG7kCjmPDv1&filename=th3",
+    "workId": "55011578",
+    "title": "사실, 그들은 오직 그녀만을 기억하고 있었습니다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=c8BAa/hAd4ztatOK/IKz4mVqG7Gt9VPB5wI7ngK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 4
+    }
+  },
+  {
+    "rank": 244,
+    "workId": "63805242",
+    "title": "오선생을 향해",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=pNDzG/hzXapgCOQl/yQKXdAtHMFJPUzTSXoO9nk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "자율심의 19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 7
+    }
+  },
+  {
+    "rank": 245,
+    "workId": "60462940",
+    "title": "미래은행",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Vbu3l/hzXaoWhace/yiKa8YvMkkrdDuMcmwkPkK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 3
+    }
+  },
+  {
+    "rank": 246,
+    "workId": "49860760",
+    "title": "녹풍당의 사계절",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dN4tw/hAdNQBXsKy/5Hh24TraoWxgq85rOAG5Ek&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": true,
@@ -4131,31 +4182,14 @@
     }
   },
   {
-    "rank": 244,
-    "workId": "66119819",
-    "title": "조류공포증",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Oxo5K/hAJq8Lywu2/HcniJEqrxvNpHYDLILtUYK&filename=th3",
+    "rank": 247,
+    "workId": "67749041",
+    "title": "유니유니툰",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=HYlIf/dJMb9MW5OwP/aRr2tcbOP4Mmp2LBEhvk91&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 4
-    }
-  },
-  {
-    "rank": 245,
-    "workId": "58421773",
-    "title": "여우신랑",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dgFr0M/hAdNZ6J3D7/uaqfXKKQAteeLW4A22XIPK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
+    "waitFree": true,
+    "waitFreeType": "기다무",
     "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
@@ -4165,10 +4199,61 @@
     }
   },
   {
-    "rank": 246,
-    "workId": "63849896",
-    "title": "방송천재 막내작가",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bGYgML/hALR6Ekc3R/0E78wKQZV6qxkJMItcsiok&filename=th3",
+    "rank": 248,
+    "workId": "62536161",
+    "title": "난 할 수 있어",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cNBvCL/hAC1S9aVC0/tu5QfWYeqH4YFaZLo27VKk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 249,
+    "workId": "58420969",
+    "title": "극락왕생",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bEYh2X/hAd4eCHdHz/JnL461lHr1moyWKKYqr6s1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 14
+    }
+  },
+  {
+    "rank": 250,
+    "workId": "66647940",
+    "title": "지박소년 하나코 군 [단행본]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=SnbxR/dJMcaaR3Yo1/4BZ9tjnbKc9KGCxM8jMMEK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 27
+    }
+  },
+  {
+    "rank": 251,
+    "workId": "63527047",
+    "title": "공무원 헌터의 S급 퇴사일지",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b7VUJG/hAdNUxTDL8/OXyWmQdrYBOkospF2CbZd1&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": true,
@@ -4182,10 +4267,10 @@
     }
   },
   {
-    "rank": 247,
-    "workId": "49860760",
-    "title": "녹풍당의 사계절",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dN4tw/hAdNQBXsKy/5Hh24TraoWxgq85rOAG5Ek&filename=th3",
+    "rank": 252,
+    "workId": "65127346",
+    "title": "로판에서 살아남기",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=DBxTr/hAFPO4HGc7/WrYlSfRtmUblWu1xGYCkzk&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": true,
@@ -4196,91 +4281,6 @@
     "change": {
       "type": "up",
       "amount": 4
-    }
-  },
-  {
-    "rank": 248,
-    "workId": "60462940",
-    "title": "미래은행",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Vbu3l/hzXaoWhace/yiKa8YvMkkrdDuMcmwkPkK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 249,
-    "workId": "62536161",
-    "title": "난 할 수 있어",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cNBvCL/hAC1S9aVC0/tu5QfWYeqH4YFaZLo27VKk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 3
-    }
-  },
-  {
-    "rank": 250,
-    "workId": "67749041",
-    "title": "유니유니툰",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=HYlIf/dJMb9MW5OwP/aRr2tcbOP4Mmp2LBEhvk91&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 3
-    }
-  },
-  {
-    "rank": 251,
-    "workId": "63805242",
-    "title": "오선생을 향해",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=pNDzG/hzXapgCOQl/yQKXdAtHMFJPUzTSXoO9nk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "자율심의 19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 252,
-    "workId": "62174373",
-    "title": "홍녀",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=c5782p/hAd4m1PcJF/VgPgtm0VZ6n7X4Y1Ss2DKK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 2
     }
   },
   {
@@ -4296,12 +4296,29 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 10
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 254,
+    "workId": "58421773",
+    "title": "여우신랑",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dgFr0M/hAdNZ6J3D7/uaqfXKKQAteeLW4A22XIPK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 9
+    }
+  },
+  {
+    "rank": 255,
     "workId": "60976860",
     "title": "소쩍이 운다",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dxuzp8/hAdNR8Imai/J6c1UoMTglFbPln1qyI8e0&filename=th3",
@@ -4313,15 +4330,15 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
+      "type": "down",
       "amount": 1
     }
   },
   {
-    "rank": 255,
-    "workId": "60824544",
-    "title": "27-10",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=TOa06/hAC1Osauhc/C3DXEtschxist0hYcjg3Qk&filename=th3",
+    "rank": 256,
+    "workId": "60722645",
+    "title": "인생 2회차 만능 아이돌",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bTMIbv/hAdNXODdJV/9l6lA6glBRzUjdTpjHAolK&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": true,
@@ -4335,10 +4352,10 @@
     }
   },
   {
-    "rank": 256,
-    "workId": "65127346",
-    "title": "로판에서 살아남기",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=DBxTr/hAFPO4HGc7/WrYlSfRtmUblWu1xGYCkzk&filename=th3",
+    "rank": 257,
+    "workId": "60824544",
+    "title": "27-10",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=TOa06/hAC1Osauhc/C3DXEtschxist0hYcjg3Qk&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": true,
@@ -4348,24 +4365,7 @@
     "hasNewEpisode": false,
     "change": {
       "type": "down",
-      "amount": 3
-    }
-  },
-  {
-    "rank": 257,
-    "workId": "63527047",
-    "title": "공무원 헌터의 S급 퇴사일지",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b7VUJG/hAdNUxTDL8/OXyWmQdrYBOkospF2CbZd1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 1
+      "amount": 2
     }
   },
   {
@@ -4381,8 +4381,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 6
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -4398,25 +4398,25 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 3
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 260,
-    "workId": "60722645",
-    "title": "인생 2회차 만능 아이돌",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bTMIbv/hAdNXODdJV/9l6lA6glBRzUjdTpjHAolK&filename=th3",
+    "workId": "68264025",
+    "title": "학원 베이비시터즈 [단행본]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=jhCrc/dJMcacpvgSx/sqiMIxkbHnNVbHtFNc0noK&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
+    "waitFree": false,
+    "waitFreeType": null,
     "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 1
+      "type": "down",
+      "amount": 23
     }
   },
   {
@@ -4432,8 +4432,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 4
+      "type": "same",
+      "amount": null
     }
   },
   {
@@ -4449,15 +4449,32 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 3
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 263,
-    "workId": "58420969",
-    "title": "극락왕생",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bEYh2X/hAd4eCHdHz/JnL461lHr1moyWKKYqr6s1&filename=th3",
+    "workId": "60971966",
+    "title": "옥탑빵",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=M5hfO/hAd4uetyjH/21Pe0rFKqiCoXNUyLcwlC1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 1
+    }
+  },
+  {
+    "rank": 264,
+    "workId": "49866997",
+    "title": "라이온 퀸",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bacVJe/hAC1QpZkkw/KtAIRc2vSX6SvlbAUToZo1&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": true,
@@ -4466,15 +4483,66 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 3
+      "type": "up",
+      "amount": 1
     }
   },
   {
-    "rank": 264,
-    "workId": "60971966",
-    "title": "옥탑빵",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=M5hfO/hAd4uetyjH/21Pe0rFKqiCoXNUyLcwlC1&filename=th3",
+    "rank": 265,
+    "workId": "62174373",
+    "title": "홍녀",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=c5782p/hAd4m1PcJF/VgPgtm0VZ6n7X4Y1Ss2DKK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 13
+    }
+  },
+  {
+    "rank": 266,
+    "workId": "51368845",
+    "title": "메지나 [완결]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=lCAMd/hAdNURTRKN/gt81KlALjgOh2ZU7jaVZkK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 267,
+    "workId": "54085634",
+    "title": "우리 삼촌은 월드스타",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=lY7Ar/hAdNSGw79x/GlDjwplOu8x5CyudIU2c31&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 268,
+    "workId": "58371384",
+    "title": "엄마는 외국인 시즌5",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dKzgdZ/dJMcajn7I4n/MKUhrr6qXQjpvZ4ngTSCoK&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": false,
@@ -4488,41 +4556,7 @@
     }
   },
   {
-    "rank": 265,
-    "workId": "49866997",
-    "title": "라이온 퀸",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bacVJe/hAC1QpZkkw/KtAIRc2vSX6SvlbAUToZo1&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 5
-    }
-  },
-  {
-    "rank": 266,
-    "workId": "66810802",
-    "title": "[코믹] 못 미더운 악녀입니다만 ~추궁접서 교체전~ [단행본]",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=mr7b6/dJMcagMb49X/QjJrnkC0kb7K1aXetetSP0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 3
-    }
-  },
-  {
-    "rank": 267,
+    "rank": 269,
     "workId": "60466981",
     "title": "어둠이 걷힌 자리엔",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=sTEwi/hAC1VdKITD/zn6XZOWuXQyO94ttlOo0Bk&filename=th3",
@@ -4534,49 +4568,15 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 268,
-    "workId": "51368845",
-    "title": "메지나 [완결]",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=lCAMd/hAdNURTRKN/gt81KlALjgOh2ZU7jaVZkK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
       "type": "down",
-      "amount": 6
-    }
-  },
-  {
-    "rank": 269,
-    "workId": "54085634",
-    "title": "우리 삼촌은 월드스타",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=lY7Ar/hAdNSGw79x/GlDjwplOu8x5CyudIU2c31&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 1
+      "amount": 2
     }
   },
   {
     "rank": 270,
-    "workId": "58371384",
-    "title": "엄마는 외국인 시즌5",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=dKzgdZ/dJMcajn7I4n/MKUhrr6qXQjpvZ4ngTSCoK&filename=th3",
+    "workId": "66976268",
+    "title": "호랑이는 용을 아직 먹지 않는다 [단행본]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Uflno/dJMcaclci2y/G35ajkuQlZa3JI6nxrwQK0&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": false,
@@ -4591,36 +4591,36 @@
   },
   {
     "rank": 271,
-    "workId": "66976268",
-    "title": "호랑이는 용을 아직 먹지 않는다 [단행본]",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=Uflno/dJMcaclci2y/G35ajkuQlZa3JI6nxrwQK0&filename=th3",
+    "workId": "60957908",
+    "title": "어게인",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bAU7kq/hAd4M0l2sk/lH3WzgzYiRskFeu22Gytb0&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
+    "waitFree": true,
+    "waitFreeType": "기다무",
     "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 2
+      "amount": 4
     }
   },
   {
     "rank": 272,
-    "workId": "68360812",
-    "title": "블루 피리어드 [단행본]",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=FVUuF/dJMcagxmK9o/PT9KNMG2kJy354FpIFVOW1&filename=th3",
+    "workId": "58503976",
+    "title": "콜사인",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=eeBoc/hAd4VXhUBo/Xls2HwJHKKNHGEY3iAwjiK&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
+    "waitFree": true,
+    "waitFreeType": "기다무",
     "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 45
+      "type": "up",
+      "amount": 5
     }
   },
   {
@@ -4636,80 +4636,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 3
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 274,
-    "workId": "65288260",
-    "title": "장송의 프리렌 [단행본]",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=eSMCb/dJMcahk5Ekj/VSih0DbUD7ys1SQmjw5KIK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 275,
-    "workId": "60957908",
-    "title": "어게인",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bAU7kq/hAd4M0l2sk/lH3WzgzYiRskFeu22Gytb0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 276,
-    "workId": "59603360",
-    "title": "천재 영업사원이 되었다",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=DJrss/hAdNWIWke2/bvK6lHFC0o5cb5vlv8sza0&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 4
-    }
-  },
-  {
-    "rank": 277,
-    "workId": "58503976",
-    "title": "콜사인",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=eeBoc/hAd4VXhUBo/Xls2HwJHKKNHGEY3iAwjiK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 4
-    }
-  },
-  {
-    "rank": 278,
     "workId": "52952958",
     "title": "보글보글챱챱",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cqdz0U/hzXaua78Ll/KgqqHWhHPu5sn0lPG50t31&filename=th3",
@@ -4722,11 +4654,45 @@
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 1
+      "amount": 4
     }
   },
   {
-    "rank": 279,
+    "rank": 275,
+    "workId": "64941825",
+    "title": "야겜인류",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=jQkpC/hAFrKnSXOq/m89Ihv75uHyBYYdXMF1ctk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": "자율심의 19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 6
+    }
+  },
+  {
+    "rank": 276,
+    "workId": "65280034",
+    "title": "전당포 시노부의 보석상자 [단행본]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cPbUlk/dJMcaf1hlel/tOlqXDd3qFZnDm7ksKGn30&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 4
+    }
+  },
+  {
+    "rank": 277,
     "workId": "65276900",
     "title": "노다메 칸타빌레 신장판 [단행본]",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cjHv3v/hAHIl0Dy9L/jmya4iWG4Gt74V2Lx5FSnK&filename=th3",
@@ -4738,15 +4704,100 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
+      "type": "up",
       "amount": 2
     }
   },
   {
+    "rank": 278,
+    "workId": "66810802",
+    "title": "[코믹] 못 미더운 악녀입니다만 ~추궁접서 교체전~ [단행본]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=mr7b6/dJMcagMb49X/QjJrnkC0kb7K1aXetetSP0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 12
+    }
+  },
+  {
+    "rank": 279,
+    "workId": "61904829",
+    "title": "그레이트 써전",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=qFP3Y/hAC1VdKFbg/K1T0LVkKHpwiAiKnTDPso1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 4
+    }
+  },
+  {
     "rank": 280,
-    "workId": "65280034",
-    "title": "전당포 시노부의 보석상자 [단행본]",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cPbUlk/dJMcaf1hlel/tOlqXDd3qFZnDm7ksKGn30&filename=th3",
+    "workId": "58321797",
+    "title": "내 딸은 음악천재",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bJWgiv/hAd4R8qHGj/P6w7YC55uOx2hs3go3KF5k&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 2
+    }
+  },
+  {
+    "rank": 281,
+    "workId": "64042801",
+    "title": "러브 스트리밍",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=sxkEi/hAFsHkedS4/3RrtDYMACh3PNk6lsg2hGK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "자율심의 19세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "up",
+      "amount": 4
+    }
+  },
+  {
+    "rank": 282,
+    "workId": "65288260",
+    "title": "장송의 프리렌 [단행본]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=eSMCb/dJMcahk5Ekj/VSih0DbUD7ys1SQmjw5KIK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 8
+    }
+  },
+  {
+    "rank": 283,
+    "workId": "61153994",
+    "title": "카페 보문",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=blvsKw/hAd4yug8gc/LDLhcs2UaQFK0kdCdVT1Ck&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": false,
@@ -4760,27 +4811,44 @@
     }
   },
   {
-    "rank": 281,
-    "workId": "64941825",
-    "title": "야겜인류",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=jQkpC/hAFrKnSXOq/m89Ihv75uHyBYYdXMF1ctk&filename=th3",
+    "rank": 284,
+    "workId": "59603360",
+    "title": "천재 영업사원이 되었다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=DJrss/hAdNWIWke2/bvK6lHFC0o5cb5vlv8sza0&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": true,
     "waitFreeType": "기다무",
-    "ageRating": "자율심의 19세",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 8
+    }
+  },
+  {
+    "rank": 285,
+    "workId": "66928872",
+    "title": "배고픈 킬러",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=LshtF/dJMb9O8lI9b/B9M89krEOKMtkUNguMJALK&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 1
+      "amount": 2
     }
   },
   {
-    "rank": 282,
-    "workId": "58321797",
-    "title": "내 딸은 음악천재",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bJWgiv/hAd4R8qHGj/P6w7YC55uOx2hs3go3KF5k&filename=th3",
+    "rank": 286,
+    "workId": "46609100",
+    "title": "은동스+옹동스",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=k3s4w/dJMcabYbblu/JVjYhO4B3MtsRqyzMKJXo0&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": true,
@@ -4794,24 +4862,24 @@
     }
   },
   {
-    "rank": 283,
-    "workId": "61904829",
-    "title": "그레이트 써전",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=qFP3Y/hAC1VdKFbg/K1T0LVkKHpwiAiKnTDPso1&filename=th3",
+    "rank": 287,
+    "workId": "60773409",
+    "title": "부검의 신",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cHqz3U/hzXauPKsxO/JzR4m4CFjCdketdk0OFnH1&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": true,
     "waitFreeType": "기다무",
-    "ageRating": null,
+    "ageRating": "15세",
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 2
+      "amount": 4
     }
   },
   {
-    "rank": 284,
+    "rank": 288,
     "workId": "60976862",
     "title": "빨간봉투",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=p2enu/hAd4EacSLw/Q2YCPtObU3cwPcZkcpMdik&filename=th3",
@@ -4823,76 +4891,8 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 285,
-    "workId": "64042801",
-    "title": "러브 스트리밍",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=sxkEi/hAFsHkedS4/3RrtDYMACh3PNk6lsg2hGK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "자율심의 19세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 3
-    }
-  },
-  {
-    "rank": 286,
-    "workId": "61153994",
-    "title": "카페 보문",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=blvsKw/hAd4yug8gc/LDLhcs2UaQFK0kdCdVT1Ck&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "up",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 287,
-    "workId": "66928872",
-    "title": "배고픈 킬러",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=LshtF/dJMb9O8lI9b/B9M89krEOKMtkUNguMJALK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
       "type": "down",
-      "amount": 1
-    }
-  },
-  {
-    "rank": 288,
-    "workId": "61239544",
-    "title": "들쥐",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=NSOEc/hAd4w4rgTF/r4s7UdfvEEGzIMBIKE2eHk&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 16
+      "amount": 4
     }
   },
   {
@@ -4908,15 +4908,15 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "new",
+      "type": "same",
       "amount": null
     }
   },
   {
     "rank": 290,
-    "workId": "61050446",
-    "title": "인기 있는 남자",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cvGIXm/hAC1L3huKI/P8OyQsStYiAN1k8SdOazJk&filename=th3",
+    "workId": "63095659",
+    "title": "도사 아카데미 무위관",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bBtIsp/hAdNS7DDBh/CMEthZ8tbCGBdoS58hCkaK&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": false,
@@ -4931,43 +4931,26 @@
   },
   {
     "rank": 291,
-    "workId": "60773409",
-    "title": "부검의 신",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cHqz3U/hzXauPKsxO/JzR4m4CFjCdketdk0OFnH1&filename=th3",
+    "workId": "69521641",
+    "title": "땅콩일기 스페셜",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=lUhIN/dJMcaf1o4ZJ/9WRaw6rVzmAlZIXVqQXUKK&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": true,
     "waitFreeType": "기다무",
-    "ageRating": "15세",
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "down",
-      "amount": 2
-    }
-  },
-  {
-    "rank": 292,
-    "workId": "63095659",
-    "title": "도사 아카데미 무위관",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bBtIsp/hAdNS7DDBh/CMEthZ8tbCGBdoS58hCkaK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
     "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
       "type": "up",
-      "amount": 6
+      "amount": 5
     }
   },
   {
-    "rank": 293,
-    "workId": "55624074",
-    "title": "저리가요 마왕씨",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=clZMo/hAd4ynv19W/OSq8xfKLRXemfgWrJHzw7k&filename=th3",
+    "rank": 292,
+    "workId": "61050446",
+    "title": "인기 있는 남자",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=cvGIXm/hAC1L3huKI/P8OyQsStYiAN1k8SdOazJk&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
     "waitFree": false,
@@ -4978,6 +4961,23 @@
     "change": {
       "type": "down",
       "amount": 2
+    }
+  },
+  {
+    "rank": 293,
+    "workId": "68360812",
+    "title": "블루 피리어드 [단행본]",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=FVUuF/dJMcagxmK9o/PT9KNMG2kJy354FpIFVOW1&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 21
     }
   },
   {
@@ -4993,46 +4993,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "up",
-      "amount": 3
+      "type": "same",
+      "amount": null
     }
   },
   {
     "rank": 295,
-    "workId": "59974943",
-    "title": "이계막차",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bVcsLj/hAC1LWwiwp/ckBOdJlQ4kK3D4pUGbJU0k&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": false,
-    "waitFreeType": null,
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 296,
-    "workId": "69521641",
-    "title": "땅콩일기 스페셜",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=lUhIN/dJMcaf1o4ZJ/9WRaw6rVzmAlZIXVqQXUKK&filename=th3",
-    "category": "웹툰",
-    "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
-    "ageRating": null,
-    "isNewRelease": false,
-    "hasNewEpisode": false,
-    "change": {
-      "type": "same",
-      "amount": null
-    }
-  },
-  {
-    "rank": 297,
     "workId": "62792835",
     "title": "느긋한 공작 부인의 커피하우스",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=VJPch/hAdNTeptyH/0ItJKV6Dd58BSUvphQivIk&filename=th3",
@@ -5044,12 +5010,12 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 19
+      "type": "up",
+      "amount": 2
     }
   },
   {
-    "rank": 298,
+    "rank": 296,
     "workId": "62589714",
     "title": "계약하시겠습니까?",
     "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=bsTnfM/hAC1RWIWEW/pAaivXqC4P6EUE5aKzfb5k&filename=th3",
@@ -5066,6 +5032,40 @@
     }
   },
   {
+    "rank": 297,
+    "workId": "61239544",
+    "title": "들쥐",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=NSOEc/hAd4w4rgTF/r4s7UdfvEEGzIMBIKE2eHk&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": false,
+    "waitFreeType": null,
+    "ageRating": "15세",
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "down",
+      "amount": 9
+    }
+  },
+  {
+    "rank": 298,
+    "workId": "66907096",
+    "title": "랭커는 오늘도 은퇴를 꿈꾼다",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=b8szDs/dJMcagrM61E/93JNkYEessp4cS2L6KKtD0&filename=th3",
+    "category": "웹툰",
+    "subCategory": "드라마",
+    "waitFree": true,
+    "waitFreeType": "기다무",
+    "ageRating": null,
+    "isNewRelease": false,
+    "hasNewEpisode": false,
+    "change": {
+      "type": "new",
+      "amount": null
+    }
+  },
+  {
     "rank": 299,
     "workId": "60603886",
     "title": "도토리 문화센터",
@@ -5078,25 +5078,25 @@
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "new",
+      "type": "same",
       "amount": null
     }
   },
   {
     "rank": 300,
-    "workId": "66813866",
-    "title": "9급 공무원",
-    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=K50jp/hAM52OfKJh/DsuXSAakKmoHEsu5bha0zk&filename=th3",
+    "workId": "54657945",
+    "title": "씨방것들",
+    "thumbnail": "https://dn-img-page.kakao.com/download/resource?kid=rkdDI/hAd4p5iTLb/y5kt704KALkP09VAFqHLDk&filename=th3",
     "category": "웹툰",
     "subCategory": "드라마",
-    "waitFree": true,
-    "waitFreeType": "기다무",
+    "waitFree": false,
+    "waitFreeType": null,
     "ageRating": null,
     "isNewRelease": false,
     "hasNewEpisode": false,
     "change": {
-      "type": "down",
-      "amount": 1
+      "type": "new",
+      "amount": null
     }
   }
 ]
